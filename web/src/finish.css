@@ -4,20 +4,24 @@
 #home main p{font-weight:500;text-shadow:0 1px 6px #0a2649}
 #enter{box-shadow:0 6px 28px #081e3240;color:#124d98;background:#fff}
 #enter svg{stroke-width:2}
-#sourceNotice{width:min(34em,88vw);padding:.68em 1em;margin-top:1.6vh;border-radius:10px;background:#092440c4;color:white;font-size:clamp(14px,1vw,17px);line-height:1.65;text-wrap:pretty}
-#sourceNotice strong{display:block;color:#ffdfa4;font-weight:600}
-#home #sourceNotice+.actions{margin-top:3vh}
+#home #sourceNotice{display:flex;gap:7px;font-size:clamp(13px,1.02vw,16px);letter-spacing:.04em;line-height:1.5;margin-top:1vh;color:#ffffffe8;text-shadow:0 1px 5px #061c36,0 0 12px #061c36a8;background:none;border-radius:4px}
+#sourceNotice svg{width:1.1em;height:1.1em;display:block;filter:drop-shadow(0 1px 3px #061c3699)}
+#home #sourceNotice:hover,#home #sourceNotice:focus-visible{color:white;text-decoration:underline;text-underline-offset:4px}
+#home #sourceNotice+.actions{margin-top:2.5vh}
+#sourceDetails{border:0;border-radius:20px;padding:18px 24px 24px;width:min(420px,90vw);max-height:85dvh;color:var(--ink);background:#fbfdff;box-shadow:var(--depth)}
+#sourceDetails::backdrop{background:#081e384d;backdrop-filter:blur(4px)}
+#sourceDetails header{display:flex;justify-content:space-between;align-items:center;margin-right:-10px}
+#sourceDetails h2{margin:0;font-size:20px}
+#sourceDetails button{color:var(--muted)}
+#sourceDetails button:focus-visible{outline-color:var(--blue)}
+#sourceDetails p{margin-top:10px;font-size:14px;line-height:1.75;color:var(--muted)}
 @media(max-width:720px) and (orientation:portrait){
- #sourceNotice{font-size:13px;margin-inline:auto;text-align:left}
+ #home #sourceNotice{margin:0 auto;font-size:12px}
+ #home #sourceNotice+.actions{margin-top:1.5vh}
 }
 @media(orientation:landscape) and (max-height:600px){
- #sourceNotice{font-size:12px;line-height:1.45;padding:.45em .8em;margin-top:6px}
- #home #sourceNotice+.actions{margin-top:8px}
-}
-@media(orientation:landscape) and (max-height:360px){
- #home main p{display:block;margin-top:3px}
- #home main h2{display:none}
- #home main h1{margin:0}
+ #home #sourceNotice{font-size:12px;margin-top:0}
+ #home #sourceNotice+.actions{margin-top:4px}
 }
 #watch{background:#09244066;border-color:#ffffffba}
 #home .view-switch,#home .view-label{text-shadow:0 1px 6px #061931cc}

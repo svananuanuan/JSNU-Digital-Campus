@@ -37,8 +37,7 @@
   <span class="eyebrow">CLOUD JSNU</span>
   <h1>云上师大</h1>
   <h2>江苏师范大学 <i>·</i> 泉山校区</h2>
-  <p>个人数字校园作品 · 非学校官方网站</p>
-  <div id="sourceNotice">校园模型和地图依据 AI 在网上搜集的资料制作，未进行实景拍摄建模。<strong>与实际校园有很多出入，请勿用于实地导航。</strong></div>
+  <button id="sourceNotice" aria-haspopup="dialog" aria-controls="sourceDetails" title="查看模型与地图来源说明">非官方作品 · 模型和地图与实景有出入<span data-icon="info"></span></button>
   <div class="actions"><button id="enter" data-action="enter">进入校园<span data-icon="arrow"></span></button><button id="watch" data-action="watch"><span data-icon="play"></span>观看宣传片</button></div>
  </main>
  <footer>
@@ -143,6 +142,14 @@
 </dialog>
 <div id="toast" role="status" hidden></div>
 <div id="contextNotice" role="status" hidden>正在恢复三维画面…</div>
+<dialog id="sourceDetails" aria-labelledby="sourceTitle">
+ <form method="dialog">
+  <header><h2 id="sourceTitle">模型与地图说明</h2><button autofocus aria-label="关闭说明" data-icon="x"></button></header>
+  <p>云上师大是个人数字校园作品，非学校官方网站。</p>
+  <p>校园模型和地图依据 AI 在网上搜集的公开资料制作，未进行实景拍摄建模。建筑外观、位置、道路和出入口等与实际校园有很多出入。</p>
+  <p>路线仅供虚拟漫游，请勿用于实地导航。实际出行请以学校官方信息和现场标识为准。</p>
+ </form>
+</dialog>
 <dialog id="welcome" aria-labelledby="introTitle">
  <form method="dialog">
   <header><img src="./tower.svg" width="34" alt=""><span>CLOUD JSNU</span><button value="skip" title="跳过指引" data-icon="x"></button></header>

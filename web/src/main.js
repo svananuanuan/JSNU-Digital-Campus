@@ -9,12 +9,12 @@ import {navigation} from './navigation.ts'
 import {directory} from './directory.ts'
 import './mobile.css'
 import './finish.css'
-import {createElement,Search,LayoutGrid,Star,Footprints,ChevronsUp,Undo2,MapPin,ChevronLeft,ChevronRight,ArrowRight,ArrowLeft,Play,Pause,Maximize,Minimize,Landmark,Layers,Plus,Minus,RotateCcw,Navigation2,EyeOff,Eye,Camera,Settings,Focus,Mouse,X,Scan} from 'lucide'
+import {createElement,Info,Search,LayoutGrid,Star,Footprints,ChevronsUp,Undo2,MapPin,ChevronLeft,ChevronRight,ArrowRight,ArrowLeft,Play,Pause,Maximize,Minimize,Landmark,Layers,Plus,Minus,RotateCcw,Navigation2,EyeOff,Eye,Camera,Settings,Focus,Mouse,X,Scan} from 'lucide'
 import {campus} from './campus.js'
 import {homeViews,panorama,scenes,areas} from './places.js'
 
 const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s)
-const icons={search:Search,browse:LayoutGrid,star:Star,walk:Footprints,fast:ChevronsUp,recover:Undo2,pin:MapPin,left:ChevronLeft,right:ChevronRight,arrow:ArrowRight,back:ArrowLeft,play:Play,pause:Pause,max:Maximize,min:Minimize,landmark:Landmark,layers:Layers,plus:Plus,minus:Minus,reset:RotateCcw,north:Navigation2,hide:EyeOff,show:Eye,camera:Camera,settings:Settings,focus:Focus,mouse:Mouse,x:X,view:Scan}
+const icons={info:Info,search:Search,browse:LayoutGrid,star:Star,walk:Footprints,fast:ChevronsUp,recover:Undo2,pin:MapPin,left:ChevronLeft,right:ChevronRight,arrow:ArrowRight,back:ArrowLeft,play:Play,pause:Pause,max:Maximize,min:Minimize,landmark:Landmark,layers:Layers,plus:Plus,minus:Minus,reset:RotateCcw,north:Navigation2,hide:EyeOff,show:Eye,camera:Camera,settings:Settings,focus:Focus,mouse:Mouse,x:X,view:Scan}
 function icon(el,key,label){
  const svg=createElement(icons[key])
  svg.setAttribute('aria-hidden','true')
@@ -77,6 +77,7 @@ intro.addEventListener('close',()=>{
  target.focus({preventScroll:true})
 })
 $('#revisit').onclick=introduction
+$('#sourceNotice').onclick=()=>$('#sourceDetails').showModal()
 window.addEventListener('keydown',e=>{
  if(intro.open)e.stopImmediatePropagation()
 },true)
