@@ -1,0 +1,4 @@
+{
+ "compilerOptions":{"module":"ESNext","target":"ES2022","moduleResolution":"Bundler","strict":true,"allowJs":true,"checkJs":false,"skipLibCheck":true,"noEmit":true},
+ "include":["src/**/*.ts"]
+}

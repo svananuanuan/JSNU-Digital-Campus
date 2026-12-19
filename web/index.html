@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="description" content="云上师大 · CLOUD JSNU，在线探索江苏师范大学泉山校区三维校园，查找校园地点、体验模拟步行导航与四条自动巡游路线。">
+ <meta name="theme-color" content="#245ba7"><title>云上师大 · CLOUD JSNU | 江苏师范大学泉山校区</title>
+ <link rel="icon" href="./tower.svg">
+ <script>
+ // Keep the retry path usable even when a versioned bootstrap chunk is missing.
+ window.addEventListener('error',function(e){
+  if(e.target.tagName!=='SCRIPT'&&!(e.target.tagName==='LINK'&&e.target.rel==='stylesheet'))return
+  function fallback(){
+   if(document.body.dataset.page!=='loading')return
+   const box=document.getElementById('error')
+   box.querySelector('p').textContent='页面资源未能载入。请检查网络，或通过网站地址打开校园。'
+   box.hidden=false
+   box.querySelector('button').onclick=()=>location.reload()
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fallback,{once:true})
+  else fallback()
+ },true)
+ </script>
+</head>
+<body data-page="loading">
+<canvas id="campus" aria-label="泉山校区实时三维场景"></canvas>
+<section id="loading" aria-label="正在加载校园">
+ <div class="load-brand"><img src="./tower.svg" alt="" width="58"><h2>云上师大</h2><span>CLOUD JSNU</span></div>
+ <div class="load-track"><div><span id="stage" role="status">读取校园地图</span><b id="percent">0%</b></div><progress aria-label="校园资源加载进度" max="100" value="0"></progress></div>
+ <p>穿过屏幕，遇见泉山。</p>
+</section>
+<section id="home" aria-label="云上师大首页" inert>
+ <header>
+  <div class="university"><img src="./tower.svg" alt=""><div>江苏师范大学<small>JIANGSU NORMAL UNIVERSITY</small></div></div>
+  <div class="row"><button data-action="motion" title="暂停运镜" data-icon="pause"></button><button data-action="fullscreen" data-icon="max" title="全屏"></button></div>
+ </header>
+ <main>
+  <span class="eyebrow">CLOUD JSNU</span>
+  <h1>云上师大</h1>
+  <h2>江苏师范大学 <i>·</i> 泉山校区</h2>
+  <p>个人数字校园作品 · 非学校官方网站</p>
+  <div class="actions"><button id="enter" data-action="enter">进入校园<span data-icon="arrow"></span></button><button id="watch" data-action="watch"><span data-icon="play"></span>观看宣传片</button></div>
+ </main>
+ <footer>
+  <div class="view-label"><span data-icon="pin"></span><span id="viewName">钟楼</span></div>
+  <div class="view-switch"><button data-action="prev" data-icon="left" title="上一视角"></button><b id="viewNum">01</b><span id="viewLine"><i></i></span><span>03</span><button data-action="next" data-icon="right" title="下一视角"></button></div>
+ </footer>
+</section>
+<section id="explore" aria-label="校园探索" inert>
+ <header class="glass brand"><button title="返回首页" data-action="home" data-icon="back"></button><div class="word"><img src="./tower.svg" alt=""><div>云上师大<small>CLOUD JSNU</small></div></div></header>
+ <div id="lookup" class="glass">
+  <div class="query"><span data-icon="search"></span><input type="search" placeholder="搜索教学楼、学院、食堂、宿舍……" aria-label="搜索校园地点" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="suggestions" autocomplete="off" maxlength="60" id="query"><button id="clearQuery" title="清除搜索" data-icon="x" hidden></button><button id="browse" title="浏览地点、收藏与历史" data-icon="browse"></button></div>
+  <div id="suggestions" role="listbox" hidden></div>
+ </div>
+ <div id="hoverName" hidden></div>
+ <button id="returnView" class="glass" hidden><span data-icon="back"></span>返回原视角</button>
+ <nav class="rail glass" aria-label="校园浏览">
+  <button id="directoryBtn" title="地点分类"><span data-icon="browse"></span><span>地点</span></button>
+  <button data-action="spots" title="校园景点" aria-controls="drawer"><span data-icon="landmark"></span><span>景点</span></button>
+  <button data-action="zones" title="功能分区" aria-controls="drawer"><span data-icon="layers"></span><span>分区</span></button>
+  <button id="savedBtn" title="我的收藏"><span data-icon="star"></span><span>收藏</span></button>
+ </nav>
+ <aside id="drawer" class="glass" aria-label="校园浏览面板" hidden>
+  <div class="panel-head"><h2></h2><button data-action="close" data-icon="x" title="关闭面板"></button></div>
+  <button class="overview" data-action="reset"><span data-icon="view"></span>返回校园全景<span data-icon="arrow"></span></button>
+  <div class="items"></div>
+ </aside>
+ <nav class="tools glass" aria-label="视角与工具">
+  <button data-action="plus" title="放大" data-icon="plus"></button>
+  <button data-action="minus" title="缩小" data-icon="minus"></button>
+  <button data-action="reset" title="恢复默认视角" data-icon="reset"></button>
+  <button data-action="north" title="朝向正北" data-icon="north"></button><hr>
+  <button data-action="fullscreen" title="全屏" data-icon="max"></button>
+  <button data-action="hide" title="隐藏界面" data-icon="hide"></button>
+  <button data-action="shot" title="截图" data-icon="camera"></button>
+  <button data-action="settings" title="设置" aria-controls="settings" data-icon="settings"></button>
+ </nav>
+ <button id="compass" class="glass" data-action="north" title="朝向正北">
+  <span><b>N</b><svg width="32" height="40" viewBox="0 0 32 40"><path d="M16 3 25 20 16 17 7 20Z" fill="#cc5545"/><path d="M16 37 25 20 16 23 7 20Z" fill="#245ba7"/></svg></span>
+ </button>
+ <div id="location" class="glass"><span data-icon="pin"></span><span></span></div>
+ <nav id="modes" class="glass" aria-label="探索模式">
+  <button id="panMode" data-action="pan"><span data-icon="view"></span><span id="panLabel">全景探索</span></button>
+  <button id="walkMode" data-action="walk" title="自由行走 (F)"><span data-icon="walk"></span><span id="walkLabel">自由行走</span></button>
+ </nav>
+ <div id="onFoot">
+  <span id="reticle"></span>
+  <button id="aim" hidden><span id="aimName"></span><kbd>E</kbd></button>
+  <div id="guide"><span>WASD 移动　 Shift 加速　 E 识别　 R 恢复　 F 退出　 Esc 暂停</span><span>左手移动　右侧滑动观察　长按加速</span></div>
+  <button id="recover" class="glass" title="恢复安全位置 (R)"><span data-icon="recover"></span>恢复位置</button>
+  <button id="stick" aria-label="行走摇杆"><i></i></button>
+  <button id="sprint" title="按住加速"><span data-icon="fast"></span>加速</button>
+  <button id="resume" hidden><span data-icon="play"></span>继续行走</button>
+ </div>
+ <div id="help"><span data-icon="mouse"></span><span class="desktop">左键旋转　·　右键平移　·　滚轮缩放　·　双击聚焦</span><span class="mobile">单指旋转　·　双指缩放与平移</span></div>
+ <aside id="directory" class="glass" hidden aria-label="地点浏览">
+  <div class="panel-head"><h2>校园地点</h2><button title="关闭地点列表" data-icon="x" data-dismiss></button></div>
+  <div class="segmented" id="tabs"><button data-tab="all">分类浏览</button><button data-tab="stars">我的收藏</button><button data-tab="recent">最近访问</button></div>
+  <div id="filters"><select id="category" aria-label="地点类别"></select><select id="zone" aria-label="所属区域"></select></div>
+  <div class="listHead"><span id="count"></span><button id="clearVisits">清空访问记录</button></div>
+  <div id="placeRows"></div>
+ </aside>
+ <aside id="info" class="glass" hidden aria-label="地点详情">
+  <div id="grip" aria-label="拖动面板"><i></i></div>
+  <div id="infoBody">
+   <div class="cover"><img alt=""><span>三维模型截图</span></div>
+   <div class="infoText">
+    <small id="meta"></small><h2 id="placeTitle"></h2>
+    <div id="kind"></div><p id="about"></p>
+    <details id="evidence"><summary></summary><p></p></details>
+    <div id="near"></div>
+    <p id="why"></p>
+   </div>
+  </div>
+  <button id="closeInfo" data-action="deselect" title="关闭详情" data-icon="x"></button>
+  <div id="infoActions"><button id="navigateHere"><span data-icon="north"></span>导航到这里</button><button id="panHere"><span data-icon="view"></span>查看全景</button><button id="walkHere"><span data-icon="walk"></span>从这里步行</button><button id="favorite" title="收藏地点" data-icon="star"></button></div>
+ </aside>
+ <aside id="settings" class="glass" aria-label="设置面板" hidden>
+  <div class="panel-head"><h2>设置</h2><button data-action="close" title="关闭设置" data-icon="x"></button></div>
+  <div class="settings-body">
+   <h3>画面</h3>
+   <div class="segmented" role="group" aria-label="画质"><button data-quality="low">低</button><button data-quality="medium">中</button><button data-quality="high">高</button><button data-quality="auto">自动</button></div>
+   <div id="effectiveQuality" role="status"></div>
+   <label>抗锯齿<input type="checkbox" name="aa" role="switch"></label>
+   <label>实时阴影<input type="checkbox" name="shadows" role="switch"></label>
+   <label>像素比例<input type="range" name="ratio" min=".6" max="1.6" step=".1"><output></output></label>
+   <h3>交互与声音</h3>
+   <label>移动速度<input type="range" name="speed" min=".5" max="2" step=".1"><output></output></label>
+   <label>视角灵敏度<input type="range" name="sensitivity" min=".3" max="2.5" step=".1"><output></output></label>
+   <label>自动旋转<input type="checkbox" name="spin" role="switch"></label>
+   <label>影片音量<input type="range" name="volume" min="0" max="1" step=".05"><output></output></label>
+   <button id="revisit" type="button" aria-haspopup="dialog"><span data-icon="view"></span>查看入门指引</button>
+   <details><summary>操作说明</summary><p>左键拖动旋转，右键拖动平移，滚轮缩放。触屏可单指旋转、双指平移或缩放。轻点建筑查看名称，双击聚焦。手动操作可打断运镜。</p><p>按 M 打开或关闭校园地图。按 H 隐藏或显示界面，Esc 可关闭面板或影片。像素比例受画质和设备上限约束。</p><p>按 F 切换步行，WASD 移动，Shift 加速，鼠标观察，E 识别建筑，R 恢复位置。Esc 暂停并释放鼠标，点击继续行走重新控制。触屏请用左侧摇杆移动，在右侧滑动观察。</p></details>
+   <button class="defaults" data-action="defaults"><span data-icon="reset"></span>恢复默认设置</button>
+  </div>
+ </aside>
+</section>
+<button id="restore" class="glass" title="显示界面" data-action="show" data-icon="show" hidden></button>
+<dialog id="movie" aria-label="光影师大宣传片">
+ <div><h2>光影师大</h2><button data-action="exitMovie" title="关闭影片" data-icon="x"></button></div>
+ <video controls playsinline preload="none"></video>
+ <p role="alert" hidden>无法播放影片，请检查网络。<button data-action="replay">重新加载</button></p>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<div id="contextNotice" role="status" hidden>正在恢复三维画面…</div>
+<dialog id="welcome" aria-labelledby="introTitle">
+ <form method="dialog">
+  <header><img src="./tower.svg" width="34" alt=""><span>CLOUD JSNU</span><button value="skip" title="跳过指引" data-icon="x"></button></header>
+  <h2 id="introTitle">从这里，走进泉山</h2>
+  <ul>
+   <li><span data-icon="mouse"></span><div><strong>环顾校园</strong><p class="fineHelp">左键拖动旋转，右键平移，滚轮缩放。</p><p class="touchHelp">单指拖动旋转，双指平移或捏合缩放。</p></div></li>
+   <li><span data-icon="pin"></span><div><strong>找到想去的地方</strong><p>搜索地点或点选建筑，查看详情并规划路线。点击小地图可展开校园地图。</p></div></li>
+   <li><span data-icon="walk"></span><div><strong>自由行走</strong><p class="fineHelp">按 F 进入或退出，WASD 移动，鼠标转向。按 Esc 暂停，按 M 查看地图。</p><p class="touchHelp">选择「自由行走」，用左侧摇杆移动，在屏幕右侧滑动转向。</p></div></li>
+  </ul>
+  <footer><button value="skip">跳过</button><button value="go" autofocus>开始探索<span data-icon="arrow"></span></button></footer>
+  <small>可在「设置」中再次查看指引</small>
+ </form>
+</dialog>
+<div id="error" role="alert" hidden><strong>校园加载失败</strong><p></p><button data-action="retry">重新加载</button></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>

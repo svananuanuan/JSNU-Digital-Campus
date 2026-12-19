@@ -1,0 +1,44 @@
+{
+ "blender": "5.0.1",
+ "sha256": "c400f780b1e3e3041eee0c172497a563d9b7bac855a8ccd3ab6a5c0f8250494e",
+ "units": 1.0,
+ "scene": "DAY",
+ "objects": {
+  "LIGHT": 5,
+  "MESH": 11246,
+  "EMPTY": 9,
+  "CURVE": 230,
+  "CAMERA": 81
+ },
+ "allMeshes": 540,
+ "materials": 111,
+ "images": [
+  "M06 · Esri World Imagery · reference only"
+ ],
+ "excluded": {
+  "00_REFERENCE": 46,
+  "01_TERRAIN": 2,
+  "02_SITE_BOUNDARY": 19,
+  "03_ROADS": 4,
+  "05_PLAZAS": 9,
+  "T07 | 教学7号楼 · Teaching": 1,
+  "F18 | 校园东门 · TASK03": 1,
+  "09_VEGETATION_PLACEHOLDER": 1,
+  "QS05 · F01 东门与教学办公": 90,
+  "QS05 · F05 东南实验与艺术": 2,
+  "QS05 · 03 广场与庭院": 1,
+  "02 | 原窗洞与门框深化": 1,
+  "03 | 广场与滨水": 1,
+  "04 | 树冠内枝与入口绿篱": 14,
+  "03 | 原候选 · 共址复核留档": 7
+ },
+ "visible": 11277,
+ "unique": 656,
+ "plants": 10655,
+ "uniqueFaces": 4256878,
+ "uniqueTris": 8109222,
+ "expandedFaces": 141638348,
+ "expandedTris": 243774966,
+ "peakWorkingSetMiB": 2712.2,
+ "stats": "Scene Collection | Verts:6,301,233 | Faces:4,259,266 | Tris:8,113,998 | Objects:0/11,522 | Duration: 00:25+10 (Frame 370/610) | Memory: 1.14 GiB | 5.0.1"
+}

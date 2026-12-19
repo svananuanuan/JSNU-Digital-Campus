@@ -1,0 +1,12 @@
+* -text
+*.bat text eol=crlf
+*.blend binary
+*.glb binary
+*.ktx2 binary
+*.m4s binary
+*.wasm binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.webp binary
+web/public/** -text -filter

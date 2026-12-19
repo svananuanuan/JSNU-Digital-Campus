@@ -1,0 +1,8740 @@
+[
+ {
+  "id": "C01",
+  "name": "第一食堂",
+  "aliases": [
+   "学生一食堂",
+   "一食堂",
+   "1食堂",
+   "1号食堂",
+   "食堂1"
+  ],
+  "category": "食堂及生活服务",
+  "zone": "F03",
+  "description": "校内学生用餐地点，校图标注为“学生一食堂”。",
+  "status": "placed",
+  "position": [
+   -477.5,
+   6.64189,
+   41.3
+  ],
+  "confidence": "B",
+  "note": "近照朝向按球场东侧道路估计，食堂后勤翼边界未核。",
+  "sources": [
+   "TASK06.2 grades.csv#C01",
+   "TASK06.2 buildings.csv#C01",
+   "building_inventory.csv#C01",
+   "M01",
+   "A10",
+   "M05",
+   "M06",
+   "VR A25 · 宿舍区2",
+   "VR S25_4 · 宿舍区2",
+   "参考影像 C01.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -474,
+   10,
+   42
+  ],
+  "cameraEye": [
+   -425,
+   21,
+   55
+  ],
+  "walkSpawn": {
+   "position": [
+    -422.46009500260453,
+    4.36417823785916,
+    51.91006524188368
+   ],
+   "yaw": 1.3808352618386046,
+   "pitch": 0.13
+  },
+  "images": [
+   {
+    "url": "views/C01.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H09",
+   "H08",
+   "H05"
+  ],
+  "pinyin": [
+   "diyishitang",
+   "dyst",
+   "xueshengyishitang",
+   "xsyst",
+   "yishitang",
+   "yst",
+   "1shitang",
+   "1st",
+   "1haoshitang",
+   "1hst",
+   "shitang1",
+   "st1",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "C02",
+  "name": "第二食堂",
+  "aliases": [
+   "学生二食堂",
+   "二食堂",
+   "2食堂",
+   "2号食堂",
+   "食堂2"
+  ],
+  "category": "食堂及生活服务",
+  "zone": "F03",
+  "description": "校内学生用餐地点，校图标注为“学生二食堂”。",
+  "status": "placed",
+  "position": [
+   -369.10001,
+   5.13429,
+   -244.89999
+  ],
+  "confidence": "B",
+  "note": "照片左端被树挡。未补全楼名，入口角度和面宽仍估算。",
+  "sources": [
+   "TASK06.2 grades.csv#C02",
+   "TASK06.2 buildings.csv#C02",
+   "building_inventory.csv#C02",
+   "M01",
+   "A03",
+   "A06",
+   "M05",
+   "M06",
+   "参考影像 C02.jpg",
+   "VR S25_4 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -369.495405,
+   12.13429,
+   -245.648895
+  ],
+  "cameraEye": [
+   -349.1260254225747,
+   71.63778021102435,
+   -184.18229632089512
+  ],
+  "walkSpawn": {
+   "position": [
+    -369.495405,
+    3.089615659634278,
+    -205.55624
+   ],
+   "yaw": 0,
+   "pitch": 0.18238988322695507
+  },
+  "images": [
+   {
+    "url": "views/places/C02.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "C03",
+   "H01",
+   "H00"
+  ],
+  "pinyin": [
+   "diershitang",
+   "dest",
+   "xueshengershitang",
+   "xsest",
+   "ershitang",
+   "est",
+   "2shitang",
+   "2st",
+   "2haoshitang",
+   "2hst",
+   "shitang2",
+   "st2",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "C03",
+  "name": "第三食堂",
+  "aliases": [
+   "第四食堂",
+   "四食堂",
+   "教工食堂",
+   "学生四食堂",
+   "学生三、四、教工食堂",
+   "三食堂",
+   "学生三食堂",
+   "3食堂",
+   "3号食堂",
+   "食堂3"
+  ],
+  "category": "食堂及生活服务",
+  "zone": "F03",
+  "description": "校图将学生三食堂、四食堂与教工食堂标在同一楼内。模型展示共用的楼体。",
+  "status": "placed",
+  "position": [
+   -440.70001,
+   7.49694,
+   -212.8
+  ],
+  "confidence": "B",
+  "note": "三、四及教工餐厅共楼。两侧后墙被遮，进深和厅内门扇估算。",
+  "sources": [
+   "TASK06.2 grades.csv#C03",
+   "TASK06.2 buildings.csv#C03",
+   "building_inventory.csv#C03",
+   "M01",
+   "A22",
+   "A06",
+   "M05",
+   "M06",
+   "参考影像 C03.jpg",
+   "VR S25_3 · 宿舍区2",
+   "VR S25_4 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -441.29222500000003,
+   12.16694,
+   -209.894785
+  ],
+  "cameraEye": [
+   -416.55541501379366,
+   84.42866624803389,
+   -135.2490371389053
+  ],
+  "walkSpawn": {
+   "position": [
+    -441.29222500000003,
+    5.919183046340942,
+    -141.36467
+   ],
+   "yaw": 0,
+   "pitch": 0.06699065130456174
+  },
+  "images": [
+   {
+    "url": "views/places/C03.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H00",
+   "C02",
+   "H01"
+  ],
+  "pinyin": [
+   "disanshitang",
+   "dsst",
+   "disishitang",
+   "sishitang",
+   "sst",
+   "jiaogongshitang",
+   "jgst",
+   "xueshengsishitang",
+   "xssst",
+   "xueshengsansijiaogongshitang",
+   "xsssjgst",
+   "sanshitang",
+   "xueshengsanshitang",
+   "3shitang",
+   "3st",
+   "3haoshitang",
+   "3hst",
+   "shitang3",
+   "st3",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "C05",
+  "name": "第五食堂",
+  "aliases": [
+   "学生五、六食堂",
+   "五食堂",
+   "学生五食堂",
+   "5食堂",
+   "5号食堂",
+   "食堂5"
+  ],
+  "category": "食堂及生活服务",
+  "zone": "F07",
+  "description": "校图将学生五食堂和六食堂标在同一楼内，两个食堂的具体分界仍待核实。",
+  "status": "placed",
+  "position": [
+   -597.59998,
+   6.37861,
+   453.5
+  ],
+  "confidence": "B",
+  "note": "正门方向按现场反馈校正。台阶级数、路面衔接及树位估算，侧翼和六食堂门面待核。",
+  "sources": [
+   "TASK06.2 grades.csv#C05",
+   "TASK06.2 buildings.csv#C05",
+   "building_inventory.csv#C05",
+   "M01",
+   "A22",
+   "M05",
+   "M06",
+   "参考影像 C05.jpg",
+   "VR S24_3 · 宿舍区1"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -591.73248,
+   12.89361,
+   453.9158
+  ],
+  "cameraEye": [
+   -564.9851654997941,
+   91.02846729816055,
+   534.6284422225458
+  ],
+  "walkSpawn": {
+   "position": [
+    -591.73248,
+    3.7302150319802188,
+    509.45068
+   ],
+   "yaw": 0,
+   "pitch": 0.1344749596041634
+  },
+  "images": [
+   {
+    "url": "views/places/C05.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H26",
+   "H27",
+   "H22"
+  ],
+  "pinyin": [
+   "diwushitang",
+   "dwst",
+   "xueshengwuliushitang",
+   "xswlst",
+   "wushitang",
+   "wst",
+   "xueshengwushitang",
+   "xswst",
+   "5shitang",
+   "5st",
+   "5haoshitang",
+   "5hst",
+   "shitang5",
+   "st5",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "C06",
+  "name": "第六食堂",
+  "aliases": [
+   "六食堂",
+   "学生六食堂",
+   "6食堂",
+   "6号食堂",
+   "食堂6"
+  ],
+  "category": "食堂及生活服务",
+  "zone": "F07",
+  "description": "校图显示第六食堂与第五食堂共楼。原独立候选已归档，尚未确认单独入口。",
+  "status": "archived",
+  "position": null,
+  "confidence": "U",
+  "note": "校图五、六同楼，原独立候选网格移入关闭的集合03。未证实分区。",
+  "sources": [
+   "TASK06.2 grades.csv#C06",
+   "TASK06.2 buildings.csv#C06",
+   "building_inventory.csv#C06",
+   "M05",
+   "参考影像 C05.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "diliushitang",
+   "dlst",
+   "liushitang",
+   "lst",
+   "xueshengliushitang",
+   "xslst",
+   "6shitang",
+   "6st",
+   "6haoshitang",
+   "6hst",
+   "shitang6",
+   "st6",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "C07",
+  "name": "第七食堂",
+  "aliases": [
+   "学生七食堂",
+   "七食堂",
+   "7食堂",
+   "7号食堂",
+   "食堂7"
+  ],
+  "category": "食堂及生活服务",
+  "zone": "F08",
+  "description": "校内学生用餐地点，校图标注为“学生七食堂”。",
+  "status": "placed",
+  "position": [
+   -1124.19995,
+   34.36907,
+   574.70001
+  ],
+  "confidence": "B",
+  "note": "端部附楼与餐厅内部界限未知，背坡面、机组和台阶级数估算。",
+  "sources": [
+   "TASK06.2 grades.csv#C07",
+   "TASK06.2 buildings.csv#C07",
+   "building_inventory.csv#C07",
+   "M01",
+   "A05",
+   "A22",
+   "M05",
+   "M06",
+   "参考影像 C07.png",
+   "参考影像 C07_2.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1124.594115,
+   38.87407,
+   574.427765
+  ],
+  "cameraEye": [
+   -1268.9701117780517,
+   178.63901381671513,
+   622.2724407009346
+  ],
+  "walkSpawn": {
+   "position": [
+    -1199.55688,
+    22.437456558456415,
+    574.427765
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.19475260749887086
+  },
+  "images": [
+   {
+    "url": "views/places/C07.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T41",
+   "T40",
+   "H37"
+  ],
+  "pinyin": [
+   "diqishitang",
+   "dqst",
+   "xueshengqishitang",
+   "xsqst",
+   "qishitang",
+   "qst",
+   "7shitang",
+   "7st",
+   "7haoshitang",
+   "7hst",
+   "shitang7",
+   "st7",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "H00",
+  "name": "学生宿舍0号楼",
+  "aliases": [
+   "学宿0",
+   "宿舍0",
+   "宿0",
+   "0号宿舍",
+   "0号楼",
+   "0号宿舍楼",
+   "宿舍0号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿0。",
+  "status": "placed",
+  "position": [
+   -497.49426,
+   9.87992,
+   -234.35614
+  ],
+  "confidence": "B",
+  "note": "后方与教工宿舍界线及朝向有疑点，原中心保留。",
+  "sources": [
+   "TASK06.2 grades.csv#H00",
+   "TASK06.2 buildings.csv#H00",
+   "building_inventory.csv#H00",
+   "A03",
+   "M05",
+   "参考影像 H00.jpg",
+   "VR S25_3 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -497.438415,
+   17.47992,
+   -234.00068
+  ],
+  "cameraEye": [
+   -478.7544806748255,
+   72.05984959459445,
+   -177.6200775105148
+  ],
+  "walkSpawn": {
+   "position": [
+    -497.438415,
+    8.82109313313099,
+    -196.84334
+   ],
+   "yaw": 0,
+   "pitch": 0.1864351341654115
+  },
+  "images": [
+   {
+    "url": "views/places/H00.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "C03",
+   "H34B",
+   "H34A"
+  ],
+  "pinyin": [
+   "xueshengsushe0haolou",
+   "xsss0hl",
+   "xuesu0",
+   "xs0",
+   "sushe0",
+   "ss0",
+   "su0",
+   "s0",
+   "0haosushe",
+   "0hss",
+   "0haolou",
+   "0hl",
+   "0haosushelou",
+   "0hssl",
+   "sushe0haolou",
+   "ss0hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H01",
+  "name": "学生宿舍1号楼",
+  "aliases": [
+   "学宿1",
+   "宿舍1",
+   "宿1",
+   "1号宿舍",
+   "1号楼",
+   "1号宿舍楼",
+   "宿舍1号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿1。",
+  "status": "placed",
+  "position": [
+   -372.60001,
+   3.27492,
+   -120.3
+  ],
+  "confidence": "B",
+  "note": "未读到各自门牌，按连续屋顶次序辨认，阳台、空调与遮挡窗数估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H01",
+   "TASK06.2 buildings.csv#H01",
+   "building_inventory.csv#H01",
+   "A03",
+   "M05",
+   "M01",
+   "A25",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_1 · 宿舍区2",
+   "参考影像 H01.jpg",
+   "VR A25 · 宿舍区2",
+   "参考影像 W07.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -372.600005,
+   11.00742,
+   -120.540285
+  ],
+  "cameraEye": [
+   -390.1816328851025,
+   62.367267204894745,
+   -173.59456980191106
+  ],
+  "walkSpawn": {
+   "position": [
+    -372.600005,
+    2.659138525441488,
+    -142.23209
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.2995042830937281
+  },
+  "images": [
+   {
+    "url": "views/places/H01.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H02",
+   "dorm",
+   "H03"
+  ],
+  "pinyin": [
+   "xueshengsushe1haolou",
+   "xsss1hl",
+   "xuesu1",
+   "xs1",
+   "sushe1",
+   "ss1",
+   "su1",
+   "s1",
+   "1haosushe",
+   "1hss",
+   "1haolou",
+   "1hl",
+   "1haosushelou",
+   "1hssl",
+   "sushe1haolou",
+   "ss1hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H02",
+  "name": "学生宿舍2号楼",
+  "aliases": [
+   "学宿2",
+   "宿舍2",
+   "宿2",
+   "2号宿舍",
+   "2号楼",
+   "2号宿舍楼",
+   "宿舍2号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿2。",
+  "status": "placed",
+  "position": [
+   -374.20001,
+   3.53752,
+   -84.1
+  ],
+  "confidence": "B",
+  "note": "未读到各自门牌，按连续屋顶次序辨认，阳台、空调与遮挡窗数估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H02",
+   "TASK06.2 buildings.csv#H02",
+   "building_inventory.csv#H02",
+   "A03",
+   "M05",
+   "M01",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_1 · 宿舍区2",
+   "参考影像 H01.jpg",
+   "VR A25 · 宿舍区2",
+   "参考影像 W07.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -374.200015,
+   11.270019999999999,
+   -84.36428000000001
+  ],
+  "cameraEye": [
+   -356.8878644824532,
+   61.842663851867115,
+   -32.123169558244896
+  ],
+  "walkSpawn": {
+   "position": [
+    -374.200015,
+    3.2635063935216264,
+    -56.7598
+   ],
+   "yaw": 0,
+   "pitch": 0.22632583942228546
+  },
+  "images": [
+   {
+    "url": "views/places/H02.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "dorm",
+   "H01",
+   "H03"
+  ],
+  "pinyin": [
+   "xueshengsushe2haolou",
+   "xsss2hl",
+   "xuesu2",
+   "xs2",
+   "sushe2",
+   "ss2",
+   "su2",
+   "s2",
+   "2haosushe",
+   "2hss",
+   "2haolou",
+   "2hl",
+   "2haosushelou",
+   "2hssl",
+   "sushe2haolou",
+   "ss2hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H03",
+  "name": "学生宿舍3号楼",
+  "aliases": [
+   "学宿3",
+   "宿舍3",
+   "宿3",
+   "3号宿舍",
+   "3号楼",
+   "3号宿舍楼",
+   "宿舍3号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿3。",
+  "status": "placed",
+  "position": [
+   -378.39999,
+   3.76727,
+   -39.6
+  ],
+  "confidence": "B",
+  "note": "未读到各自门牌，按连续屋顶次序辨认，阳台、空调与遮挡窗数估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H03",
+   "TASK06.2 buildings.csv#H03",
+   "building_inventory.csv#H03",
+   "A03",
+   "M05",
+   "M01",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_1 · 宿舍区2",
+   "参考影像 H01.jpg",
+   "VR A25 · 宿舍区2",
+   "参考影像 W07.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -378.39999,
+   11.49977,
+   -39.86661
+  ],
+  "cameraEye": [
+   -362.1551253119404,
+   58.95463445825019,
+   9.153860877961442
+  ],
+  "walkSpawn": {
+   "position": [
+    -378.39999,
+    3.162323297358845,
+    -12.855830000000001
+   ],
+   "yaw": 0,
+   "pitch": 0.24270383134719878
+  },
+  "images": [
+   {
+    "url": "views/places/H03.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "dorm",
+   "H04",
+   "H02"
+  ],
+  "pinyin": [
+   "xueshengsushe3haolou",
+   "xsss3hl",
+   "xuesu3",
+   "xs3",
+   "sushe3",
+   "ss3",
+   "su3",
+   "s3",
+   "3haosushe",
+   "3hss",
+   "3haolou",
+   "3hl",
+   "3haosushelou",
+   "3hssl",
+   "sushe3haolou",
+   "ss3hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H04",
+  "name": "学生宿舍4号楼",
+  "aliases": [
+   "学宿4",
+   "宿舍4",
+   "宿4",
+   "4号宿舍",
+   "4号楼",
+   "4号宿舍楼",
+   "宿舍4号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿4。",
+  "status": "placed",
+  "position": [
+   -386.70001,
+   3.83103,
+   -1.7
+  ],
+  "confidence": "B",
+  "note": "未读到各自门牌，按连续屋顶次序辨认，阳台、空调与遮挡窗数估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H04",
+   "TASK06.2 buildings.csv#H04",
+   "building_inventory.csv#H04",
+   "A03",
+   "M05",
+   "M01",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_1 · 宿舍区2",
+   "参考影像 H01.jpg",
+   "VR A25 · 宿舍区2",
+   "参考影像 W07.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -386.700015,
+   11.56353,
+   -1.9797749999999996
+  ],
+  "cameraEye": [
+   -401.64406390160354,
+   55.21842209672005,
+   -47.074906787606885
+  ],
+  "walkSpawn": {
+   "position": [
+    -386.700015,
+    3.3313358843492216,
+    -29.03582
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.2386440077990276
+  },
+  "images": [
+   {
+    "url": "views/places/H04.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H05",
+   "H03",
+   "dorm"
+  ],
+  "pinyin": [
+   "xueshengsushe4haolou",
+   "xsss4hl",
+   "xuesu4",
+   "xs4",
+   "sushe4",
+   "ss4",
+   "su4",
+   "s4",
+   "4haosushe",
+   "4hss",
+   "4haolou",
+   "4hl",
+   "4haosushelou",
+   "4hssl",
+   "sushe4haolou",
+   "ss4hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H05",
+  "name": "学生宿舍5号楼",
+  "aliases": [
+   "学宿5",
+   "宿舍5",
+   "宿5",
+   "5号宿舍",
+   "5号楼",
+   "5号宿舍楼",
+   "宿舍5号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿5。",
+  "status": "placed",
+  "position": [
+   -393.29999,
+   3.72227,
+   30.5
+  ],
+  "confidence": "B",
+  "note": "未读到各自门牌，按连续屋顶次序辨认，阳台、空调与遮挡窗数估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H05",
+   "TASK06.2 buildings.csv#H05",
+   "building_inventory.csv#H05",
+   "A03",
+   "M05",
+   "M01",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_1 · 宿舍区2",
+   "参考影像 H01.jpg",
+   "VR A25 · 宿舍区2",
+   "参考影像 W07.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -393.32016,
+   11.45477,
+   30.75429
+  ],
+  "cameraEye": [
+   -379.48949322009526,
+   51.85722517649802,
+   72.48968214552195
+  ],
+  "walkSpawn": {
+   "position": [
+    -393.32016,
+    3.6911298621368402,
+    54.41127
+   ],
+   "yaw": 0,
+   "pitch": 0.2528955932078053
+  },
+  "images": [
+   {
+    "url": "views/places/H05.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H04",
+   "F17",
+   "H03"
+  ],
+  "pinyin": [
+   "xueshengsushe5haolou",
+   "xsss5hl",
+   "xuesu5",
+   "xs5",
+   "sushe5",
+   "ss5",
+   "su5",
+   "s5",
+   "5haosushe",
+   "5hss",
+   "5haolou",
+   "5hl",
+   "5haosushelou",
+   "5hssl",
+   "sushe5haolou",
+   "ss5hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H06",
+  "name": "学生宿舍6号楼",
+  "aliases": [
+   "学宿6",
+   "宿舍6",
+   "宿6",
+   "6号宿舍",
+   "6号楼",
+   "6号宿舍楼",
+   "宿舍6号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿6。",
+  "status": "placed",
+  "position": [
+   -498.39999,
+   8.70976,
+   -108.8
+  ],
+  "confidence": "B",
+  "note": "高差、北侧端窗与空调机位依组团可见轮廓估算，未用统一楼号牌。",
+  "sources": [
+   "TASK06.2 grades.csv#H06",
+   "TASK06.2 buildings.csv#H06",
+   "building_inventory.csv#H06",
+   "A03",
+   "M05",
+   "M01",
+   "A04",
+   "M03",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_3 · 宿舍区2",
+   "VR S25_4 · 宿舍区2",
+   "参考影像 H10.jpg",
+   "VR A25 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -498.40169000000003,
+   16.55226,
+   -109.24479
+  ],
+  "cameraEye": [
+   -517.2433465782295,
+   71.59293139112518,
+   -166.10133484180113
+  ],
+  "walkSpawn": {
+   "position": [
+    -498.40169000000003,
+    8.15745673327128,
+    -138.64285999999998
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.22552709009143318
+  },
+  "images": [
+   {
+    "url": "views/places/H06.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H07",
+   "H08",
+   "H10"
+  ],
+  "pinyin": [
+   "xueshengsushe6haolou",
+   "xsss6hl",
+   "xuesu6",
+   "xs6",
+   "sushe6",
+   "ss6",
+   "su6",
+   "s6",
+   "6haosushe",
+   "6hss",
+   "6haolou",
+   "6hl",
+   "6haosushelou",
+   "6hssl",
+   "sushe6haolou",
+   "ss6hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H07",
+  "name": "学生宿舍7号楼",
+  "aliases": [
+   "学宿7",
+   "宿舍7",
+   "宿7",
+   "7号宿舍",
+   "7号楼",
+   "7号宿舍楼",
+   "宿舍7号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿7。",
+  "status": "placed",
+  "position": [
+   -498.39999,
+   8.9119,
+   -72.5
+  ],
+  "confidence": "B",
+  "note": "高差、北侧端窗与空调机位依组团可见轮廓估算，未用统一楼号牌。",
+  "sources": [
+   "TASK06.2 grades.csv#H07",
+   "TASK06.2 buildings.csv#H07",
+   "building_inventory.csv#H07",
+   "A03",
+   "M05",
+   "M01",
+   "A04",
+   "M03",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_3 · 宿舍区2",
+   "VR S25_4 · 宿舍区2",
+   "参考影像 H10.jpg",
+   "VR A25 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -498.401615,
+   16.7544,
+   -72.9277
+  ],
+  "cameraEye": [
+   -554.3825014531288,
+   69.63601622942285,
+   -59.590857849331435
+  ],
+  "walkSpawn": {
+   "position": [
+    -542.55524,
+    9.588524229807927,
+    -76.7396644
+   ],
+   "yaw": -1.6569169024766217,
+   "pitch": 0.12382490165842255
+  },
+  "images": [
+   {
+    "url": "views/places/H07.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H06",
+   "H08",
+   "H09"
+  ],
+  "pinyin": [
+   "xueshengsushe7haolou",
+   "xsss7hl",
+   "xuesu7",
+   "xs7",
+   "sushe7",
+   "ss7",
+   "su7",
+   "s7",
+   "7haosushe",
+   "7hss",
+   "7haolou",
+   "7hl",
+   "7haosushelou",
+   "7hssl",
+   "sushe7haolou",
+   "ss7hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H08",
+  "name": "学生宿舍8号楼",
+  "aliases": [
+   "学宿8",
+   "宿舍8",
+   "宿8",
+   "8号宿舍",
+   "8号楼",
+   "8号宿舍楼",
+   "宿舍8号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿8。",
+  "status": "placed",
+  "position": [
+   -500.10001,
+   9.05479,
+   -35.5
+  ],
+  "confidence": "B",
+  "note": "高差、北侧端窗与空调机位依组团可见轮廓估算，未用统一楼号牌。",
+  "sources": [
+   "TASK06.2 grades.csv#H08",
+   "TASK06.2 buildings.csv#H08",
+   "building_inventory.csv#H08",
+   "A03",
+   "M05",
+   "M01",
+   "A04",
+   "M03",
+   "A09",
+   "AED1",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_3 · 宿舍区2",
+   "VR S25_4 · 宿舍区2",
+   "参考影像 H10.jpg",
+   "VR A25 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -500.10181,
+   16.89729,
+   -35.965044999999996
+  ],
+  "cameraEye": [
+   -556.4773442136569,
+   71.47231318838985,
+   -17.282790247737736
+  ],
+  "walkSpawn": {
+   "position": [
+    -539.25342,
+    9.81508938522339,
+    -35.965044999999996
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.137867623795146
+  },
+  "images": [
+   {
+    "url": "views/places/H08.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H09",
+   "H07",
+   "H06"
+  ],
+  "pinyin": [
+   "xueshengsushe8haolou",
+   "xsss8hl",
+   "xuesu8",
+   "xs8",
+   "sushe8",
+   "ss8",
+   "su8",
+   "s8",
+   "8haosushe",
+   "8hss",
+   "8haolou",
+   "8hl",
+   "8haosushelou",
+   "8hssl",
+   "sushe8haolou",
+   "ss8hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H09",
+  "name": "学生宿舍9号楼",
+  "aliases": [
+   "学宿9",
+   "宿舍9",
+   "宿9",
+   "9号宿舍",
+   "9号楼",
+   "9号宿舍楼",
+   "宿舍9号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿9。",
+  "status": "placed",
+  "position": [
+   -503.39999,
+   8.53075,
+   -3.3
+  ],
+  "confidence": "B",
+  "note": "高差、北侧端窗与空调机位依组团可见轮廓估算，未用统一楼号牌。",
+  "sources": [
+   "TASK06.2 grades.csv#H09",
+   "TASK06.2 buildings.csv#H09",
+   "building_inventory.csv#H09",
+   "A03",
+   "M05",
+   "M01",
+   "A04",
+   "M03",
+   "M06",
+   "VR A04 · 泉山校区2",
+   "VR S25_3 · 宿舍区2",
+   "VR S25_4 · 宿舍区2",
+   "参考影像 H10.jpg",
+   "VR A25 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -503.40173,
+   16.37325,
+   -3.753935
+  ],
+  "cameraEye": [
+   -559.0246614501906,
+   70.21970690798608,
+   14.678915170107048
+  ],
+  "walkSpawn": {
+   "position": [
+    -538.10394,
+    8.765796419906614,
+    -3.7539350000000002
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.17001630487608313
+  },
+  "images": [
+   {
+    "url": "views/places/H09.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H08",
+   "C01",
+   "H07"
+  ],
+  "pinyin": [
+   "xueshengsushe9haolou",
+   "xsss9hl",
+   "xuesu9",
+   "xs9",
+   "sushe9",
+   "ss9",
+   "su9",
+   "s9",
+   "9haosushe",
+   "9hss",
+   "9haolou",
+   "9hl",
+   "9haosushelou",
+   "9hssl",
+   "sushe9haolou",
+   "ss9hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H10",
+  "name": "学生宿舍10号楼",
+  "aliases": [
+   "学宿10",
+   "宿舍10",
+   "宿10",
+   "10号宿舍",
+   "10号楼",
+   "10号宿舍楼",
+   "宿舍10号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿10。",
+  "status": "placed",
+  "position": [
+   -588.13696,
+   10.57127,
+   -117.82014
+  ],
+  "confidence": "B",
+  "note": "H10–13 顺序按校图定位点。与旧手绘资料有冲突，分格和遮蔽面估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H10",
+   "TASK06.2 buildings.csv#H10",
+   "building_inventory.csv#H10",
+   "A04",
+   "M03",
+   "M05",
+   "C0",
+   "参考影像 H10.jpg",
+   "VR S25_3 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -588.082855,
+   18.45377,
+   -120.94414499999999
+  ],
+  "cameraEye": [
+   -537.4427047154282,
+   67.47658485386884,
+   -137.72575428327008
+  ],
+  "walkSpawn": {
+   "position": [
+    -539.30164,
+    8.475783522262573,
+    -120.94414499999999
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.16909099466988442
+  },
+  "images": [
+   {
+    "url": "views/places/H10.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H11",
+   "H34C",
+   "H12"
+  ],
+  "pinyin": [
+   "xueshengsushe10haolou",
+   "xsss10hl",
+   "xuesu10",
+   "xs10",
+   "sushe10",
+   "ss10",
+   "su10",
+   "s10",
+   "10haosushe",
+   "10hss",
+   "10haolou",
+   "10hl",
+   "10haosushelou",
+   "10hssl",
+   "sushe10haolou",
+   "ss10hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H11",
+  "name": "学生宿舍11号楼",
+  "aliases": [
+   "学宿11",
+   "宿舍11",
+   "宿11",
+   "11号宿舍",
+   "11号楼",
+   "11号宿舍楼",
+   "宿舍11号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿11。",
+  "status": "placed",
+  "position": [
+   -588.54053,
+   10.66369,
+   -75.35772
+  ],
+  "confidence": "B",
+  "note": "H10–13 顺序按校图定位点。与旧手绘资料有冲突，分格和遮蔽面估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H11",
+   "TASK06.2 buildings.csv#H11",
+   "building_inventory.csv#H11",
+   "A04",
+   "M03",
+   "M05",
+   "C0",
+   "参考影像 H10.jpg",
+   "VR S25_3 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -588.52655,
+   18.54619,
+   -76.144035
+  ],
+  "cameraEye": [
+   -538.1728643629633,
+   67.29168925943694,
+   -92.8307129341057
+  ],
+  "walkSpawn": {
+   "position": [
+    -540.04529,
+    9.51826452196757,
+    -76.144035
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.15102224628879848
+  },
+  "images": [
+   {
+    "url": "views/places/H11.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H12",
+   "H10",
+   "H13"
+  ],
+  "pinyin": [
+   "xueshengsushe11haolou",
+   "xsss11hl",
+   "xuesu11",
+   "xs11",
+   "sushe11",
+   "ss11",
+   "su11",
+   "s11",
+   "11haosushe",
+   "11hss",
+   "11haolou",
+   "11hl",
+   "11haosushelou",
+   "11hssl",
+   "sushe11haolou",
+   "ss11hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H12",
+  "name": "学生宿舍12号楼",
+  "aliases": [
+   "学宿12",
+   "宿舍12",
+   "宿12",
+   "12号宿舍",
+   "12号楼",
+   "12号宿舍楼",
+   "宿舍12号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿12。",
+  "status": "placed",
+  "position": [
+   -588.55133,
+   11.16212,
+   -34.15095
+  ],
+  "confidence": "B",
+  "note": "H10–13 顺序按校图定位点。与旧手绘资料有冲突，分格和遮蔽面估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H12",
+   "TASK06.2 buildings.csv#H12",
+   "building_inventory.csv#H12",
+   "A04",
+   "M03",
+   "M05",
+   "C0",
+   "参考影像 H10.jpg",
+   "VR S25_3 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -588.5740350000001,
+   19.044620000000002,
+   -32.84369
+  ],
+  "cameraEye": [
+   -538.5115493042698,
+   67.50821960614002,
+   -49.43386735875482
+  ],
+  "walkSpawn": {
+   "position": [
+    -540.24274,
+    9.89382122772217,
+    -32.84369
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.15396719321082672
+  },
+  "images": [
+   {
+    "url": "views/places/H12.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H11",
+   "H13",
+   "H10"
+  ],
+  "pinyin": [
+   "xueshengsushe12haolou",
+   "xsss12hl",
+   "xuesu12",
+   "xs12",
+   "sushe12",
+   "ss12",
+   "su12",
+   "s12",
+   "12haosushe",
+   "12hss",
+   "12haolou",
+   "12hl",
+   "12haosushelou",
+   "12hssl",
+   "sushe12haolou",
+   "ss12hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H13",
+  "name": "学生宿舍13号楼",
+  "aliases": [
+   "学宿13",
+   "宿舍13",
+   "宿13",
+   "13号宿舍",
+   "13号楼",
+   "13号宿舍楼",
+   "宿舍13号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿13。",
+  "status": "placed",
+  "position": [
+   -588.61432,
+   10.93653,
+   7.73093
+  ],
+  "confidence": "B",
+  "note": "H10–13 顺序按校图定位点。与旧手绘资料有冲突，分格和遮蔽面估算。",
+  "sources": [
+   "TASK06.2 grades.csv#H13",
+   "TASK06.2 buildings.csv#H13",
+   "building_inventory.csv#H13",
+   "A04",
+   "M03",
+   "M05",
+   "C0",
+   "参考影像 H10.jpg",
+   "VR S25_3 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -588.635285,
+   18.819029999999998,
+   9.696679999999999
+  ],
+  "cameraEye": [
+   -540.4930481133921,
+   65.4237093360781,
+   -6.257147248017189
+  ],
+  "walkSpawn": {
+   "position": [
+    -534.90375,
+    8.448305164755546,
+    9.696679999999999
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.16089879733395487
+  },
+  "images": [
+   {
+    "url": "views/places/H13.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H12",
+   "H11",
+   "H09"
+  ],
+  "pinyin": [
+   "xueshengsushe13haolou",
+   "xsss13hl",
+   "xuesu13",
+   "xs13",
+   "sushe13",
+   "ss13",
+   "su13",
+   "s13",
+   "13haosushe",
+   "13hss",
+   "13haolou",
+   "13hl",
+   "13haosushelou",
+   "13hssl",
+   "sushe13haolou",
+   "ss13hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H14",
+  "name": "学生宿舍14号楼",
+  "aliases": [
+   "公寓一组团14号楼",
+   "学宿14",
+   "宿舍14",
+   "宿14",
+   "14号宿舍",
+   "14号楼",
+   "14号宿舍楼",
+   "宿舍14号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿14。校图使用“公寓一组团14号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -871.88208,
+   19.26113,
+   402.05142
+  ],
+  "confidence": "U",
+  "note": "校图共用泉南全景，未确认图中该楼轮廓；保留候选。",
+  "sources": [
+   "TASK06.2 grades.csv#H14",
+   "TASK06.2 buildings.csv#H14",
+   "building_inventory.csv#H14",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -871.45099,
+   27.518835,
+   402.18265
+  ],
+  "cameraEye": [
+   -845.3516423073269,
+   103.76083707188643,
+   480.9399888926332
+  ],
+  "walkSpawn": {
+   "position": [
+    -871.45099,
+    19.484791320854423,
+    443.3158
+   ],
+   "yaw": 0,
+   "pitch": 0.15397584653199875
+  },
+  "images": [
+   {
+    "url": "views/places/H14.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H17",
+   "H23",
+   "H19"
+  ],
+  "pinyin": [
+   "xueshengsushe14haolou",
+   "xsss14hl",
+   "gongyuyizutuan14haolou",
+   "gyyzt14hl",
+   "xuesu14",
+   "xs14",
+   "sushe14",
+   "ss14",
+   "su14",
+   "s14",
+   "14haosushe",
+   "14hss",
+   "14haolou",
+   "14hl",
+   "14haosushelou",
+   "14hssl",
+   "sushe14haolou",
+   "ss14hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H15",
+  "name": "学生宿舍15号楼",
+  "aliases": [
+   "公寓一组团15号楼",
+   "学宿15",
+   "宿舍15",
+   "宿15",
+   "15号宿舍",
+   "15号楼",
+   "15号宿舍楼",
+   "宿舍15号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿15。校图使用“公寓一组团15号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -874.09271,
+   20.7498,
+   366.2037
+  ],
+  "confidence": "U",
+  "note": "校图共用泉南全景，未确认图中该楼轮廓；保留候选。",
+  "sources": [
+   "TASK06.2 grades.csv#H15",
+   "TASK06.2 buildings.csv#H15",
+   "building_inventory.csv#H15",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -874.972595,
+   27.884225,
+   365.53945999999996
+  ],
+  "cameraEye": [
+   -962.814889399099,
+   112.9210290076303,
+   394.64946569444953
+  ],
+  "walkSpawn": {
+   "position": [
+    -935.15283,
+    20.464363534113566,
+    365.53945999999996
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.09558418895888056
+  },
+  "images": [
+   {
+    "url": "views/places/H15.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H17",
+   "T37",
+   "H19"
+  ],
+  "pinyin": [
+   "xueshengsushe15haolou",
+   "xsss15hl",
+   "gongyuyizutuan15haolou",
+   "gyyzt15hl",
+   "xuesu15",
+   "xs15",
+   "sushe15",
+   "ss15",
+   "su15",
+   "s15",
+   "15haosushe",
+   "15hss",
+   "15haolou",
+   "15hl",
+   "15haosushelou",
+   "15hssl",
+   "sushe15haolou",
+   "ss15hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H16",
+  "name": "学生宿舍16号楼",
+  "aliases": [
+   "公寓一组团16号楼",
+   "学宿16",
+   "宿舍16",
+   "宿16",
+   "16号宿舍",
+   "16号楼",
+   "16号宿舍楼",
+   "宿舍16号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿16。校图使用“公寓一组团16号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -955.4093,
+   21.97206,
+   401.99774
+  ],
+  "confidence": "U",
+  "note": "校图共用泉南全景，未确认图中该楼轮廓；保留候选。",
+  "sources": [
+   "TASK06.2 grades.csv#H16",
+   "TASK06.2 buildings.csv#H16",
+   "building_inventory.csv#H16",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -954.39801,
+   30.833890000000004,
+   402.30173
+  ],
+  "cameraEye": [
+   -1032.2129723369549,
+   119.88917758656285,
+   460.06834631340325
+  ],
+  "walkSpawn": {
+   "position": [
+    -1013.63861,
+    28.151658432082478,
+    421.8409574
+   ],
+   "yaw": -1.2522035970210912,
+   "pitch": 0.016546039070892665
+  },
+  "images": [
+   {
+    "url": "views/places/H16.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T40",
+   "T37",
+   "T38"
+  ],
+  "pinyin": [
+   "xueshengsushe16haolou",
+   "xsss16hl",
+   "gongyuyizutuan16haolou",
+   "gyyzt16hl",
+   "xuesu16",
+   "xs16",
+   "sushe16",
+   "ss16",
+   "su16",
+   "s16",
+   "16haosushe",
+   "16hss",
+   "16haolou",
+   "16hl",
+   "16haosushelou",
+   "16hssl",
+   "sushe16haolou",
+   "ss16hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H17",
+  "name": "学生宿舍17号楼",
+  "aliases": [
+   "公寓二组团17号楼",
+   "学宿17",
+   "宿舍17",
+   "宿17",
+   "17号宿舍",
+   "17号楼",
+   "17号宿舍楼",
+   "宿舍17号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿17。校图使用“公寓二组团17号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -798.42047,
+   13.64079,
+   356.97043
+  ],
+  "confidence": "B",
+  "note": "蓝点与长翼对应。外侧受遮挡，分窗、机位和屋面构件数量为估计",
+  "sources": [
+   "TASK06.2 grades.csv#H17",
+   "TASK06.2 buildings.csv#H17",
+   "building_inventory.csv#H17",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_1 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -753.7273849999999,
+   21.675,
+   338.511475
+  ],
+  "cameraEye": [
+   -832.5717976616102,
+   98.00129489548986,
+   364.63967801718513
+  ],
+  "walkSpawn": {
+   "position": [
+    -810.93359,
+    14.415616669362382,
+    338.511475
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.09774304174678573
+  },
+  "images": [
+   {
+    "url": "views/places/H17.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H19",
+   "H18",
+   "H23"
+  ],
+  "pinyin": [
+   "xueshengsushe17haolou",
+   "xsss17hl",
+   "gongyuerzutuan17haolou",
+   "gyezt17hl",
+   "xuesu17",
+   "xs17",
+   "sushe17",
+   "ss17",
+   "su17",
+   "s17",
+   "17haosushe",
+   "17hss",
+   "17haolou",
+   "17hl",
+   "17haosushelou",
+   "17hssl",
+   "sushe17haolou",
+   "ss17hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H18",
+  "name": "学生宿舍18号楼",
+  "aliases": [
+   "公寓二组团18号楼",
+   "学宿18",
+   "宿舍18",
+   "宿18",
+   "18号宿舍",
+   "18号楼",
+   "18号宿舍楼",
+   "宿舍18号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿18。校图使用“公寓二组团18号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -750.23242,
+   13.76528,
+   352.19717
+  ],
+  "confidence": "C",
+  "note": "横翼分号据校图蓝点。被遮挡较多，仅作组团形体修订，不计独立重建",
+  "sources": [
+   "TASK06.2 grades.csv#H18",
+   "TASK06.2 buildings.csv#H18",
+   "building_inventory.csv#H18",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_1 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -788.886715,
+   20.6375,
+   351.544985
+  ],
+  "cameraEye": [
+   -810.2351223828583,
+   51.87124868448941,
+   325.09610956786776
+  ],
+  "walkSpawn": {
+   "position": [
+    -794.3533465,
+    13.699095078643799,
+    336.98145
+   ],
+   "yaw": -2.7825026124549606,
+   "pitch": 0.32770727891924895
+  },
+  "images": [
+   {
+    "url": "views/places/H18.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H19",
+   "H17",
+   "H23"
+  ],
+  "pinyin": [
+   "xueshengsushe18haolou",
+   "xsss18hl",
+   "gongyuerzutuan18haolou",
+   "gyezt18hl",
+   "xuesu18",
+   "xs18",
+   "sushe18",
+   "ss18",
+   "su18",
+   "s18",
+   "18haosushe",
+   "18hss",
+   "18haolou",
+   "18hl",
+   "18haosushelou",
+   "18hssl",
+   "sushe18haolou",
+   "ss18hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H19",
+  "name": "学生宿舍19号楼",
+  "aliases": [
+   "公寓二组团19号楼",
+   "学宿19",
+   "宿舍19",
+   "宿19",
+   "19号宿舍",
+   "19号楼",
+   "19号宿舍楼",
+   "宿舍19号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿19。校图使用“公寓二组团19号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -769.92963,
+   12.60873,
+   377.82999
+  ],
+  "confidence": "B",
+  "note": "山墙与入口可见，长边开间和坡地接缝估算，低厅为组团共用",
+  "sources": [
+   "TASK06.2 grades.csv#H19",
+   "TASK06.2 buildings.csv#H19",
+   "building_inventory.csv#H19",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_1 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -769.80765,
+   20.855,
+   369.80262500000003
+  ],
+  "cameraEye": [
+   -704.8761129709434,
+   83.71276602290921,
+   348.2850015636456
+  ],
+  "walkSpawn": {
+   "position": [
+    -723.36908,
+    13.23769113355236,
+    369.80262500000003
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.12779864724192125
+  },
+  "images": [
+   {
+    "url": "views/places/H19.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H18",
+   "H17",
+   "H23"
+  ],
+  "pinyin": [
+   "xueshengsushe19haolou",
+   "xsss19hl",
+   "gongyuerzutuan19haolou",
+   "gyezt19hl",
+   "xuesu19",
+   "xs19",
+   "sushe19",
+   "ss19",
+   "su19",
+   "s19",
+   "19haosushe",
+   "19hss",
+   "19haolou",
+   "19hl",
+   "19haosushelou",
+   "19hssl",
+   "sushe19haolou",
+   "ss19hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H20",
+  "name": "学生宿舍20号楼",
+  "aliases": [
+   "公寓三组团20号楼",
+   "学宿20",
+   "宿舍20",
+   "宿20",
+   "20号宿舍",
+   "20号楼",
+   "20号宿舍楼",
+   "宿舍20号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿20。校图使用“公寓三组团20号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -664.0473,
+   8.26015,
+   368.9509
+  ],
+  "confidence": "B",
+  "note": "蓝点与长翼对应。外侧受遮挡，分窗、机位和屋面构件数量为估计",
+  "sources": [
+   "TASK06.2 grades.csv#H20",
+   "TASK06.2 buildings.csv#H20",
+   "building_inventory.csv#H20",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_2 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -656.07852,
+   17.064999999999998,
+   354.599655
+  ],
+  "cameraEye": [
+   -574.8323110532097,
+   98.9876614881488,
+   317.89845882325307
+  ],
+  "walkSpawn": {
+   "position": [
+    -595.71521,
+    3.6207477411866806,
+    348.28143670000003
+   ],
+   "yaw": 1.6750864184848664,
+   "pitch": 0.1919340474220081
+  },
+  "images": [
+   {
+    "url": "views/places/H20.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H21",
+   "H22",
+   "H26"
+  ],
+  "pinyin": [
+   "xueshengsushe20haolou",
+   "xsss20hl",
+   "gongyusanzutuan20haolou",
+   "gyszt20hl",
+   "xuesu20",
+   "xs20",
+   "sushe20",
+   "ss20",
+   "su20",
+   "s20",
+   "20haosushe",
+   "20hss",
+   "20haolou",
+   "20hl",
+   "20haosushelou",
+   "20hssl",
+   "sushe20haolou",
+   "ss20hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H21",
+  "name": "学生宿舍21号楼",
+  "aliases": [
+   "公寓三组团21号楼",
+   "学宿21",
+   "宿舍21",
+   "宿21",
+   "21号宿舍",
+   "21号楼",
+   "21号宿舍楼",
+   "宿舍21号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿21。校图使用“公寓三组团21号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -663.34778,
+   7.6031,
+   388.58774
+  ],
+  "confidence": "C",
+  "note": "横翼分号据校图蓝点。被遮挡较多，仅作组团形体修订，不计独立重建",
+  "sources": [
+   "TASK06.2 grades.csv#H21",
+   "TASK06.2 buildings.csv#H21",
+   "building_inventory.csv#H21",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_2 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -626.870725,
+   16.0275,
+   382.416855
+  ],
+  "cameraEye": [
+   -595.4146264071834,
+   48.50932114869529,
+   366.29279334666813
+  ],
+  "walkSpawn": {
+   "position": [
+    -599.97009,
+    6.064857088804016,
+    378.2502315
+   ],
+   "yaw": 1.7244646302857625,
+   "pitch": 0.29637751194213025
+  },
+  "images": [
+   {
+    "url": "views/places/H21.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H22",
+   "H20",
+   "H26"
+  ],
+  "pinyin": [
+   "xueshengsushe21haolou",
+   "xsss21hl",
+   "gongyusanzutuan21haolou",
+   "gyszt21hl",
+   "xuesu21",
+   "xs21",
+   "sushe21",
+   "ss21",
+   "su21",
+   "s21",
+   "21haosushe",
+   "21hss",
+   "21haolou",
+   "21hl",
+   "21haosushelou",
+   "21hssl",
+   "sushe21haolou",
+   "ss21hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H22",
+  "name": "学生宿舍22号楼",
+  "aliases": [
+   "公寓三组团22号楼",
+   "学宿22",
+   "宿舍22",
+   "宿22",
+   "22号宿舍",
+   "22号楼",
+   "22号宿舍楼",
+   "宿舍22号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿22。校图使用“公寓三组团22号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -664.87451,
+   7.85937,
+   406.8981
+  ],
+  "confidence": "B",
+  "note": "山墙与入口可见，长边开间和坡地接缝估算，低厅为组团共用",
+  "sources": [
+   "TASK06.2 grades.csv#H22",
+   "TASK06.2 buildings.csv#H22",
+   "building_inventory.csv#H22",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_2 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -654.78946,
+   16.244999999999997,
+   388.11332500000003
+  ],
+  "cameraEye": [
+   -727.9669208302008,
+   87.08533308740235,
+   412.36356022034005
+  ],
+  "walkSpawn": {
+   "position": [
+    -701.7937,
+    8.944233474223745,
+    388.11332500000003
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.11964405235950924
+  },
+  "images": [
+   {
+    "url": "views/places/H22.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H21",
+   "H20",
+   "H26"
+  ],
+  "pinyin": [
+   "xueshengsushe22haolou",
+   "xsss22hl",
+   "gongyusanzutuan22haolou",
+   "gyszt22hl",
+   "xuesu22",
+   "xs22",
+   "sushe22",
+   "ss22",
+   "su22",
+   "s22",
+   "22haosushe",
+   "22hss",
+   "22haolou",
+   "22hl",
+   "22haosushelou",
+   "22hssl",
+   "sushe22haolou",
+   "ss22hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H23",
+  "name": "学生宿舍23号楼",
+  "aliases": [
+   "公寓四组团23号楼",
+   "学宿23",
+   "宿舍23",
+   "宿23",
+   "23号宿舍",
+   "23号楼",
+   "23号宿舍楼",
+   "宿舍23号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿23。校图使用“公寓四组团23号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -784.75336,
+   10.23556,
+   424.86713
+  ],
+  "confidence": "B",
+  "note": "山墙与入口可见，长边开间和坡地接缝估算，低厅为组团共用",
+  "sources": [
+   "TASK06.2 grades.csv#H23",
+   "TASK06.2 buildings.csv#H23",
+   "building_inventory.csv#H23",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_4 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -785.1883849999999,
+   19.235,
+   427.43942
+  ],
+  "cameraEye": [
+   -717.2683465044807,
+   84.98582130133215,
+   404.93143884016274
+  ],
+  "walkSpawn": {
+   "position": [
+    -739.54639,
+    9.567339363737949,
+    427.43942
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.17388997407076406
+  },
+  "images": [
+   {
+    "url": "views/places/H23.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H24",
+   "H25",
+   "H19"
+  ],
+  "pinyin": [
+   "xueshengsushe23haolou",
+   "xsss23hl",
+   "gongyusizutuan23haolou",
+   "gyszt23hl",
+   "xuesu23",
+   "xs23",
+   "sushe23",
+   "ss23",
+   "su23",
+   "s23",
+   "23haosushe",
+   "23hss",
+   "23haolou",
+   "23hl",
+   "23haosushelou",
+   "23hssl",
+   "sushe23haolou",
+   "ss23hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H24",
+  "name": "学生宿舍24号楼",
+  "aliases": [
+   "公寓四组团24号楼",
+   "学宿24",
+   "宿舍24",
+   "宿24",
+   "24号宿舍",
+   "24号楼",
+   "24号宿舍楼",
+   "宿舍24号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿24。校图使用“公寓四组团24号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -772.78253,
+   11.24985,
+   450.81033
+  ],
+  "confidence": "C",
+  "note": "横翼分号据校图蓝点。被遮挡较多，仅作组团形体修订，不计独立重建",
+  "sources": [
+   "TASK06.2 grades.csv#H24",
+   "TASK06.2 buildings.csv#H24",
+   "building_inventory.csv#H24",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_4 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -810.518555,
+   18.197499999999998,
+   433.342315
+  ],
+  "cameraEye": [
+   -839.5336520322289,
+   46.28591841473269,
+   442.9576107480338
+  ],
+  "walkSpawn": {
+   "position": [
+    -836.0412,
+    13.336738980331422,
+    433.342315
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.12514308273605904
+  },
+  "images": [
+   {
+    "url": "views/places/H24.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H25",
+   "H23",
+   "H19"
+  ],
+  "pinyin": [
+   "xueshengsushe24haolou",
+   "xsss24hl",
+   "gongyusizutuan24haolou",
+   "gyszt24hl",
+   "xuesu24",
+   "xs24",
+   "sushe24",
+   "ss24",
+   "su24",
+   "s24",
+   "24haosushe",
+   "24hss",
+   "24haolou",
+   "24hl",
+   "24haosushelou",
+   "24hssl",
+   "sushe24haolou",
+   "ss24hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H25",
+  "name": "学生宿舍25号楼",
+  "aliases": [
+   "公寓四组团25号楼",
+   "学宿25",
+   "宿舍25",
+   "宿25",
+   "25号宿舍",
+   "25号楼",
+   "25号宿舍楼",
+   "宿舍25号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿25。校图使用“公寓四组团25号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -786.69397,
+   11.74938,
+   466.06943
+  ],
+  "confidence": "B",
+  "note": "蓝点与长翼对应。外侧受遮挡，分窗、机位和屋面构件数量为估计",
+  "sources": [
+   "TASK06.2 grades.csv#H25",
+   "TASK06.2 buildings.csv#H25",
+   "building_inventory.csv#H25",
+   "M04",
+   "M05",
+   "A26",
+   "A04",
+   "参考影像 H17.jpg",
+   "VR S24_4 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -782.79837,
+   18.415,
+   457.06476
+  ],
+  "cameraEye": [
+   -756.7963332285868,
+   94.37273521787583,
+   535.5284536531476
+  ],
+  "walkSpawn": {
+   "position": [
+    -782.79837,
+    12.542062751867817,
+    492.42142
+   ],
+   "yaw": 0,
+   "pitch": 0.11887510393423302
+  },
+  "images": [
+   {
+    "url": "views/places/H25.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H24",
+   "H23",
+   "H19"
+  ],
+  "pinyin": [
+   "xueshengsushe25haolou",
+   "xsss25hl",
+   "gongyusizutuan25haolou",
+   "gyszt25hl",
+   "xuesu25",
+   "xs25",
+   "sushe25",
+   "ss25",
+   "su25",
+   "s25",
+   "25haosushe",
+   "25hss",
+   "25haolou",
+   "25hl",
+   "25haosushelou",
+   "25hssl",
+   "sushe25haolou",
+   "ss25hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H26",
+  "name": "学生宿舍26号楼",
+  "aliases": [
+   "公寓五组团26号楼",
+   "学宿26",
+   "宿舍26",
+   "宿26",
+   "26号宿舍",
+   "26号楼",
+   "26号宿舍楼",
+   "宿舍26号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿26。校图使用“公寓五组团26号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -666.92499,
+   8.36427,
+   446.285
+  ],
+  "confidence": "B",
+  "note": "山墙与入口可见，长边开间和坡地接缝估算，低厅为组团共用",
+  "sources": [
+   "TASK06.2 grades.csv#H26",
+   "TASK06.2 buildings.csv#H26",
+   "building_inventory.csv#H26",
+   "M04",
+   "M05",
+   "A26",
+   "参考影像 H17.jpg",
+   "VR S24_3 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -666.1119100000001,
+   16.525,
+   449.00079
+  ],
+  "cameraEye": [
+   -598.1808472419079,
+   82.28649347311631,
+   426.4891555163457
+  ],
+  "walkSpawn": {
+   "position": [
+    -617.91962,
+    6.243946593935908,
+    449.00079
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.1772173122870544
+  },
+  "images": [
+   {
+    "url": "views/places/H26.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H27",
+   "H22",
+   "H28"
+  ],
+  "pinyin": [
+   "xueshengsushe26haolou",
+   "xsss26hl",
+   "gongyuwuzutuan26haolou",
+   "gywzt26hl",
+   "xuesu26",
+   "xs26",
+   "sushe26",
+   "ss26",
+   "su26",
+   "s26",
+   "26haosushe",
+   "26hss",
+   "26haolou",
+   "26hl",
+   "26haosushelou",
+   "26hssl",
+   "sushe26haolou",
+   "ss26hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H27",
+  "name": "学生宿舍27号楼",
+  "aliases": [
+   "公寓五组团27号楼",
+   "学宿27",
+   "宿舍27",
+   "宿27",
+   "27号宿舍",
+   "27号楼",
+   "27号宿舍楼",
+   "宿舍27号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿27。校图使用“公寓五组团27号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -675.61865,
+   8.23911,
+   475.9549
+  ],
+  "confidence": "C",
+  "note": "横翼分号据校图蓝点。被遮挡较多，仅作组团形体修订，不计独立重建",
+  "sources": [
+   "TASK06.2 grades.csv#H27",
+   "TASK06.2 buildings.csv#H27",
+   "building_inventory.csv#H27",
+   "M04",
+   "M05",
+   "A26",
+   "参考影像 H17.jpg",
+   "VR S24_3 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -647.31375,
+   16.307499999999997,
+   468.756945
+  ],
+  "cameraEye": [
+   -615.7571439724348,
+   46.85625718204817,
+   458.29942009762965
+  ],
+  "walkSpawn": {
+   "position": [
+    -621.21234,
+    6.1571248493707165,
+    468.756945
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.3148353109209559
+  },
+  "images": [
+   {
+    "url": "views/places/H27.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H28",
+   "H26",
+   "H22"
+  ],
+  "pinyin": [
+   "xueshengsushe27haolou",
+   "xsss27hl",
+   "gongyuwuzutuan27haolou",
+   "gywzt27hl",
+   "xuesu27",
+   "xs27",
+   "sushe27",
+   "ss27",
+   "su27",
+   "s27",
+   "27haosushe",
+   "27hss",
+   "27haolou",
+   "27hl",
+   "27haosushelou",
+   "27hssl",
+   "sushe27haolou",
+   "ss27hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H28",
+  "name": "学生宿舍28号楼",
+  "aliases": [
+   "公寓五组团28号楼",
+   "学宿28",
+   "宿舍28",
+   "宿28",
+   "28号宿舍",
+   "28号楼",
+   "28号宿舍楼",
+   "宿舍28号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿28。校图使用“公寓五组团28号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -680.28186,
+   7.91628,
+   493.27432
+  ],
+  "confidence": "B",
+  "note": "蓝点与长翼对应。外侧受遮挡，分窗、机位和屋面构件数量为估计",
+  "sources": [
+   "TASK06.2 grades.csv#H28",
+   "TASK06.2 buildings.csv#H28",
+   "building_inventory.csv#H28",
+   "M04",
+   "M05",
+   "A26",
+   "参考影像 H17.jpg",
+   "VR S24_3 · 宿舍区1",
+   "VR S24_5 · 宿舍区1",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -680.369295,
+   16.525,
+   482.23378
+  ],
+  "cameraEye": [
+   -654.4494964861688,
+   92.24249896834274,
+   560.4493116531397
+  ],
+  "walkSpawn": {
+   "position": [
+    -680.369295,
+    5.239567171192806,
+    517.9869100000001
+   ],
+   "yaw": 0,
+   "pitch": 0.2632448181290595
+  },
+  "images": [
+   {
+    "url": "views/places/H28.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H27",
+   "H26",
+   "H35"
+  ],
+  "pinyin": [
+   "xueshengsushe28haolou",
+   "xsss28hl",
+   "gongyuwuzutuan28haolou",
+   "gywzt28hl",
+   "xuesu28",
+   "xs28",
+   "sushe28",
+   "ss28",
+   "su28",
+   "s28",
+   "28haosushe",
+   "28hss",
+   "28haolou",
+   "28hl",
+   "28haosushelou",
+   "28hssl",
+   "sushe28haolou",
+   "ss28hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H29",
+  "name": "学生宿舍29号楼",
+  "aliases": [
+   "公寓六组团29号楼",
+   "学宿29",
+   "宿舍29",
+   "宿29",
+   "29号宿舍",
+   "29号楼",
+   "29号宿舍楼",
+   "宿舍29号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿29。校图使用“公寓六组团29号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -674.32416,
+   4.71974,
+   634.0639
+  ],
+  "confidence": "U",
+  "note": "校图共用泉南全景，未确认图中该楼轮廓；保留候选。",
+  "sources": [
+   "TASK06.2 grades.csv#H29",
+   "TASK06.2 buildings.csv#H29",
+   "building_inventory.csv#H29",
+   "M04",
+   "M05",
+   "A26",
+   "参考影像 H17.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -673.190245,
+   14.034324999999999,
+   633.80423
+  ],
+  "cameraEye": [
+   -699.3931151210614,
+   90.57873912036362,
+   554.7345020365148
+  ],
+  "walkSpawn": {
+   "position": [
+    -673.190245,
+    4.185705249629895,
+    600.79321
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.2434346196449437
+  },
+  "images": [
+   {
+    "url": "views/places/H29.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H32",
+   "H35",
+   "H36"
+  ],
+  "pinyin": [
+   "xueshengsushe29haolou",
+   "xsss29hl",
+   "gongyuliuzutuan29haolou",
+   "gylzt29hl",
+   "xuesu29",
+   "xs29",
+   "sushe29",
+   "ss29",
+   "su29",
+   "s29",
+   "29haosushe",
+   "29hss",
+   "29haolou",
+   "29hl",
+   "29haosushelou",
+   "29hssl",
+   "sushe29haolou",
+   "ss29hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H30",
+  "name": "学生宿舍30号楼",
+  "aliases": [
+   "公寓六组团30号楼",
+   "学宿30",
+   "宿舍30",
+   "宿30",
+   "30号宿舍",
+   "30号楼",
+   "30号宿舍楼",
+   "宿舍30号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿30。校图使用“公寓六组团30号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -679.39996,
+   4.06705,
+   658.6543
+  ],
+  "confidence": "U",
+  "note": "校图共用泉南全景，未确认图中该楼轮廓；保留候选。",
+  "sources": [
+   "TASK06.2 grades.csv#H30",
+   "TASK06.2 buildings.csv#H30",
+   "building_inventory.csv#H30",
+   "M04",
+   "M05",
+   "A26",
+   "参考影像 H17.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -678.94623,
+   13.688725,
+   658.516725
+  ],
+  "cameraEye": [
+   -600.4404124682277,
+   89.68723875212464,
+   632.5007288215036
+  ],
+  "walkSpawn": {
+   "position": [
+    -620.2193,
+    3.3917221510084343,
+    658.516725
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.14619042224906678
+  },
+  "images": [
+   {
+    "url": "views/places/H30.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H32",
+   "H35",
+   "H36"
+  ],
+  "pinyin": [
+   "xueshengsushe30haolou",
+   "xsss30hl",
+   "gongyuliuzutuan30haolou",
+   "gylzt30hl",
+   "xuesu30",
+   "xs30",
+   "sushe30",
+   "ss30",
+   "su30",
+   "s30",
+   "30haosushe",
+   "30hss",
+   "30haolou",
+   "30hl",
+   "30haosushelou",
+   "30hssl",
+   "sushe30haolou",
+   "ss30hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H31",
+  "name": "学生宿舍31号楼",
+  "aliases": [
+   "公寓六组团31号楼",
+   "学宿31",
+   "宿舍31",
+   "宿31",
+   "31号宿舍",
+   "31号楼",
+   "31号宿舍楼",
+   "宿舍31号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿31。校图使用“公寓六组团31号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -684.04327,
+   4.29733,
+   678.28467
+  ],
+  "confidence": "U",
+  "note": "校图共用泉南全景，未确认图中该楼轮廓；保留候选。",
+  "sources": [
+   "TASK06.2 grades.csv#H31",
+   "TASK06.2 buildings.csv#H31",
+   "building_inventory.csv#H31",
+   "M04",
+   "M05",
+   "A26",
+   "参考影像 H17.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -683.914795,
+   13.813355,
+   678.289095
+  ],
+  "cameraEye": [
+   -657.6100715982269,
+   90.65530521706955,
+   757.6661752176792
+  ],
+  "walkSpawn": {
+   "position": [
+    -683.914795,
+    4.330887485714353,
+    709.64148
+   ],
+   "yaw": 0,
+   "pitch": 0.24480968531676378
+  },
+  "images": [
+   {
+    "url": "views/places/H31.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H32",
+   "H36",
+   "H35"
+  ],
+  "pinyin": [
+   "xueshengsushe31haolou",
+   "xsss31hl",
+   "gongyuliuzutuan31haolou",
+   "gylzt31hl",
+   "xuesu31",
+   "xs31",
+   "sushe31",
+   "ss31",
+   "su31",
+   "s31",
+   "31haosushe",
+   "31hss",
+   "31haolou",
+   "31hl",
+   "31haosushelou",
+   "31hssl",
+   "sushe31haolou",
+   "ss31hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H32",
+  "name": "学生宿舍32号楼",
+  "aliases": [
+   "公寓七组团32号楼",
+   "学宿32",
+   "宿舍32",
+   "宿32",
+   "32号宿舍",
+   "32号楼",
+   "32号宿舍楼",
+   "宿舍32号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿32。校图使用“公寓七组团32号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -606.79376,
+   4.63096,
+   570.02618
+  ],
+  "confidence": "B",
+  "note": "分段和西端转向估算。前场雕塑资料不足，未建。",
+  "sources": [
+   "TASK06.2 grades.csv#H32",
+   "TASK06.2 buildings.csv#H32",
+   "building_inventory.csv#H32",
+   "M04",
+   "M05",
+   "参考影像 H32.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -610.117125,
+   12.81096,
+   564.92044
+  ],
+  "cameraEye": [
+   -567.0386166657686,
+   138.65286840119208,
+   694.9140597570417
+  ],
+  "walkSpawn": {
+   "position": [
+    -610.117125,
+    4.811459680256814,
+    624.49713
+   ],
+   "yaw": 0,
+   "pitch": 0.10617612826374907
+  },
+  "images": [
+   {
+    "url": "views/places/H32.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H28",
+   "H35",
+   "H27"
+  ],
+  "pinyin": [
+   "xueshengsushe32haolou",
+   "xsss32hl",
+   "gongyuqizutuan32haolou",
+   "gyqzt32hl",
+   "xuesu32",
+   "xs32",
+   "sushe32",
+   "ss32",
+   "su32",
+   "s32",
+   "32haosushe",
+   "32hss",
+   "32haolou",
+   "32hl",
+   "32haosushelou",
+   "32hssl",
+   "sushe32haolou",
+   "ss32hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H33",
+  "name": "学生宿舍33号楼",
+  "aliases": [
+   "学宿33",
+   "宿舍33",
+   "宿33",
+   "33号宿舍",
+   "33号楼",
+   "33号宿舍楼",
+   "宿舍33号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生宿舍33号楼已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "范围通知明确学宿33，是否与国际公寓相关待核。",
+  "sources": [
+   "TASK06.2 grades.csv#H33",
+   "TASK06.2 buildings.csv#H33",
+   "building_inventory.csv#H33",
+   "A03"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "xueshengsushe33haolou",
+   "xsss33hl",
+   "xuesu33",
+   "xs33",
+   "sushe33",
+   "ss33",
+   "su33",
+   "s33",
+   "33haosushe",
+   "33hss",
+   "33haolou",
+   "33hl",
+   "33haosushelou",
+   "33hssl",
+   "sushe33haolou",
+   "ss33hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H34A",
+  "name": "学生宿舍34A号楼",
+  "aliases": [
+   "学宿34A",
+   "宿舍34A",
+   "宿34A",
+   "34A号宿舍",
+   "34A号楼",
+   "34A号宿舍楼",
+   "宿舍34A号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿34A。",
+  "status": "placed",
+  "position": [
+   -582.59998,
+   13.95847,
+   -261.79999
+  ],
+  "confidence": "C",
+  "note": "仅有远处体块，手绘图与官网分号名称未能逐一对应。",
+  "sources": [
+   "TASK06.2 grades.csv#H34A",
+   "TASK06.2 buildings.csv#H34A",
+   "building_inventory.csv#H34A",
+   "A06",
+   "M05",
+   "M06",
+   "VR A03 · 泉山校区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -582.121645,
+   23.72179,
+   -261.652335
+  ],
+  "cameraEye": [
+   -604.3847687189223,
+   88.75732823229225,
+   -328.83349217627705
+  ],
+  "walkSpawn": {
+   "position": [
+    -582.121645,
+    14.467216478334546,
+    -298.61343
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.20291378428351994
+  },
+  "images": [
+   {
+    "url": "views/places/H34A.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H34B",
+   "H00",
+   "H34C"
+  ],
+  "pinyin": [
+   "xueshengsushe34ahaolou",
+   "xsss34ahl",
+   "xuesu34a",
+   "xs34a",
+   "sushe34a",
+   "ss34a",
+   "su34a",
+   "s34a",
+   "34ahaosushe",
+   "34ahss",
+   "34ahaolou",
+   "34ahl",
+   "34ahaosushelou",
+   "34ahssl",
+   "sushe34ahaolou",
+   "ss34ahl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H34B",
+  "name": "学生宿舍34B号楼",
+  "aliases": [
+   "学宿34B",
+   "宿舍34B",
+   "宿34B",
+   "34B号宿舍",
+   "34B号楼",
+   "34B号宿舍楼",
+   "宿舍34B号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿34B。",
+  "status": "placed",
+  "position": [
+   -582.59998,
+   12.56765,
+   -207.39999
+  ],
+  "confidence": "C",
+  "note": "仅有远处体块，手绘图与官网分号名称未能逐一对应。",
+  "sources": [
+   "TASK06.2 grades.csv#H34B",
+   "TASK06.2 buildings.csv#H34B",
+   "building_inventory.csv#H34B",
+   "A06",
+   "M05",
+   "M06",
+   "VR A03 · 泉山校区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -582.121645,
+   21.870445,
+   -207.25233500000002
+  ],
+  "cameraEye": [
+   -514.7036220952327,
+   87.1352839884659,
+   -229.59395351180464
+  ],
+  "walkSpawn": {
+   "position": [
+    -533.07532,
+    9.881371960903769,
+    -207.25233500000002
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.2077603839606601
+  },
+  "images": [
+   {
+    "url": "views/places/H34B.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H34C",
+   "H34A",
+   "H00"
+  ],
+  "pinyin": [
+   "xueshengsushe34bhaolou",
+   "xsss34bhl",
+   "xuesu34b",
+   "xs34b",
+   "sushe34b",
+   "ss34b",
+   "su34b",
+   "s34b",
+   "34bhaosushe",
+   "34bhss",
+   "34bhaolou",
+   "34bhl",
+   "34bhaosushelou",
+   "34bhssl",
+   "sushe34bhaolou",
+   "ss34bhl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H34C",
+  "name": "学生宿舍34C号楼",
+  "aliases": [
+   "学宿34C",
+   "宿舍34C",
+   "宿34C",
+   "34C号宿舍",
+   "34C号楼",
+   "34C号宿舍楼",
+   "宿舍34C号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "学生住宿用楼，楼号为学宿34C。",
+  "status": "placed",
+  "position": [
+   -582.70001,
+   10.90224,
+   -162.10001
+  ],
+  "confidence": "C",
+  "note": "仅有远处体块，手绘图与官网分号名称未能逐一对应。",
+  "sources": [
+   "TASK06.2 grades.csv#H34C",
+   "TASK06.2 buildings.csv#H34C",
+   "building_inventory.csv#H34C",
+   "A06",
+   "M05",
+   "M06",
+   "VR A03 · 泉山校区2"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -582.121645,
+   20.730625,
+   -161.950585
+  ],
+  "cameraEye": [
+   -559.8688547096218,
+   85.7359769881858,
+   -94.80060995683043
+  ],
+  "walkSpawn": {
+   "position": [
+    -582.121645,
+    10.480282118225098,
+    -137.98773
+   ],
+   "yaw": 0,
+   "pitch": 0.3445841872965466
+  },
+  "images": [
+   {
+    "url": "views/places/H34C.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H10",
+   "H34B",
+   "H11"
+  ],
+  "pinyin": [
+   "xueshengsushe34chaolou",
+   "xsss34chl",
+   "xuesu34c",
+   "xs34c",
+   "sushe34c",
+   "ss34c",
+   "su34c",
+   "s34c",
+   "34chaosushe",
+   "34chss",
+   "34chaolou",
+   "34chl",
+   "34chaosushelou",
+   "34chssl",
+   "sushe34chaolou",
+   "ss34chl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H35",
+  "name": "学生宿舍35号楼",
+  "aliases": [
+   "公寓九组团35号楼",
+   "学宿35",
+   "宿舍35",
+   "宿35",
+   "35号宿舍",
+   "35号楼",
+   "35号宿舍楼",
+   "宿舍35号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿35。校图使用“公寓九组团35号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -718,
+   7.33201,
+   541
+  ],
+  "confidence": "B",
+  "note": "官网共用一图，约18道主窗层及局部出屋顶构件，非实测层数。两楼分缝、入口与背面未核。",
+  "sources": [
+   "TASK06.2 grades.csv#H35",
+   "TASK06.2 buildings.csv#H35",
+   "building_inventory.csv#H35",
+   "M04",
+   "M05",
+   "A04",
+   "参考影像 H35.jpg",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -718.382115,
+   33.93701,
+   541.4539199999999
+  ],
+  "cameraEye": [
+   -692.6465534488692,
+   109.11631180505225,
+   619.113498566541
+  ],
+  "walkSpawn": {
+   "position": [
+    -718.382115,
+    7.584887134231894,
+    574.19812
+   ],
+   "yaw": 0,
+   "pitch": 0.646309188819136
+  },
+  "images": [
+   {
+    "url": "views/places/H35.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H28",
+   "H36",
+   "H27"
+  ],
+  "pinyin": [
+   "xueshengsushe35haolou",
+   "xsss35hl",
+   "gongyujiuzutuan35haolou",
+   "gyjzt35hl",
+   "xuesu35",
+   "xs35",
+   "sushe35",
+   "ss35",
+   "su35",
+   "s35",
+   "35haosushe",
+   "35hss",
+   "35haolou",
+   "35hl",
+   "35haosushelou",
+   "35hssl",
+   "sushe35haolou",
+   "ss35hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H36",
+  "name": "学生宿舍36号楼",
+  "aliases": [
+   "公寓九组团36号楼",
+   "学宿36",
+   "宿舍36",
+   "宿36",
+   "36号宿舍",
+   "36号楼",
+   "36号宿舍楼",
+   "宿舍36号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F07",
+  "description": "学生住宿用楼，楼号为学宿36。校图使用“公寓九组团36号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -780.9021,
+   13.09387,
+   580.07947
+  ],
+  "confidence": "B",
+  "note": "官网共用一图，约18道主窗层及局部出屋顶构件，非实测层数。两楼分缝、入口与背面未核。",
+  "sources": [
+   "TASK06.2 grades.csv#H36",
+   "TASK06.2 buildings.csv#H36",
+   "building_inventory.csv#H36",
+   "M04",
+   "M05",
+   "A04",
+   "参考影像 H35.jpg",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": [
+   -781.28421,
+   39.698865000000005,
+   580.7101150000001
+  ],
+  "cameraEye": [
+   -753.8068528778505,
+   119.96633924131976,
+   663.625732364282
+  ],
+  "walkSpawn": {
+   "position": [
+    -781.28421,
+    14.400225725927482,
+    614.2132
+   ],
+   "yaw": 0,
+   "pitch": 0.6146510546866305
+  },
+  "images": [
+   {
+    "url": "views/places/H36.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H35",
+   "H25",
+   "H24"
+  ],
+  "pinyin": [
+   "xueshengsushe36haolou",
+   "xsss36hl",
+   "gongyujiuzutuan36haolou",
+   "gyjzt36hl",
+   "xuesu36",
+   "xs36",
+   "sushe36",
+   "ss36",
+   "su36",
+   "s36",
+   "36haosushe",
+   "36hss",
+   "36haolou",
+   "36hl",
+   "36haosushelou",
+   "36hssl",
+   "sushe36haolou",
+   "ss36hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H37",
+  "name": "学生宿舍37号楼",
+  "aliases": [
+   "公寓十组团37号楼",
+   "学宿37",
+   "宿舍37",
+   "宿37",
+   "37号宿舍",
+   "37号楼",
+   "37号宿舍楼",
+   "宿舍37号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿37。校图使用“公寓十组团37号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1286.69995,
+   20.50868,
+   627.20001
+  ],
+  "confidence": "B",
+  "note": "主立面按组团航拍逐翼对应，设备类型、背面与塔宽估算。校图与旧资料南侧编号有冲突，未外推至其他组团。",
+  "sources": [
+   "TASK06.2 grades.csv#H37",
+   "TASK06.2 buildings.csv#H37",
+   "building_inventory.csv#H37",
+   "M04",
+   "M05",
+   "A04",
+   "A05",
+   "M06",
+   "参考影像 H37.jpg",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1286.699955,
+   28.94618,
+   627.117615
+  ],
+  "cameraEye": [
+   -1225.3637495484752,
+   92.44388549015746,
+   595.2940185531701
+  ],
+  "walkSpawn": {
+   "position": [
+    -1236.06116,
+    22.787454346419505,
+    619.0180323
+   ],
+   "yaw": 1.7294010543951535,
+   "pitch": 0.08769395870036618
+  },
+  "images": [
+   {
+    "url": "views/places/H37.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H38",
+   "H39",
+   "H40"
+  ],
+  "pinyin": [
+   "xueshengsushe37haolou",
+   "xsss37hl",
+   "gongyushizutuan37haolou",
+   "gyszt37hl",
+   "xuesu37",
+   "xs37",
+   "sushe37",
+   "ss37",
+   "su37",
+   "s37",
+   "37haosushe",
+   "37hss",
+   "37haolou",
+   "37hl",
+   "37haosushelou",
+   "37hssl",
+   "sushe37haolou",
+   "ss37hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H38",
+  "name": "学生宿舍38号楼",
+  "aliases": [
+   "公寓十组团38号楼",
+   "学宿38",
+   "宿舍38",
+   "宿38",
+   "38号宿舍",
+   "38号楼",
+   "38号宿舍楼",
+   "宿舍38号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿38。校图使用“公寓十组团38号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1300.69995,
+   16.84184,
+   660.09998
+  ],
+  "confidence": "B",
+  "note": "主立面按组团航拍逐翼对应，设备类型、背面与塔宽估算。校图与旧资料南侧编号有冲突，未外推至其他组团。",
+  "sources": [
+   "TASK06.2 grades.csv#H38",
+   "TASK06.2 buildings.csv#H38",
+   "building_inventory.csv#H38",
+   "M04",
+   "M05",
+   "A05",
+   "M06",
+   "参考影像 H37.jpg",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1300.6999500000002,
+   25.279339999999998,
+   653.390015
+  ],
+  "cameraEye": [
+   -1261.402641139097,
+   79.92032727096398,
+   698.0160252729189
+  ],
+  "walkSpawn": {
+   "position": [
+    -1285.4090106,
+    17.612447814853265,
+    689.35693
+   ],
+   "yaw": 0.40198840226288324,
+   "pitch": 0.15275479636015923
+  },
+  "images": [
+   {
+    "url": "views/places/H38.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H37",
+   "H40",
+   "H39"
+  ],
+  "pinyin": [
+   "xueshengsushe38haolou",
+   "xsss38hl",
+   "gongyushizutuan38haolou",
+   "gyszt38hl",
+   "xuesu38",
+   "xs38",
+   "sushe38",
+   "ss38",
+   "su38",
+   "s38",
+   "38haosushe",
+   "38hss",
+   "38haolou",
+   "38hl",
+   "38haosushelou",
+   "38hssl",
+   "sushe38haolou",
+   "ss38hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H39",
+  "name": "学生宿舍39号楼",
+  "aliases": [
+   "公寓十一组团39号楼",
+   "学宿39",
+   "宿舍39",
+   "宿39",
+   "39号宿舍",
+   "39号楼",
+   "39号宿舍楼",
+   "宿舍39号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿39。校图使用“公寓十一组团39号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1367.80005,
+   18.19854,
+   633
+  ],
+  "confidence": "B",
+  "note": "主立面按组团航拍逐翼对应，设备类型、背面与塔宽估算。校图与旧资料南侧编号有冲突，未外推至其他组团。",
+  "sources": [
+   "TASK06.2 grades.csv#H39",
+   "TASK06.2 buildings.csv#H39",
+   "building_inventory.csv#H39",
+   "M04",
+   "M05",
+   "A05",
+   "M06",
+   "参考影像 H37.jpg",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1367.8000499999998,
+   26.63604,
+   633.031405
+  ],
+  "cameraEye": [
+   -1389.2793749630764,
+   89.38192766053095,
+   568.2154373665669
+  ],
+  "walkSpawn": {
+   "position": [
+    -1367.8000499999998,
+    20.302767561133756,
+    602.76044
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.1534947511993802
+  },
+  "images": [
+   {
+    "url": "views/places/H39.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H40",
+   "H38",
+   "H41"
+  ],
+  "pinyin": [
+   "xueshengsushe39haolou",
+   "xsss39hl",
+   "gongyushiyizutuan39haolou",
+   "gysyzt39hl",
+   "xuesu39",
+   "xs39",
+   "sushe39",
+   "ss39",
+   "su39",
+   "s39",
+   "39haosushe",
+   "39hss",
+   "39haolou",
+   "39hl",
+   "39haosushelou",
+   "39hssl",
+   "sushe39haolou",
+   "ss39hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H40",
+  "name": "学生宿舍40号楼",
+  "aliases": [
+   "公寓十一组团40号楼",
+   "学宿40",
+   "宿舍40",
+   "宿40",
+   "40号宿舍",
+   "40号楼",
+   "40号宿舍楼",
+   "宿舍40号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿40。校图使用“公寓十一组团40号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1367.80005,
+   14.84302,
+   669.20001
+  ],
+  "confidence": "B",
+  "note": "主立面按组团航拍逐翼对应，设备类型、背面与塔宽估算。校图与旧资料南侧编号有冲突，未外推至其他组团。",
+  "sources": [
+   "TASK06.2 grades.csv#H40",
+   "TASK06.2 buildings.csv#H40",
+   "building_inventory.csv#H40",
+   "M04",
+   "M05",
+   "A05",
+   "M06",
+   "参考影像 H37.jpg",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1367.8000499999998,
+   23.28052,
+   659.713315
+  ],
+  "cameraEye": [
+   -1344.4898422378417,
+   91.3748237130951,
+   730.0541508706735
+  ],
+  "walkSpawn": {
+   "position": [
+    -1367.8000499999998,
+    12.563894730945073,
+    688.97296
+   ],
+   "yaw": 0,
+   "pitch": 0.30048516349687066
+  },
+  "images": [
+   {
+    "url": "views/places/H40.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H39",
+   "H38",
+   "H42"
+  ],
+  "pinyin": [
+   "xueshengsushe40haolou",
+   "xsss40hl",
+   "gongyushiyizutuan40haolou",
+   "gysyzt40hl",
+   "xuesu40",
+   "xs40",
+   "sushe40",
+   "ss40",
+   "su40",
+   "s40",
+   "40haosushe",
+   "40hss",
+   "40haolou",
+   "40hl",
+   "40haosushelou",
+   "40hssl",
+   "sushe40haolou",
+   "ss40hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H41",
+  "name": "学生宿舍41号楼",
+  "aliases": [
+   "公寓十二组团41号楼",
+   "学宿41",
+   "宿舍41",
+   "宿41",
+   "41号宿舍",
+   "41号楼",
+   "41号宿舍楼",
+   "宿舍41号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿41。校图使用“公寓十二组团41号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1442.30005,
+   17.26309,
+   637.90002
+  ],
+  "confidence": "B",
+  "note": "主立面按组团航拍逐翼对应，设备类型、背面与塔宽估算。校图与旧资料南侧编号有冲突，未外推至其他组团。",
+  "sources": [
+   "TASK06.2 grades.csv#H41",
+   "TASK06.2 buildings.csv#H41",
+   "building_inventory.csv#H41",
+   "M04",
+   "M05",
+   "A27",
+   "A05",
+   "M06",
+   "参考影像 H37.jpg",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1442.300045,
+   25.70059,
+   637.98636
+  ],
+  "cameraEye": [
+   -1463.4471487855851,
+   87.47598567732541,
+   574.172902320881
+  ],
+  "walkSpawn": {
+   "position": [
+    -1442.300045,
+    18.672495473483984,
+    608.10309
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.17806395816550014
+  },
+  "images": [
+   {
+    "url": "views/places/H41.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H42",
+   "H39",
+   "H40"
+  ],
+  "pinyin": [
+   "xueshengsushe41haolou",
+   "xsss41hl",
+   "gongyushierzutuan41haolou",
+   "gysezt41hl",
+   "xuesu41",
+   "xs41",
+   "sushe41",
+   "ss41",
+   "su41",
+   "s41",
+   "41haosushe",
+   "41hss",
+   "41haolou",
+   "41hl",
+   "41haosushelou",
+   "41hssl",
+   "sushe41haolou",
+   "ss41hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H42",
+  "name": "学生宿舍42号楼",
+  "aliases": [
+   "公寓十二组团42号楼",
+   "学宿42",
+   "宿舍42",
+   "宿42",
+   "42号宿舍",
+   "42号楼",
+   "42号宿舍楼",
+   "宿舍42号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿42。校图使用“公寓十二组团42号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1442.40002,
+   15.05683,
+   674.20001
+  ],
+  "confidence": "B",
+  "note": "主立面按组团航拍逐翼对应，设备类型、背面与塔宽估算。校图与旧资料南侧编号有冲突，未外推至其他组团。",
+  "sources": [
+   "TASK06.2 grades.csv#H42",
+   "TASK06.2 buildings.csv#H42",
+   "building_inventory.csv#H42",
+   "M04",
+   "M05",
+   "A27",
+   "A05",
+   "M06",
+   "参考影像 H37.jpg",
+   "参考影像 W03.png"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1442.400025,
+   23.494329999999998,
+   666.2111199999999
+  ],
+  "cameraEye": [
+   -1512.4703204759426,
+   91.32673378572795,
+   689.4316735416589
+  ],
+  "walkSpawn": {
+   "position": [
+    -1492.04187,
+    16.595268058453453,
+    666.2111199999999
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.10534720198287541
+  },
+  "images": [
+   {
+    "url": "views/places/H42.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H41",
+   "H40",
+   "H39"
+  ],
+  "pinyin": [
+   "xueshengsushe42haolou",
+   "xsss42hl",
+   "gongyushierzutuan42haolou",
+   "gysezt42hl",
+   "xuesu42",
+   "xs42",
+   "sushe42",
+   "ss42",
+   "su42",
+   "s42",
+   "42haosushe",
+   "42hss",
+   "42haolou",
+   "42hl",
+   "42haosushelou",
+   "42hssl",
+   "sushe42haolou",
+   "ss42hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H43",
+  "name": "学生宿舍43号楼",
+  "aliases": [
+   "公寓十三组团43号楼",
+   "学宿43",
+   "宿舍43",
+   "宿43",
+   "43号宿舍",
+   "43号楼",
+   "43号宿舍楼",
+   "宿舍43号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿43。校图使用“公寓十三组团43号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1363.12305,
+   12.87414,
+   698.7735
+  ],
+  "confidence": "U",
+  "note": "牛山后排楼号序列与旧表有冲突，不按对称关系推断。",
+  "sources": [
+   "TASK06.2 grades.csv#H43",
+   "TASK06.2 buildings.csv#H43",
+   "building_inventory.csv#H43",
+   "M04",
+   "M05",
+   "A05",
+   "参考影像 H37.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1363.10022,
+   22.18035,
+   701.253025
+  ],
+  "cameraEye": [
+   -1301.511171706826,
+   80.74708862946102,
+   684.8560173831426
+  ],
+  "walkSpawn": {
+   "position": [
+    -1300.55725,
+    17.27794846202677,
+    704.9977459
+   ],
+   "yaw": 1.510993352392603,
+   "pitch": 0.0518631580044517
+  },
+  "images": [
+   {
+    "url": "views/places/H43.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H40",
+   "H39",
+   "H38"
+  ],
+  "pinyin": [
+   "xueshengsushe43haolou",
+   "xsss43hl",
+   "gongyushisanzutuan43haolou",
+   "gysszt43hl",
+   "xuesu43",
+   "xs43",
+   "sushe43",
+   "ss43",
+   "su43",
+   "s43",
+   "43haosushe",
+   "43hss",
+   "43haolou",
+   "43hl",
+   "43haosushelou",
+   "43hssl",
+   "sushe43haolou",
+   "ss43hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H45",
+  "name": "学生宿舍45号楼",
+  "aliases": [
+   "学宿45",
+   "宿舍45",
+   "宿45",
+   "45号宿舍",
+   "45号楼",
+   "45号宿舍楼",
+   "宿舍45号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿45。",
+  "status": "placed",
+  "position": [
+   -1369.76782,
+   11.62527,
+   741.86566
+  ],
+  "confidence": "U",
+  "note": "地图搜索该号返回46号，保留疑点，未将46号定位截图算作45。",
+  "sources": [
+   "TASK06.2 grades.csv#H45",
+   "TASK06.2 buildings.csv#H45",
+   "building_inventory.csv#H45",
+   "M04",
+   "M05",
+   "A05",
+   "参考影像 H37.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1369.474855,
+   20.752665,
+   741.755435
+  ],
+  "cameraEye": [
+   -1352.974182408561,
+   68.95480126477611,
+   791.5478312906229
+  ],
+  "walkSpawn": {
+   "position": [
+    -1369.474855,
+    11.656777723388673,
+    767.94141
+   ],
+   "yaw": 0,
+   "pitch": 0.27703453777761483
+  },
+  "images": [
+   {
+    "url": "views/places/H45.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H40",
+   "H42",
+   "H38"
+  ],
+  "pinyin": [
+   "xueshengsushe45haolou",
+   "xsss45hl",
+   "xuesu45",
+   "xs45",
+   "sushe45",
+   "ss45",
+   "su45",
+   "s45",
+   "45haosushe",
+   "45hss",
+   "45haolou",
+   "45hl",
+   "45haosushelou",
+   "45hssl",
+   "sushe45haolou",
+   "ss45hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H46",
+  "name": "学生宿舍46号楼",
+  "aliases": [
+   "公寓十四组团46号楼",
+   "学宿46",
+   "宿舍46",
+   "宿46",
+   "46号宿舍",
+   "46号楼",
+   "46号宿舍楼",
+   "宿舍46号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿46。校图使用“公寓十四组团46号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1437.3783,
+   11.94902,
+   706.9411
+  ],
+  "confidence": "U",
+  "note": "牛山后排楼号序列与旧表有冲突，不按对称关系推断。",
+  "sources": [
+   "TASK06.2 grades.csv#H46",
+   "TASK06.2 buildings.csv#H46",
+   "building_inventory.csv#H46",
+   "M04",
+   "M05",
+   "A05",
+   "参考影像 H37.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1437.35437,
+   20.984275,
+   706.7309250000001
+  ],
+  "cameraEye": [
+   -1500.8052252692687,
+   82.40864899386341,
+   727.757866188652
+  ],
+  "walkSpawn": {
+   "position": [
+    -1486.1925,
+    9.396346891646724,
+    706.7309250000001
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.20074625484617512
+  },
+  "images": [
+   {
+    "url": "views/places/H46.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H42",
+   "H41",
+   "H40"
+  ],
+  "pinyin": [
+   "xueshengsushe46haolou",
+   "xsss46hl",
+   "gongyushisizutuan46haolou",
+   "gysszt46hl",
+   "xuesu46",
+   "xs46",
+   "sushe46",
+   "ss46",
+   "su46",
+   "s46",
+   "46haosushe",
+   "46hss",
+   "46haolou",
+   "46hl",
+   "46haosushelou",
+   "46hssl",
+   "sushe46haolou",
+   "ss46hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "H47",
+  "name": "学生宿舍47号楼",
+  "aliases": [
+   "公寓十四组团47号楼",
+   "学宿47",
+   "宿舍47",
+   "宿47",
+   "47号宿舍",
+   "47号楼",
+   "47号宿舍楼",
+   "宿舍47号楼"
+  ],
+  "category": "学生宿舍",
+  "zone": "F08",
+  "description": "学生住宿用楼，楼号为学宿47。校图使用“公寓十四组团47号楼”这一名称。",
+  "status": "placed",
+  "position": [
+   -1435.7157,
+   9.25354,
+   748.28333
+  ],
+  "confidence": "U",
+  "note": "牛山后排楼号序列与旧表有冲突，不按对称关系推断。",
+  "sources": [
+   "TASK06.2 grades.csv#H47",
+   "TASK06.2 buildings.csv#H47",
+   "building_inventory.csv#H47",
+   "M04",
+   "M05",
+   "A05",
+   "参考影像 H37.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1436.087215,
+   18.89199,
+   748.3420100000001
+  ],
+  "cameraEye": [
+   -1414.2219302151977,
+   82.76535218112721,
+   814.3226492120689
+  ],
+  "walkSpawn": {
+   "position": [
+    -1436.087215,
+    8.985541415471806,
+    776.20056
+   ],
+   "yaw": 0,
+   "pitch": 0.28812353501627275
+  },
+  "images": [
+   {
+    "url": "views/places/H47.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H42",
+   "H40",
+   "H41"
+  ],
+  "pinyin": [
+   "xueshengsushe47haolou",
+   "xsss47hl",
+   "gongyushisizutuan47haolou",
+   "gysszt47hl",
+   "xuesu47",
+   "xs47",
+   "sushe47",
+   "ss47",
+   "su47",
+   "s47",
+   "47haosushe",
+   "47hss",
+   "47haolou",
+   "47hl",
+   "47haosushelou",
+   "47hssl",
+   "sushe47haolou",
+   "ss47hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "L01",
+  "name": "敬文图书馆",
+  "aliases": [
+   "图书馆",
+   "敬文"
+  ],
+  "category": "校园地标",
+  "zone": "F02",
+  "description": "泉山校区的图书馆。模型可见入口台阶、中庭与两侧阅览翼。",
+  "status": "placed",
+  "position": [
+   -7.2,
+   4.68426,
+   -136.60001
+  ],
+  "confidence": "B",
+  "note": "中庭、双阅览翼及台阶已分开，东翼窗列和水渠比例待核。",
+  "sources": [
+   "TASK06.2 grades.csv#L01",
+   "TASK06.2 buildings.csv#L01",
+   "building_inventory.csv#L01",
+   "M01",
+   "A09",
+   "A10",
+   "P40",
+   "N7",
+   "M06",
+   "VR A02 · 泉山校区1",
+   "VR A22 · 图书馆",
+   "VR S22_1 · 图书馆",
+   "参考影像 P40_敬文图书馆.jpg",
+   "参考影像 N7_图书馆侧立面.jpg"
+  ],
+  "landmark": true,
+  "zoneName": "东北教学科研",
+  "cameraTarget": [
+   -13,
+   14,
+   -132
+  ],
+  "cameraEye": [
+   61,
+   46,
+   -48
+  ],
+  "walkSpawn": {
+   "position": [
+    -13,
+    4.797914028167725,
+    -58
+   ],
+   "yaw": 0,
+   "pitch": 0.13
+  },
+  "images": [
+   {
+    "url": "views/L01.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T13",
+   "T12",
+   "T15"
+  ],
+  "pinyin": [
+   "jingwentushuguan",
+   "jwtsg",
+   "tushuguan",
+   "tsg",
+   "jingwen",
+   "jw",
+   "xiaoyuandibiao",
+   "xydb"
+  ]
+ },
+ {
+  "id": "L02",
+  "name": "牛山图书馆",
+  "aliases": [],
+  "category": "校园地标",
+  "zone": "F08",
+  "description": "牛山图书馆已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "馆名已证实，是否与校史馆或相邻楼合设待核。",
+  "sources": [
+   "TASK06.2 grades.csv#L02",
+   "TASK06.2 buildings.csv#L02",
+   "building_inventory.csv#L02",
+   "A10",
+   "M05"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "niushantushuguan",
+   "nstsg",
+   "xiaoyuandibiao",
+   "xydb"
+  ]
+ },
+ {
+  "id": "L03",
+  "name": "体育馆",
+  "aliases": [],
+  "category": "体育设施",
+  "zone": "F04",
+  "description": "校园体育场馆。模型可见弧形屋顶与环廊。",
+  "status": "placed",
+  "position": [
+   -466.29999,
+   3.50455,
+   145.60001
+  ],
+  "confidence": "B",
+  "note": "曲顶、环廊形态保留。体育馆外平台梯段及曲率待核。",
+  "sources": [
+   "TASK06.2 grades.csv#L03",
+   "TASK06.2 buildings.csv#L03",
+   "building_inventory.csv#L03",
+   "M01",
+   "A09",
+   "P15",
+   "P25",
+   "N5",
+   "P14",
+   "M06",
+   "VR A05 · 泉山校区2",
+   "VR A25 · 宿舍区2",
+   "VR S25_2 · 宿舍区2",
+   "参考影像 W09.jpg",
+   "参考影像 W01.jpg",
+   "参考影像 P15_体育馆.jpg",
+   "参考影像 P25_体育馆.jpg"
+  ],
+  "landmark": true,
+  "zoneName": "体育与滨水",
+  "cameraTarget": [
+   -466,
+   12,
+   145
+  ],
+  "cameraEye": [
+   -332,
+   67,
+   207
+  ],
+  "walkSpawn": {
+   "position": [
+    -393,
+    0.1752111175312889,
+    149
+   ],
+   "yaw": 1.516056546745016,
+   "pitch": 0.23
+  },
+  "images": [
+   {
+    "url": "views/L03.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "C01",
+   "L04",
+   "H05"
+  ],
+  "pinyin": [
+   "tiyuguan",
+   "tyg",
+   "tiyusheshi",
+   "tyss"
+  ]
+ },
+ {
+  "id": "L04",
+  "name": "游泳馆",
+  "aliases": [
+   "泳馆"
+  ],
+  "category": "体育设施",
+  "zone": "F04",
+  "description": "校园游泳场馆，屋面呈连续的拱壳形态。",
+  "status": "placed",
+  "position": [
+   -468.20001,
+   -0.08362,
+   281.79999
+  ],
+  "confidence": "B",
+  "note": "泳馆拱壳结构保留，屋面条带间距和入口近景不足。",
+  "sources": [
+   "TASK06.2 grades.csv#L04",
+   "TASK06.2 buildings.csv#L04",
+   "building_inventory.csv#L04",
+   "M01",
+   "A10",
+   "P10",
+   "P26",
+   "P14",
+   "M06",
+   "VR A05 · 泉山校区2",
+   "VR S25_2 · 宿舍区2",
+   "VR A24 · 宿舍区2",
+   "参考影像 W01.jpg",
+   "参考影像 P26_游泳馆.jpg"
+  ],
+  "landmark": true,
+  "zoneName": "体育与滨水",
+  "cameraTarget": [
+   -468,
+   9,
+   281
+  ],
+  "cameraEye": [
+   -387,
+   46,
+   337
+  ],
+  "walkSpawn": {
+   "position": [
+    -422,
+    -0.18877035298690742,
+    281
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.13
+  },
+  "images": [
+   {
+    "url": "views/L04.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "L03",
+   "T23"
+  ],
+  "pinyin": [
+   "youyongguan",
+   "yyg",
+   "yongguan",
+   "yg",
+   "tiyusheshi",
+   "tyss"
+  ]
+ },
+ {
+  "id": "L05",
+  "name": "马可音乐厅",
+  "aliases": [],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "马可音乐厅已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "场馆存在，附属于哪一教楼待核。",
+  "sources": [
+   "TASK06.2 grades.csv#L05",
+   "TASK06.2 buildings.csv#L05",
+   "building_inventory.csv#L05",
+   "A19",
+   "P28",
+   "M05"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "makeyinyueting",
+   "mkyyt",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "L06",
+  "name": "新师范综合实训楼",
+  "aliases": [],
+  "category": "学院及实验楼",
+  "zone": "F06",
+  "description": "服务于师范实训的教学建筑。现有资料含施工和封顶照片，建筑现状待核实。",
+  "status": "placed",
+  "position": [
+   -685.10736,
+   20.14419,
+   -39.96892
+  ],
+  "confidence": "C",
+  "note": "已有施工及封顶照片，不同年代，未取得建成立面。",
+  "sources": [
+   "TASK06.2 grades.csv#L06",
+   "TASK06.2 buildings.csv#L06",
+   "building_inventory.csv#L06",
+   "A14",
+   "C0",
+   "C1",
+   "C5",
+   "参考影像 C0_实训楼场地.jpg",
+   "参考影像 C1_实训楼施工.jpg",
+   "参考影像 C5_实训楼封顶.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -689.5328999999999,
+   35.101155,
+   -42.623775
+  ],
+  "cameraEye": [
+   -652.8808913607745,
+   142.16982780806003,
+   67.97725225500483
+  ],
+  "walkSpawn": {
+   "position": [
+    -689.5328999999999,
+    19.178268432634905,
+    25.461570000000002
+   ],
+   "yaw": 0,
+   "pitch": 0.20663998617489918
+  },
+  "images": [
+   {
+    "url": "views/places/L06.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H12",
+   "H11",
+   "H13"
+  ],
+  "pinyin": [
+   "xinshifanzongheshixunlou",
+   "xsfzhsxl",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "L07",
+  "name": "国际公寓1号楼",
+  "aliases": [],
+  "category": "学生宿舍",
+  "zone": "F06",
+  "description": "原建筑清单将国际公寓1号楼列为住宿类地点。",
+  "status": "placed",
+  "position": [
+   -795.07233,
+   27.12686,
+   80.45438
+  ],
+  "confidence": "U",
+  "note": "官方确认国际公寓，具体栋号据导览图，需与宿33核对。",
+  "sources": [
+   "TASK06.2 grades.csv#L07",
+   "TASK06.2 buildings.csv#L07",
+   "building_inventory.csv#L07",
+   "A10",
+   "M05",
+   "VR S03_2 · 泉山校区3"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -794.442415,
+   36.05878,
+   80.16754
+  ],
+  "cameraEye": [
+   -776.7080278095863,
+   87.86487112674241,
+   133.68279097313774
+  ],
+  "walkSpawn": {
+   "position": [
+    -794.442415,
+    22.96038211720201,
+    110.31791
+   ],
+   "yaw": 0,
+   "pitch": 0.3628936034498576
+  },
+  "images": [
+   {
+    "url": "views/places/L07.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T33",
+   "T31",
+   "L06"
+  ],
+  "pinyin": [
+   "guojigongyu1haolou",
+   "gjgy1hl",
+   "xueshengsushe",
+   "xsss"
+  ]
+ },
+ {
+  "id": "L08",
+  "name": "校史馆",
+  "aliases": [],
+  "category": "校园地标",
+  "zone": "F08",
+  "description": "校史馆已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "设施线索。核实与既有教楼是否共址后再计独栋。",
+  "sources": [
+   "TASK06.2 grades.csv#L08",
+   "TASK06.2 buildings.csv#L08",
+   "building_inventory.csv#L08",
+   "M05"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "xiaoshiguan",
+   "xsg",
+   "xiaoyuandibiao",
+   "xydb"
+  ]
+ },
+ {
+  "id": "L09",
+  "name": "西校区浴室",
+  "aliases": [],
+  "category": "食堂及生活服务",
+  "zone": "F08",
+  "description": "西校区浴室已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "设施线索。核实与既有教楼是否共址后再计独栋。",
+  "sources": [
+   "TASK06.2 grades.csv#L09",
+   "TASK06.2 buildings.csv#L09",
+   "building_inventory.csv#L09",
+   "A05"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "xixiaoquyushi",
+   "xxqys",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "L10",
+  "name": "西校区超市",
+  "aliases": [],
+  "category": "食堂及生活服务",
+  "zone": "F08",
+  "description": "西校区超市已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "设施线索。核实与既有教楼是否共址后再计独栋。",
+  "sources": [
+   "TASK06.2 grades.csv#L10",
+   "TASK06.2 buildings.csv#L10",
+   "building_inventory.csv#L10",
+   "A05"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "xixiaoquchaoshi",
+   "xxqcs",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "L11",
+  "name": "美术学院平房",
+  "aliases": [],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "美术学院平房已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "设施线索。核实与既有教楼是否共址后再计独栋。",
+  "sources": [
+   "TASK06.2 grades.csv#L11",
+   "TASK06.2 buildings.csv#L11",
+   "building_inventory.csv#L11",
+   "A07"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "meishuxueyuanpingfang",
+   "msxypf",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "L12",
+  "name": "大学生活动中心",
+  "aliases": [],
+  "category": "食堂及生活服务",
+  "zone": "F07",
+  "description": "大学生活动中心已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "设施线索。核实与既有教楼是否共址后再计独栋。",
+  "sources": [
+   "TASK06.2 grades.csv#L12",
+   "TASK06.2 buildings.csv#L12",
+   "building_inventory.csv#L12",
+   "M05"
+  ],
+  "landmark": false,
+  "zoneName": "海河路南生活区",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "daxueshenghuodongzhongxin",
+   "dxshdzx",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "L13",
+  "name": "琴楼",
+  "aliases": [],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "琴楼已列入资料清单，尚未确认独立位置。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "设施线索。核实与既有教楼是否共址后再计独栋。",
+  "sources": [
+   "TASK06.2 grades.csv#L13",
+   "TASK06.2 buildings.csv#L13",
+   "building_inventory.csv#L13",
+   "P39",
+   "P41"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "qinlou",
+   "ql",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T01",
+  "name": "教学1号楼",
+  "aliases": [
+   "生科院",
+   "教1号楼（生科院）",
+   "教1",
+   "教1楼",
+   "教1号楼",
+   "1号教学楼",
+   "1号楼",
+   "教学楼1"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F01",
+  "description": "校图将这栋楼标注为“生科院”。楼号为教1，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -116.84761,
+   -1.22715,
+   38.62205
+  ],
+  "confidence": "U",
+  "note": "南翼在航拍可见，与教4及钟楼接合处分号未明。",
+  "sources": [
+   "TASK06.2 grades.csv#T01",
+   "TASK06.2 buildings.csv#T01",
+   "building_inventory.csv#T01",
+   "A19",
+   "M05",
+   "A03",
+   "参考影像 W07.jpg",
+   "VR S02_2 · 泉山校区2"
+  ],
+  "landmark": false,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -116.35617500000001,
+   8.329635,
+   38.50341
+  ],
+  "cameraEye": [
+   -104.70413091647278,
+   42.367848507051974,
+   73.66459469642344
+  ],
+  "walkSpawn": {
+   "position": [
+    -116.35617500000001,
+    -1.9806741378275552,
+    60.36919
+   ],
+   "yaw": 0,
+   "pitch": 0.37711108067295857
+  },
+  "images": [
+   {
+    "url": "views/places/T01.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T02",
+   "T19",
+   "T21"
+  ],
+  "pinyin": [
+   "jiaoxue1haolou",
+   "jx1hl",
+   "shengkeyuan",
+   "sky",
+   "jiao1haoloushengkeyuan",
+   "j1hlsky",
+   "jiao1",
+   "j1",
+   "jiao1lou",
+   "j1l",
+   "jiao1haolou",
+   "j1hl",
+   "1haojiaoxuelou",
+   "1hjxl",
+   "1haolou",
+   "1hl",
+   "jiaoxuelou1",
+   "jxl1",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T02",
+  "name": "钟楼",
+  "aliases": [
+   "档案馆",
+   "教2号楼（档案馆）",
+   "教学2号楼",
+   "教2",
+   "教2楼",
+   "教2号楼",
+   "2号教学楼",
+   "2号楼",
+   "教学楼2"
+  ],
+  "category": "校园地标",
+  "zone": "F01",
+  "description": "教学 2 号楼，校图标注为档案馆。中央钟面与两侧楼翼是校园的标志性轮廓。",
+  "status": "placed",
+  "position": [
+   -75.3,
+   0.76615,
+   0.8
+  ],
+  "confidence": "B",
+  "note": "钟面、双翼及竖向构件延用，旗台位置另修。侧后翼及檐口标高未实测。",
+  "sources": [
+   "TASK06.2 grades.csv#T02",
+   "TASK06.2 buildings.csv#T02",
+   "building_inventory.csv#T02",
+   "M01",
+   "M03",
+   "M05",
+   "B01",
+   "P13",
+   "N2",
+   "N3",
+   "P06",
+   "M06",
+   "VR A01 · 泉山校区1",
+   "VR A07 · 久久广场",
+   "VR S04_1 · 久久广场",
+   "参考影像 W07.jpg",
+   "参考影像 T02.jpg",
+   "参考影像 T02_2.jpg",
+   "参考影像 N2_钟楼正立面.jpg",
+   "参考影像 P13_雪后钟楼.jpg"
+  ],
+  "landmark": true,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -74,
+   23,
+   0
+  ],
+  "cameraEye": [
+   18,
+   39,
+   73
+  ],
+  "walkSpawn": {
+   "position": [
+    -7,
+    0.25390625,
+    0
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.32
+  },
+  "images": [
+   {
+    "url": "views/T02.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T19",
+   "F18",
+   "T21"
+  ],
+  "pinyin": [
+   "zhonglou",
+   "zl",
+   "danganguan",
+   "dag",
+   "jiao2haoloudanganguan",
+   "j2hldag",
+   "jiaoxue2haolou",
+   "jx2hl",
+   "jiao2",
+   "j2",
+   "jiao2lou",
+   "j2l",
+   "jiao2haolou",
+   "j2hl",
+   "2haojiaoxuelou",
+   "2hjxl",
+   "2haolou",
+   "2hl",
+   "jiaoxuelou2",
+   "jxl2",
+   "xiaoyuandibiao",
+   "xydb"
+  ]
+ },
+ {
+  "id": "T04",
+  "name": "教学4号楼",
+  "aliases": [
+   "生科院",
+   "教4号楼（生科院）",
+   "教4",
+   "教4楼",
+   "教4号楼",
+   "4号教学楼",
+   "4号楼",
+   "教学楼4"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F01",
+  "description": "校图将这栋楼标注为“生科院”。楼号为教4，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -125.22903,
+   -1.08279,
+   -1.6693
+  ],
+  "confidence": "U",
+  "note": "可见红色廊翼，连续楼群中单栋边界未确认。",
+  "sources": [
+   "TASK06.2 grades.csv#T04",
+   "TASK06.2 buildings.csv#T04",
+   "building_inventory.csv#T04",
+   "M05",
+   "A03",
+   "VR S02_2 · 泉山校区2",
+   "VR A15 · 敬文书院",
+   "VR S13_1 · 敬文书院",
+   "VR S13_2 · 敬文书院",
+   "VR S13_3 · 敬文书院",
+   "VR S13_4 · 敬文书院"
+  ],
+  "landmark": false,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -125.0375,
+   6.45649,
+   -1.4360700000000004
+  ],
+  "cameraEye": [
+   -107.93238214685108,
+   56.42434537156338,
+   50.180299091747926
+  ],
+  "walkSpawn": {
+   "position": [
+    -125.0375,
+    -1.6437586646680302,
+    24.60481
+   ],
+   "yaw": 0,
+   "pitch": 0.2428099912865281
+  },
+  "images": [
+   {
+    "url": "views/places/T04.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T02",
+   "T19",
+   "T07"
+  ],
+  "pinyin": [
+   "jiaoxue4haolou",
+   "jx4hl",
+   "shengkeyuan",
+   "sky",
+   "jiao4haoloushengkeyuan",
+   "j4hlsky",
+   "jiao4",
+   "j4",
+   "jiao4lou",
+   "j4l",
+   "jiao4haolou",
+   "j4hl",
+   "4haojiaoxuelou",
+   "4hjxl",
+   "4haolou",
+   "4hl",
+   "jiaoxuelou4",
+   "jxl4",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T05",
+  "name": "教学5号楼",
+  "aliases": [
+   "教5号楼",
+   "教5",
+   "教5楼",
+   "5号教学楼",
+   "5号楼",
+   "教学楼5"
+  ],
+  "category": "教学楼",
+  "zone": "F01",
+  "description": "楼号为教5，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -125.02257,
+   -1.71762,
+   -39.97197
+  ],
+  "confidence": "U",
+  "note": "可见红色廊翼，连续楼群中单栋边界未确认。",
+  "sources": [
+   "TASK06.2 grades.csv#T05",
+   "TASK06.2 buildings.csv#T05",
+   "building_inventory.csv#T05",
+   "M05",
+   "A03",
+   "M03",
+   "VR S02_2 · 泉山校区2",
+   "VR A15 · 敬文书院",
+   "VR S13_1 · 敬文书院",
+   "VR S13_2 · 敬文书院",
+   "VR S13_3 · 敬文书院",
+   "VR S13_4 · 敬文书院",
+   "参考影像 T05.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -125.022565,
+   5.896105,
+   -39.74922
+  ],
+  "cameraEye": [
+   -107.98870637107464,
+   55.655796321455014,
+   11.652117400631127
+  ],
+  "walkSpawn": {
+   "position": [
+    -125.022565,
+    -1.564846579284937,
+    -14.13091
+   ],
+   "yaw": 0,
+   "pitch": 0.22305373429451444
+  },
+  "images": [
+   {
+    "url": "views/places/T05.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T02",
+   "T09",
+   "T07"
+  ],
+  "pinyin": [
+   "jiaoxue5haolou",
+   "jx5hl",
+   "jiao5haolou",
+   "j5hl",
+   "jiao5",
+   "j5",
+   "jiao5lou",
+   "j5l",
+   "5haojiaoxuelou",
+   "5hjxl",
+   "5haolou",
+   "5hl",
+   "jiaoxuelou5",
+   "jxl5",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T06",
+  "name": "教学6号楼",
+  "aliases": [
+   "教6号楼",
+   "教6",
+   "教6楼",
+   "6号教学楼",
+   "6号楼",
+   "教学楼6"
+  ],
+  "category": "教学楼",
+  "zone": "F01",
+  "description": "楼号为教6，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -128.95471,
+   -3.44566,
+   -81.57323
+  ],
+  "confidence": "U",
+  "note": "可见红色廊翼，连续楼群中单栋边界未确认。",
+  "sources": [
+   "TASK06.2 grades.csv#T06",
+   "TASK06.2 buildings.csv#T06",
+   "building_inventory.csv#T06",
+   "M05",
+   "A03",
+   "M03",
+   "VR S02_2 · 泉山校区2",
+   "VR A15 · 敬文书院",
+   "VR S13_1 · 敬文书院",
+   "VR S13_2 · 敬文书院",
+   "VR S13_3 · 敬文书院",
+   "VR S13_4 · 敬文书院",
+   "参考影像 T06.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -128.76995499999998,
+   6.230695000000001,
+   -81.36
+  ],
+  "cameraEye": [
+   -114.9680429826581,
+   46.54915111672429,
+   -39.711378167920564
+  ],
+  "walkSpawn": {
+   "position": [
+    -128.76995499999998,
+    -2.703204645118608,
+    -57.811620000000005
+   ],
+   "yaw": 0,
+   "pitch": 0.2999818651054897
+  },
+  "images": [
+   {
+    "url": "views/places/T06.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T09",
+   "T02",
+   "L01"
+  ],
+  "pinyin": [
+   "jiaoxue6haolou",
+   "jx6hl",
+   "jiao6haolou",
+   "j6hl",
+   "jiao6",
+   "j6",
+   "jiao6lou",
+   "j6l",
+   "6haojiaoxuelou",
+   "6hjxl",
+   "6haolou",
+   "6hl",
+   "jiaoxuelou6",
+   "jxl6",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T07",
+  "name": "教学7号楼",
+  "aliases": [
+   "物理学院",
+   "教7号楼（物理学院）",
+   "教7",
+   "教7楼",
+   "教7号楼",
+   "7号教学楼",
+   "7号楼",
+   "教学楼7"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F01",
+  "description": "校图将这栋楼标注为“物理学院”。楼号为教7，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -232.7,
+   -0.33143,
+   33.5
+  ],
+  "confidence": "B",
+  "note": "原入口为小雨棚，缺双柱、横梁和三层凹廊。上期主要修门厅，未核各翼全立面。",
+  "sources": [
+   "TASK06.2 grades.csv#T07",
+   "TASK06.2 buildings.csv#T07",
+   "building_inventory.csv#T07",
+   "A01",
+   "M01",
+   "A18",
+   "M06",
+   "VR S12_1 · 物电学院",
+   "VR S12_2 · 物电学院",
+   "VR A14 · 物电学院",
+   "VR S02_1 · 泉山校区2",
+   "VR A03 · 泉山校区2",
+   "参考影像 T07.jpg",
+   "参考影像 T07_2.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -232.704435,
+   8.658570000000001,
+   34.524775
+  ],
+  "cameraEye": [
+   -195.31929989841763,
+   117.86886833526293,
+   147.33808318734447
+  ],
+  "walkSpawn": {
+   "position": [
+    -232.704435,
+    -1.520168227279425,
+    62.90718
+   ],
+   "yaw": 0,
+   "pitch": 0.2919098087414692
+  },
+  "images": [
+   {
+    "url": "views/places/T07.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T08",
+   "F17",
+   "T09"
+  ],
+  "pinyin": [
+   "jiaoxue7haolou",
+   "jx7hl",
+   "wulixueyuan",
+   "wlxy",
+   "jiao7haolouwulixueyuan",
+   "j7hlwlxy",
+   "jiao7",
+   "j7",
+   "jiao7lou",
+   "j7l",
+   "jiao7haolou",
+   "j7hl",
+   "7haojiaoxuelou",
+   "7hjxl",
+   "7haolou",
+   "7hl",
+   "jiaoxuelou7",
+   "jxl7",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T08",
+  "name": "教学8号楼",
+  "aliases": [
+   "阶梯教室",
+   "教8号楼（阶梯教室）",
+   "教8",
+   "教8楼",
+   "教8号楼",
+   "8号教学楼",
+   "8号楼",
+   "教学楼8"
+  ],
+  "category": "教学楼",
+  "zone": "F01",
+  "description": "校图将这栋楼标注为“阶梯教室”。楼号为教8，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -259.39999,
+   -0.10626,
+   -41.4
+  ],
+  "confidence": "B",
+  "note": "以静远楼与物电学院之间屋顶为界，组团内归属、层高和开口估算。",
+  "sources": [
+   "TASK06.2 grades.csv#T08",
+   "TASK06.2 buildings.csv#T08",
+   "building_inventory.csv#T08",
+   "M01",
+   "A01",
+   "A09",
+   "M06",
+   "VR A03 · 泉山校区2",
+   "VR S02_1 · 泉山校区2",
+   "VR S05_4 · 静远楼",
+   "参考影像 T08.jpg",
+   "参考影像 W07.jpg",
+   "VR A10 · 静远楼"
+  ],
+  "landmark": false,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -261.865235,
+   4.53374,
+   -41.28806
+  ],
+  "cameraEye": [
+   -295.3375480675517,
+   102.31381451747646,
+   -142.29404431896978
+  ],
+  "walkSpawn": {
+   "position": [
+    -261.865235,
+    -0.6198902386829483,
+    -110.24762
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.05076337778226521
+  },
+  "images": [
+   {
+    "url": "views/places/T08.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T09",
+   "T07",
+   "H03"
+  ],
+  "pinyin": [
+   "jiaoxue8haolou",
+   "jx8hl",
+   "jietijiaoshi",
+   "jtjs",
+   "jiao8haoloujietijiaoshi",
+   "j8hljtjs",
+   "jiao8",
+   "j8",
+   "jiao8lou",
+   "j8l",
+   "jiao8haolou",
+   "j8hl",
+   "8haojiaoxuelou",
+   "8hjxl",
+   "8haolou",
+   "8hl",
+   "jiaoxuelou8",
+   "jxl8",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T09",
+  "name": "静远楼",
+  "aliases": [
+   "静远",
+   "教9号楼（静远楼）",
+   "教学9号楼",
+   "教9",
+   "教9楼",
+   "教9号楼",
+   "9号教学楼",
+   "9号楼",
+   "教学楼9"
+  ],
+  "category": "教学楼",
+  "zone": "F01",
+  "description": "教学 9 号楼，兼有教学和办公功能。建筑以折角窗带和首层架空空间为特征。",
+  "status": "placed",
+  "position": [
+   -226,
+   -4.35962,
+   -72.5
+  ],
+  "confidence": "B",
+  "note": "静远楼折角窗带保留，首层架空比例及与阶梯教室交界待核。",
+  "sources": [
+   "TASK06.2 grades.csv#T09",
+   "TASK06.2 buildings.csv#T09",
+   "building_inventory.csv#T09",
+   "M01",
+   "A04",
+   "P01",
+   "M05",
+   "A20",
+   "P00",
+   "M06",
+   "VR A03 · 泉山校区2",
+   "VR A11 · 静远楼",
+   "VR S05_1 · 静远楼",
+   "参考影像 W07.jpg",
+   "参考影像 T09.jpg",
+   "参考影像 T09_2.jpg",
+   "参考影像 P01_静远楼.jpg"
+  ],
+  "landmark": true,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -225,
+   30,
+   -72
+  ],
+  "cameraEye": [
+   -123,
+   58,
+   -7
+  ],
+  "walkSpawn": {
+   "position": [
+    -165,
+    -3.242977062861125,
+    -62
+   ],
+   "yaw": 1.4056476493802699,
+   "pitch": 0.38
+  },
+  "images": [
+   {
+    "url": "views/T09.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T08",
+   "T07",
+   "H02"
+  ],
+  "pinyin": [
+   "jingyuanlou",
+   "jyl",
+   "jingyuan",
+   "jy",
+   "jiao9haoloujingyuanlou",
+   "j9hljyl",
+   "jiaoxue9haolou",
+   "jx9hl",
+   "jiao9",
+   "j9",
+   "jiao9lou",
+   "j9l",
+   "jiao9haolou",
+   "j9hl",
+   "9haojiaoxuelou",
+   "9hjxl",
+   "9haolou",
+   "9hl",
+   "jiaoxuelou9",
+   "jxl9",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T12",
+  "name": "教学12号楼",
+  "aliases": [
+   "工科实验楼",
+   "教12号楼（工科实验楼）",
+   "教12",
+   "教12楼",
+   "教12号楼",
+   "12号教学楼",
+   "12号楼",
+   "教学楼12"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F02",
+  "description": "校图将这栋楼标注为“工科实验楼”。楼号为教12，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   2.27348,
+   -0.78561,
+   -280.09067
+  ],
+  "confidence": "B",
+  "note": "塔后连接、两端分室和横向开间估算。金色浮雕只保留幅面，未仿造图案。",
+  "sources": [
+   "TASK06.2 grades.csv#T12",
+   "TASK06.2 buildings.csv#T12",
+   "building_inventory.csv#T12",
+   "A07",
+   "M05",
+   "A03",
+   "参考影像 T12.jpg",
+   "VR A17 · 田家炳工学院",
+   "VR S16_1 · 田家炳工学院",
+   "VR A02 · 泉山校区1",
+   "参考影像 W07.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东北教学科研",
+  "cameraTarget": [
+   2.4705200000000005,
+   10.29439,
+   -282.532345
+  ],
+  "cameraEye": [
+   128.03111600183686,
+   131.8448557105013,
+   -324.1417962286491
+  ],
+  "walkSpawn": {
+   "position": [
+    92.07642,
+    -4.193886779149374,
+    -282.532345
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.14230643720113031
+  },
+  "images": [
+   {
+    "url": "views/places/T12.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T14",
+   "T13",
+   "T15"
+  ],
+  "pinyin": [
+   "jiaoxue12haolou",
+   "jx12hl",
+   "gongkeshiyanlou",
+   "gksyl",
+   "jiao12haolougongkeshiyanlou",
+   "j12hlgksyl",
+   "jiao12",
+   "j12",
+   "jiao12lou",
+   "j12l",
+   "jiao12haolou",
+   "j12hl",
+   "12haojiaoxuelou",
+   "12hjxl",
+   "12haolou",
+   "12hl",
+   "jiaoxuelou12",
+   "jxl12",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T13",
+  "name": "教学13号楼",
+  "aliases": [
+   "教科院",
+   "教13号楼（教科院）",
+   "教13",
+   "教13楼",
+   "教13号楼",
+   "13号教学楼",
+   "13号楼",
+   "教学楼13"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F02",
+  "description": "校图将这栋楼标注为“教科院”。楼号为教13，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -51.3,
+   0.75932,
+   -232.39999
+  ],
+  "confidence": "B",
+  "note": "航拍可见高度递减，四五层分界与转角遮挡处估算。",
+  "sources": [
+   "TASK06.2 grades.csv#T13",
+   "TASK06.2 buildings.csv#T13",
+   "building_inventory.csv#T13",
+   "M05",
+   "A03",
+   "A23",
+   "M06",
+   "参考影像 T13.jpg",
+   "VR A02 · 泉山校区1",
+   "VR S01_2 · 泉山校区1"
+  ],
+  "landmark": false,
+  "zoneName": "东北教学科研",
+  "cameraTarget": [
+   -50.586955,
+   8.77182,
+   -228.899455
+  ],
+  "cameraEye": [
+   -29.24602678489869,
+   71.11341996452703,
+   -164.50111311378015
+  ],
+  "walkSpawn": {
+   "position": [
+    -50.586955,
+    -0.49573319102888025,
+    -192.52498
+   ],
+   "yaw": 0,
+   "pitch": 0.20643690725220765
+  },
+  "images": [
+   {
+    "url": "views/places/T13.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T15",
+   "T12",
+   "T14"
+  ],
+  "pinyin": [
+   "jiaoxue13haolou",
+   "jx13hl",
+   "jiaokeyuan",
+   "jky",
+   "jiao13haoloujiaokeyuan",
+   "j13hljky",
+   "jiao13",
+   "j13",
+   "jiao13lou",
+   "j13l",
+   "jiao13haolou",
+   "j13hl",
+   "13haojiaoxuelou",
+   "13hjxl",
+   "13haolou",
+   "13hl",
+   "jiaoxuelou13",
+   "jxl13",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T14",
+  "name": "教学14号楼",
+  "aliases": [
+   "设备处",
+   "教14号楼（设备处）",
+   "教14",
+   "教14楼",
+   "教14号楼",
+   "14号教学楼",
+   "14号楼",
+   "教学楼14"
+  ],
+  "category": "行政办公",
+  "zone": "F02",
+  "description": "校图将这栋楼标注为“设备处”。楼号为教14，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -11.1474,
+   -0.89281,
+   -318.20172
+  ],
+  "confidence": "B",
+  "note": "照片未示整楼，朝向、北端接缝和背面按屋面估计。",
+  "sources": [
+   "TASK06.2 grades.csv#T14",
+   "TASK06.2 buildings.csv#T14",
+   "building_inventory.csv#T14",
+   "M05",
+   "A03",
+   "A24",
+   "参考影像 T14.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东北教学科研",
+  "cameraTarget": [
+   -10.956095,
+   5.347189999999999,
+   -318.33058
+  ],
+  "cameraEye": [
+   -25.88077055779972,
+   48.945488248635364,
+   -363.3672508244669
+  ],
+  "walkSpawn": {
+   "position": [
+    -10.956095,
+    -2.188035015959132,
+    -356.43939
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.1532217135943432
+  },
+  "images": [
+   {
+    "url": "views/places/T14.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T12",
+   "T13",
+   "T15"
+  ],
+  "pinyin": [
+   "jiaoxue14haolou",
+   "jx14hl",
+   "shebeichu",
+   "sbc",
+   "jiao14haoloushebeichu",
+   "j14hlsbc",
+   "jiao14",
+   "j14",
+   "jiao14lou",
+   "j14l",
+   "jiao14haolou",
+   "j14hl",
+   "14haojiaoxuelou",
+   "14hjxl",
+   "14haolou",
+   "14hl",
+   "jiaoxuelou14",
+   "jxl14",
+   "xingzhengbangong",
+   "xzbg"
+  ]
+ },
+ {
+  "id": "T15",
+  "name": "教学15号楼",
+  "aliases": [
+   "外语学院",
+   "教15号楼（外语学院）",
+   "教15",
+   "教15楼",
+   "教15号楼",
+   "15号教学楼",
+   "15号楼",
+   "教学楼15"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F02",
+  "description": "校图将这栋楼标注为“外语学院”。楼号为教15，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -114.6,
+   -0.95933,
+   -236
+  ],
+  "confidence": "B",
+  "note": "端部朝向与附楼接缝按院落关系拟合，背侧分格为估计。",
+  "sources": [
+   "TASK06.2 grades.csv#T15",
+   "TASK06.2 buildings.csv#T15",
+   "building_inventory.csv#T15",
+   "A01",
+   "A17",
+   "M01",
+   "M06",
+   "参考影像 T15.jpg",
+   "VR A02 · 泉山校区1",
+   "VR S25_4 · 宿舍区2",
+   "参考影像 W07.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东北教学科研",
+  "cameraTarget": [
+   -118.522215,
+   8.44317,
+   -235.340685
+  ],
+  "cameraEye": [
+   -94.76385089877783,
+   77.84663810041226,
+   -163.64749346556914
+  ],
+  "walkSpawn": {
+   "position": [
+    -118.522215,
+    -4.539098415929793,
+    -192.30658
+   ],
+   "yaw": 0,
+   "pitch": 0.25748678643259043
+  },
+  "images": [
+   {
+    "url": "views/places/T15.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T13",
+   "T16",
+   "T17"
+  ],
+  "pinyin": [
+   "jiaoxue15haolou",
+   "jx15hl",
+   "waiyuxueyuan",
+   "wyxy",
+   "jiao15haolouwaiyuxueyuan",
+   "j15hlwyxy",
+   "jiao15",
+   "j15",
+   "jiao15lou",
+   "j15l",
+   "jiao15haolou",
+   "j15hl",
+   "15haojiaoxuelou",
+   "15hjxl",
+   "15haolou",
+   "15hl",
+   "jiaoxuelou15",
+   "jxl15",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T16",
+  "name": "教学16号楼",
+  "aliases": [
+   "文科综合楼",
+   "教16号楼（文科综合楼）",
+   "教16",
+   "教16楼",
+   "教16号楼",
+   "16号教学楼",
+   "16号楼",
+   "教学楼16"
+  ],
+  "category": "教学楼",
+  "zone": "F02",
+  "description": "校图将这栋楼标注为“文科综合楼”。楼号为教16，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -198.8,
+   -0.10318,
+   -246
+  ],
+  "confidence": "B",
+  "note": "门厅被树遮挡，端墙转向和楼层高度估算。",
+  "sources": [
+   "TASK06.2 grades.csv#T16",
+   "TASK06.2 buildings.csv#T16",
+   "building_inventory.csv#T16",
+   "M05",
+   "A16",
+   "M06",
+   "参考影像 T16.jpg",
+   "VR A02 · 泉山校区1",
+   "VR S25_4 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "东北教学科研",
+  "cameraTarget": [
+   -200.29855500000002,
+   10.066825,
+   -245.78171
+  ],
+  "cameraEye": [
+   -177.8646422823471,
+   75.60127590047105,
+   -178.085180286043
+  ],
+  "walkSpawn": {
+   "position": [
+    -200.29855500000002,
+    -1.0950847311786707,
+    -202.84186
+   ],
+   "yaw": 0,
+   "pitch": 0.21799687642856225
+  },
+  "images": [
+   {
+    "url": "views/places/T16.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T15",
+   "T17",
+   "T13"
+  ],
+  "pinyin": [
+   "jiaoxue16haolou",
+   "jx16hl",
+   "wenkezonghelou",
+   "wkzhl",
+   "jiao16haolouwenkezonghelou",
+   "j16hlwkzhl",
+   "jiao16",
+   "j16",
+   "jiao16lou",
+   "j16l",
+   "jiao16haolou",
+   "j16hl",
+   "16haojiaoxuelou",
+   "16hjxl",
+   "16haolou",
+   "16hl",
+   "jiaoxuelou16",
+   "jxl16",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T17",
+  "name": "教学17号楼",
+  "aliases": [
+   "教17号楼",
+   "教17",
+   "教17楼",
+   "17号教学楼",
+   "17号楼",
+   "教学楼17"
+  ],
+  "category": "教学楼",
+  "zone": "F02",
+  "description": "楼号为教17，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -147.2,
+   -0.41857,
+   -315.39999
+  ],
+  "confidence": "B",
+  "note": "后侧与18号楼界线、连廊深度及栏杆间距待核。",
+  "sources": [
+   "TASK06.2 grades.csv#T17",
+   "TASK06.2 buildings.csv#T17",
+   "building_inventory.csv#T17",
+   "A01",
+   "A09",
+   "M01",
+   "M06",
+   "参考影像 T17.jpg",
+   "VR S23_1 · 文科楼群",
+   "VR A02 · 泉山校区1",
+   "VR S25_4 · 宿舍区2"
+  ],
+  "landmark": false,
+  "zoneName": "东北教学科研",
+  "cameraTarget": [
+   -149.667905,
+   9.15893,
+   -306.65404
+  ],
+  "cameraEye": [
+   -106.02538720740415,
+   136.64843552888806,
+   -174.9584664403531
+  ],
+  "walkSpawn": {
+   "position": [
+    -149.667905,
+    -2.0888284420330416,
+    -255.80068999999997
+   ],
+   "yaw": 0,
+   "pitch": 0.18653981695667066
+  },
+  "images": [
+   {
+    "url": "views/places/T17.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T15",
+   "T16",
+   "T13"
+  ],
+  "pinyin": [
+   "jiaoxue17haolou",
+   "jx17hl",
+   "jiao17haolou",
+   "j17hl",
+   "jiao17",
+   "j17",
+   "jiao17lou",
+   "j17l",
+   "17haojiaoxuelou",
+   "17hjxl",
+   "17haolou",
+   "17hl",
+   "jiaoxuelou17",
+   "jxl17",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T18",
+  "name": "教学18号楼",
+  "aliases": [
+   "后勤办公楼",
+   "教18号楼（后勤办公楼）",
+   "教18",
+   "教18楼",
+   "教18号楼",
+   "18号教学楼",
+   "18号楼",
+   "教学楼18"
+  ],
+  "category": "行政办公",
+  "zone": "F02",
+  "description": "教学18号楼已列入资料清单，尚未确认独立位置。校图标注为“后勤办公楼”。",
+  "status": "unlocated",
+  "position": null,
+  "confidence": "U",
+  "note": "校图可查后勤办公楼，不在90个落位对象中，本期不另行落位。",
+  "sources": [
+   "TASK06.2 grades.csv#T18",
+   "TASK06.2 buildings.csv#T18",
+   "building_inventory.csv#T18",
+   "A07",
+   "参考影像 T18.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东北教学科研",
+  "cameraTarget": null,
+  "cameraEye": null,
+  "walkSpawn": null,
+  "images": [],
+  "nearbyPlaces": [],
+  "pinyin": [
+   "jiaoxue18haolou",
+   "jx18hl",
+   "houqinbangonglou",
+   "hqbgl",
+   "jiao18haolouhouqinbangonglou",
+   "j18hlhqbgl",
+   "jiao18",
+   "j18",
+   "jiao18lou",
+   "j18l",
+   "jiao18haolou",
+   "j18hl",
+   "18haojiaoxuelou",
+   "18hjxl",
+   "18haolou",
+   "18hl",
+   "jiaoxuelou18",
+   "jxl18",
+   "xingzhengbangong",
+   "xzbg"
+  ]
+ },
+ {
+  "id": "T19",
+  "name": "教学19号楼",
+  "aliases": [
+   "重点实验室",
+   "教19号楼（重点实验室）",
+   "教19",
+   "教19楼",
+   "教19号楼",
+   "19号教学楼",
+   "19号楼",
+   "教学楼19"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "校图将这栋楼标注为“重点实验室”。楼号为教19，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -78.7,
+   -1.33076,
+   91.5
+  ],
+  "confidence": "B",
+  "note": "东面弧楼据校图附于19号，连体分界和屋面设备数量待核。",
+  "sources": [
+   "TASK06.2 grades.csv#T19",
+   "TASK06.2 buildings.csv#T19",
+   "building_inventory.csv#T19",
+   "A06",
+   "M05",
+   "M06",
+   "参考影像 T19.jpg",
+   "VR S15_1 · 江苏省药用植物生物技术重点实验室",
+   "参考影像 W07.jpg",
+   "VR S02_2 · 泉山校区2"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": [
+   -68.249075,
+   8.67174,
+   92.127605
+  ],
+  "cameraEye": [
+   -88.06023756805433,
+   66.54455411573744,
+   32.345480841114764
+  ],
+  "walkSpawn": {
+   "position": [
+    -68.249075,
+    -0.8533447394053145,
+    56.304050000000004
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.21638795146173825
+  },
+  "images": [
+   {
+    "url": "views/places/T19.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T21",
+   "T20",
+   "T02"
+  ],
+  "pinyin": [
+   "jiaoxue19haolou",
+   "jx19hl",
+   "zhongdianshiyanshi",
+   "zdsys",
+   "jiao19haolouzhongdianshiyanshi",
+   "j19hlzdsys",
+   "jiao19",
+   "j19",
+   "jiao19lou",
+   "j19l",
+   "jiao19haolou",
+   "j19hl",
+   "19haojiaoxuelou",
+   "19hjxl",
+   "19haolou",
+   "19hl",
+   "jiaoxuelou19",
+   "jxl19",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T20",
+  "name": "教学20号楼",
+  "aliases": [
+   "化院",
+   "教20号楼（化院）",
+   "教20",
+   "教20楼",
+   "教20号楼",
+   "20号教学楼",
+   "20号楼",
+   "教学楼20"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "校图将这栋楼标注为“化院”。楼号为教20，原建筑清单将其归入实验科研类。",
+  "status": "placed",
+  "position": [
+   -32.3,
+   1.00653,
+   153.3
+  ],
+  "confidence": "C",
+  "note": "框形入口、浅色外墙及门头屏体不足。上期主要修门厅，未核各翼全立面。",
+  "sources": [
+   "TASK06.2 grades.csv#T20",
+   "TASK06.2 buildings.csv#T20",
+   "building_inventory.csv#T20",
+   "A06",
+   "M05",
+   "A21",
+   "M06",
+   "VR S11_1 · 化学化工学院",
+   "VR A13 · 化学化工学院",
+   "VR S02_2 · 泉山校区2"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": [
+   -32.300000000000004,
+   10.479445,
+   153.931755
+  ],
+  "cameraEye": [
+   -7.860874348813688,
+   81.87156906660707,
+   227.67921121287918
+  ],
+  "walkSpawn": {
+   "position": [
+    -32.300000000000004,
+    -0.6169728786642641,
+    181.74069
+   ],
+   "yaw": 0,
+   "pitch": 0.32746062728821546
+  },
+  "images": [
+   {
+    "url": "views/places/T20.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T19",
+   "T21",
+   "T02"
+  ],
+  "pinyin": [
+   "jiaoxue20haolou",
+   "jx20hl",
+   "huayuan",
+   "hy",
+   "jiao20haolouhuayuan",
+   "j20hlhy",
+   "jiao20",
+   "j20",
+   "jiao20lou",
+   "j20l",
+   "jiao20haolou",
+   "j20hl",
+   "20haojiaoxuelou",
+   "20hjxl",
+   "20haolou",
+   "20hl",
+   "jiaoxuelou20",
+   "jxl20",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T21",
+  "name": "分析测试中心",
+  "aliases": [
+   "教21号楼（分析测试中心）",
+   "教学21号楼",
+   "教21",
+   "教21楼",
+   "教21号楼",
+   "21号教学楼",
+   "21号楼",
+   "教学楼21"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "校图将这栋楼标注为“分析测试中心”。楼号为教21，原建筑清单将其归入实验科研类。",
+  "status": "placed",
+  "position": [
+   -134.39999,
+   -1.9344,
+   130.8
+  ],
+  "confidence": "B",
+  "note": "原盒状体缺弧面格栅、红砖翼与成组屋面设备。上期主要修门厅，未核各翼全立面。",
+  "sources": [
+   "TASK06.2 grades.csv#T21",
+   "TASK06.2 buildings.csv#T21",
+   "building_inventory.csv#T21",
+   "A06",
+   "A09",
+   "M05",
+   "M06",
+   "VR A16 · 分析测试中心",
+   "VR S14_1 · 分析测试中心",
+   "VR S02_2 · 泉山校区2",
+   "参考影像 W07.jpg",
+   "参考影像 T21.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": [
+   -134.6783,
+   7.95992,
+   127.832975
+  ],
+  "cameraEye": [
+   -166.57466266341504,
+   101.13629271648807,
+   31.582575438093755
+  ],
+  "walkSpawn": {
+   "position": [
+    -134.6783,
+    -2.0142925595855714,
+    64.15998
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.12999654058682836
+  },
+  "images": [
+   {
+    "url": "views/places/T21.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T19",
+   "T20",
+   "T07"
+  ],
+  "pinyin": [
+   "fenxiceshizhongxin",
+   "fxcszx",
+   "jiao21haoloufenxiceshizhongxin",
+   "j21hlfxcszx",
+   "jiaoxue21haolou",
+   "jx21hl",
+   "jiao21",
+   "j21",
+   "jiao21lou",
+   "j21l",
+   "jiao21haolou",
+   "j21hl",
+   "21haojiaoxuelou",
+   "21hjxl",
+   "21haolou",
+   "21hl",
+   "jiaoxuelou21",
+   "jxl21",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T22",
+  "name": "教学22号楼",
+  "aliases": [
+   "美术学院",
+   "教22号楼（美术学院）",
+   "教22",
+   "教22楼",
+   "教22号楼",
+   "22号教学楼",
+   "22号楼",
+   "教学楼22"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "校图将教学 22 号楼标注为美术学院。模型展示楼体与内院的空间关系。",
+  "status": "placed",
+  "position": [
+   -270,
+   -0.58387,
+   191.7
+  ],
+  "confidence": "B",
+  "note": "内院朝向、连桥及被遮挡墙面估算，未补无定位陈设。",
+  "sources": [
+   "TASK06.2 grades.csv#T22",
+   "TASK06.2 buildings.csv#T22",
+   "building_inventory.csv#T22",
+   "A06",
+   "M01",
+   "M05",
+   "P19",
+   "M06",
+   "VR A19 · 美术学院",
+   "VR S18_1 · 美术学院",
+   "VR S18_2 · 美术学院",
+   "VR S18_3 · 美术学院",
+   "VR S18_4 · 美术学院",
+   "参考影像 T22.jpg",
+   "参考影像 T22_2.jpg",
+   "参考影像 P19_美术学院.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": [
+   -270,
+   11,
+   194
+  ],
+  "cameraEye": [
+   -178,
+   62,
+   232
+  ],
+  "walkSpawn": {
+   "position": [
+    -215,
+    -0.983029696930211,
+    174
+   ],
+   "yaw": 1.9195673303788037,
+   "pitch": 0.13
+  },
+  "images": [
+   {
+    "url": "views/T22.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T23",
+   "T21",
+   "F17"
+  ],
+  "pinyin": [
+   "jiaoxue22haolou",
+   "jx22hl",
+   "meishuxueyuan",
+   "msxy",
+   "jiao22haoloumeishuxueyuan",
+   "j22hlmsxy",
+   "jiao22",
+   "j22",
+   "jiao22lou",
+   "j22l",
+   "jiao22haolou",
+   "j22hl",
+   "22haojiaoxuelou",
+   "22hjxl",
+   "22haolou",
+   "22hl",
+   "jiaoxuelou22",
+   "jxl22",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T23",
+  "name": "教学23号楼",
+  "aliases": [
+   "音乐学院",
+   "教23号楼（音乐学院）",
+   "教23",
+   "教23楼",
+   "教23号楼",
+   "23号教学楼",
+   "23号楼",
+   "教学楼23"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "校图将教学 23 号楼标注为音乐学院。模型仅覆盖院落的一部分。",
+  "status": "placed",
+  "position": [
+   -274.89999,
+   -3.11004,
+   248.89999
+  ],
+  "confidence": "C",
+  "note": "校图音乐学院院落多翼，原候选只含其中一部分。",
+  "sources": [
+   "TASK06.2 grades.csv#T23",
+   "TASK06.2 buildings.csv#T23",
+   "building_inventory.csv#T23",
+   "A06",
+   "A09",
+   "M05",
+   "M01",
+   "A26",
+   "M06",
+   "VR A18 · 音乐学院",
+   "VR S17_1 · 音乐学院",
+   "VR S17_2 · 音乐学院",
+   "VR S17_3 · 音乐学院",
+   "VR S17_4 · 音乐学院",
+   "参考影像 T24_2.jpg",
+   "参考影像 T23.jpg",
+   "参考影像 P41_音乐学院.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": [
+   -276,
+   9,
+   249
+  ],
+  "cameraEye": [
+   -205,
+   42,
+   311
+  ],
+  "walkSpawn": {
+   "position": [
+    -245,
+    -4.967429332715742,
+    281
+   ],
+   "yaw": 0.7695264804056583,
+   "pitch": 0.13
+  },
+  "images": [
+   {
+    "url": "views/T23.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T22",
+   "T21",
+   "L04"
+  ],
+  "pinyin": [
+   "jiaoxue23haolou",
+   "jx23hl",
+   "yinyuexueyuan",
+   "yyxy",
+   "jiao23haolouyinyuexueyuan",
+   "j23hlyyxy",
+   "jiao23",
+   "j23",
+   "jiao23lou",
+   "j23l",
+   "jiao23haolou",
+   "j23hl",
+   "23haojiaoxuelou",
+   "23hjxl",
+   "23haolou",
+   "23hl",
+   "jiaoxuelou23",
+   "jxl23",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T24",
+  "name": "教学24号楼",
+  "aliases": [
+   "琴房楼",
+   "教24号楼（琴房楼）",
+   "教24",
+   "教24楼",
+   "教24号楼",
+   "24号教学楼",
+   "24号楼",
+   "教学楼24"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F05",
+  "description": "校图将这栋楼标注为“琴房楼”。楼号为教24，原建筑清单将其归入艺术教学类。",
+  "status": "placed",
+  "position": [
+   -287.29999,
+   -4.16298,
+   336.29999
+  ],
+  "confidence": "U",
+  "note": "校图琴房楼与原候选轴向不一致，未据院内共用图确定单栋。",
+  "sources": [
+   "TASK06.2 grades.csv#T24",
+   "TASK06.2 buildings.csv#T24",
+   "building_inventory.csv#T24",
+   "M05",
+   "A03",
+   "M01",
+   "M06",
+   "VR A18 · 音乐学院",
+   "VR S17_1 · 音乐学院",
+   "VR S17_2 · 音乐学院",
+   "VR S17_3 · 音乐学院",
+   "VR S17_4 · 音乐学院",
+   "VR S02_3 · 泉山校区2",
+   "参考影像 T23.jpg",
+   "参考影像 T24_2.jpg",
+   "参考影像 P39_琴楼.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "东南实验与艺术",
+  "cameraTarget": [
+   -287.29999,
+   5.268065,
+   335.74780499999997
+  ],
+  "cameraEye": [
+   -268.20550728069577,
+   61.04729780647649,
+   393.3672774945535
+  ],
+  "walkSpawn": {
+   "position": [
+    -287.29999,
+    -3.9290198124013602,
+    367.6926
+   ],
+   "yaw": 0,
+   "pitch": 0.2319999769206031
+  },
+  "images": [
+   {
+    "url": "views/places/T24.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T23",
+   "T22",
+   "L04"
+  ],
+  "pinyin": [
+   "jiaoxue24haolou",
+   "jx24hl",
+   "qinfanglou",
+   "qfl",
+   "jiao24haolouqinfanglou",
+   "j24hlqfl",
+   "jiao24",
+   "j24",
+   "jiao24lou",
+   "j24l",
+   "jiao24haolou",
+   "j24hl",
+   "24haojiaoxuelou",
+   "24hjxl",
+   "24haolou",
+   "24hl",
+   "jiaoxuelou24",
+   "jxl24",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T31",
+  "name": "教学31号楼",
+  "aliases": [
+   "教31号楼",
+   "教31",
+   "教31楼",
+   "31号教学楼",
+   "31号楼",
+   "教学楼31"
+  ],
+  "category": "教学楼",
+  "zone": "F06",
+  "description": "楼号为教31，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -907.70001,
+   29.29799,
+   186
+  ],
+  "confidence": "B",
+  "note": "W01、S03_3 佐证双翼。梯窗不等于七个楼层。入口级数与背面估算。",
+  "sources": [
+   "TASK06.2 grades.csv#T31",
+   "TASK06.2 buildings.csv#T31",
+   "building_inventory.csv#T31",
+   "M01",
+   "A01",
+   "M06",
+   "VR S03_2 · 泉山校区3",
+   "VR S03_3 · 泉山校区3",
+   "参考影像 T31.jpg",
+   "参考影像 W01.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -906.181365,
+   37.92225,
+   189.652585
+  ],
+  "cameraEye": [
+   -876.9006792066851,
+   123.4576485550707,
+   278.0099233207652
+  ],
+  "walkSpawn": {
+   "position": [
+    -906.181365,
+    23.977809857660933,
+    247.31384
+   ],
+   "yaw": 0,
+   "pitch": 0.2100726473185116
+  },
+  "images": [
+   {
+    "url": "views/places/T31.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "F06",
+   "T39",
+   "T38"
+  ],
+  "pinyin": [
+   "jiaoxue31haolou",
+   "jx31hl",
+   "jiao31haolou",
+   "j31hl",
+   "jiao31",
+   "j31",
+   "jiao31lou",
+   "j31l",
+   "31haojiaoxuelou",
+   "31hjxl",
+   "31haolou",
+   "31hl",
+   "jiaoxuelou31",
+   "jxl31",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T33",
+  "name": "教学33号楼",
+  "aliases": [
+   "教33号楼",
+   "教33",
+   "教33楼",
+   "33号教学楼",
+   "33号楼",
+   "教学楼33"
+  ],
+  "category": "教学楼",
+  "zone": "F06",
+  "description": "楼号为教33，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -789.90002,
+   22.60471,
+   168.10001
+  ],
+  "confidence": "B",
+  "note": "以旧影像记录国际学院，现状未核。院徽仅画边圈，东端及路面高差估算，背面与邻翼分界待核。",
+  "sources": [
+   "TASK06.2 grades.csv#T33",
+   "TASK06.2 buildings.csv#T33",
+   "building_inventory.csv#T33",
+   "A11",
+   "M05",
+   "M06",
+   "VR S03_2 · 泉山校区3",
+   "VR S03_3 · 泉山校区3",
+   "VR S20_1 · 国际学院",
+   "参考影像 T33.png"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -783.75,
+   26.325,
+   163.5
+  ],
+  "cameraEye": [
+   -801.9639570179164,
+   79.53202130371893,
+   108.53760008382918
+  ],
+  "walkSpawn": {
+   "position": [
+    -783.75,
+    19.399073927981973,
+    131.5
+   ],
+   "yaw": -3.141592653589793,
+   "pitch": 0.1634026801977478
+  },
+  "images": [
+   {
+    "url": "views/places/T33.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T36",
+   "T31",
+   "F06"
+  ],
+  "pinyin": [
+   "jiaoxue33haolou",
+   "jx33hl",
+   "jiao33haolou",
+   "j33hl",
+   "jiao33",
+   "j33",
+   "jiao33lou",
+   "j33l",
+   "33haojiaoxuelou",
+   "33hjxl",
+   "33haolou",
+   "33hl",
+   "jiaoxuelou33",
+   "jxl33",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T34",
+  "name": "教学34号楼",
+  "aliases": [
+   "教34号楼",
+   "教34",
+   "教34楼",
+   "34号教学楼",
+   "34号楼",
+   "教学楼34"
+  ],
+  "category": "教学楼",
+  "zone": "F06",
+  "description": "楼号为教34，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -834.95764,
+   23.89669,
+   161.74664
+  ],
+  "confidence": "U",
+  "note": "校图与32、33及35共用图，独立分缝不能据此确认。",
+  "sources": [
+   "TASK06.2 grades.csv#T34",
+   "TASK06.2 buildings.csv#T34",
+   "building_inventory.csv#T34",
+   "M05",
+   "VR S03_2 · 泉山校区3",
+   "VR S03_3 · 泉山校区3",
+   "参考影像 T34.png"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -835.4156800000001,
+   31.978435,
+   161.94258
+  ],
+  "cameraEye": [
+   -820.2338836346494,
+   76.32784034038583,
+   207.75513805410543
+  ],
+  "walkSpawn": {
+   "position": [
+    -835.4156800000001,
+    21.974511129944453,
+    189.64772
+   ],
+   "yaw": 0,
+   "pitch": 0.2928596410345882
+  },
+  "images": [
+   {
+    "url": "views/places/T34.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T33",
+   "T31",
+   "F06"
+  ],
+  "pinyin": [
+   "jiaoxue34haolou",
+   "jx34hl",
+   "jiao34haolou",
+   "j34hl",
+   "jiao34",
+   "j34",
+   "jiao34lou",
+   "j34l",
+   "34haojiaoxuelou",
+   "34hjxl",
+   "34haolou",
+   "34hl",
+   "jiaoxuelou34",
+   "jxl34",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T35",
+  "name": "教学35号楼",
+  "aliases": [
+   "教35号楼",
+   "教35",
+   "教35楼",
+   "35号教学楼",
+   "35号楼",
+   "教学楼35"
+  ],
+  "category": "教学楼",
+  "zone": "F06",
+  "description": "楼号为教35，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -790.80286,
+   19.83315,
+   195.49216
+  ],
+  "confidence": "U",
+  "note": "校图与32、33及34共用图，主体和相邻连通体难分。",
+  "sources": [
+   "TASK06.2 grades.csv#T35",
+   "TASK06.2 buildings.csv#T35",
+   "building_inventory.csv#T35",
+   "M05",
+   "VR S03_2 · 泉山校区3",
+   "VR S03_3 · 泉山校区3",
+   "参考影像 T35.png"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -790.71417,
+   29.165805,
+   195.733435
+  ],
+  "cameraEye": [
+   -774.7705244426535,
+   75.74074135206352,
+   243.84494763740062
+  ],
+  "walkSpawn": {
+   "position": [
+    -790.71417,
+    17.97265132970174,
+    227.55951
+   ],
+   "yaw": 0,
+   "pitch": 0.2913222034884026
+  },
+  "images": [
+   {
+    "url": "views/places/T35.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T33",
+   "T36",
+   "F06"
+  ],
+  "pinyin": [
+   "jiaoxue35haolou",
+   "jx35hl",
+   "jiao35haolou",
+   "j35hl",
+   "jiao35",
+   "j35",
+   "jiao35lou",
+   "j35l",
+   "35haojiaoxuelou",
+   "35hjxl",
+   "35haolou",
+   "35hl",
+   "jiaoxuelou35",
+   "jxl35",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T36",
+  "name": "校医院",
+  "aliases": [
+   "医院",
+   "教36号楼（校医院）",
+   "教学36号楼",
+   "教36",
+   "教36楼",
+   "教36号楼",
+   "36号教学楼",
+   "36号楼",
+   "教学楼36"
+  ],
+  "category": "食堂及生活服务",
+  "zone": "F06",
+  "description": "校图将教学 36 号楼标注为校医院。现有资料仅能确认建筑组团。",
+  "status": "placed",
+  "position": [
+   -784.09998,
+   15.48865,
+   269.5
+  ],
+  "confidence": "B",
+  "note": "M01 地图标注校医院。只确认此处建筑组团，机构使用范围、南翼墙面、入口与通道深度不明确。",
+  "sources": [
+   "TASK06.2 grades.csv#T36",
+   "TASK06.2 buildings.csv#T36",
+   "building_inventory.csv#T36",
+   "M01",
+   "A08",
+   "M06",
+   "VR A06 · 泉山校区3",
+   "VR S03_1 · 泉山校区3",
+   "VR S03_2 · 泉山校区3",
+   "VR S03_3 · 泉山校区3",
+   "VR S03_5 · 泉山校区3",
+   "参考影像 W01.jpg",
+   "参考影像 T36.png"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -788.5,
+   24.62,
+   266.958645
+  ],
+  "cameraEye": [
+   -765.1847818109109,
+   92.72894028504926,
+   337.3146003248628
+  ],
+  "walkSpawn": {
+   "position": [
+    -788.5,
+    14.701425737024943,
+    317.21729
+   ],
+   "yaw": 0,
+   "pitch": 0.16305973043666225
+  },
+  "images": [
+   {
+    "url": "views/places/T36.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H17",
+   "H18",
+   "T33"
+  ],
+  "pinyin": [
+   "xiaoyiyuan",
+   "xyy",
+   "yiyuan",
+   "yy",
+   "jiao36haolouxiaoyiyuan",
+   "j36hlxyy",
+   "jiaoxue36haolou",
+   "jx36hl",
+   "jiao36",
+   "j36",
+   "jiao36lou",
+   "j36l",
+   "jiao36haolou",
+   "j36hl",
+   "36haojiaoxuelou",
+   "36hjxl",
+   "36haolou",
+   "36hl",
+   "jiaoxuelou36",
+   "jxl36",
+   "shitangjishenghuofuwu",
+   "stjshfw"
+  ]
+ },
+ {
+  "id": "T37",
+  "name": "教学37号楼",
+  "aliases": [
+   "教37号楼",
+   "教37",
+   "教37楼",
+   "37号教学楼",
+   "37号楼",
+   "教学楼37"
+  ],
+  "category": "教学楼",
+  "zone": "F06",
+  "description": "楼号为教37，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -908.59998,
+   25.08185,
+   293.89999
+  ],
+  "confidence": "B",
+  "note": "M01、M06 按排次划翼，W01 见南端。结构缝、地坪差、侧窗与背墙仍待核，连廊分属为建模约定。",
+  "sources": [
+   "TASK06.2 grades.csv#T37",
+   "TASK06.2 buildings.csv#T37",
+   "building_inventory.csv#T37",
+   "M01",
+   "A01",
+   "A04",
+   "M06",
+   "VR A06 · 泉山校区3",
+   "VR S03_1 · 泉山校区3",
+   "VR S03_2 · 泉山校区3",
+   "VR S03_3 · 泉山校区3",
+   "VR S03_5 · 泉山校区3",
+   "参考影像 W01.jpg",
+   "参考影像 T37.png"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -917.3854699999999,
+   31.03,
+   284.514505
+  ],
+  "cameraEye": [
+   -831.649231290029,
+   114.02801112214551,
+   256.1024238477397
+  ],
+  "walkSpawn": {
+   "position": [
+    -868.02881,
+    21.242083424880914,
+    284.514505
+   ],
+   "yaw": 1.5707963267948966,
+   "pitch": 0.1634096090939711
+  },
+  "images": [
+   {
+    "url": "views/places/T37.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T38",
+   "F06",
+   "T39"
+  ],
+  "pinyin": [
+   "jiaoxue37haolou",
+   "jx37hl",
+   "jiao37haolou",
+   "j37hl",
+   "jiao37",
+   "j37",
+   "jiao37lou",
+   "j37l",
+   "37haojiaoxuelou",
+   "37hjxl",
+   "37haolou",
+   "37hl",
+   "jiaoxuelou37",
+   "jxl37",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T38",
+  "name": "教学38号楼",
+  "aliases": [
+   "教38号楼",
+   "教38",
+   "教38楼",
+   "38号教学楼",
+   "38号楼",
+   "教学楼38"
+  ],
+  "category": "教学楼",
+  "zone": "F06",
+  "description": "楼号为教38，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -934.59998,
+   28.25105,
+   267.29999
+  ],
+  "confidence": "B",
+  "note": "M01、M06 按排次划翼，W01 见南端。结构缝、地坪差、侧窗与背墙仍待核，连廊分属为建模约定。",
+  "sources": [
+   "TASK06.2 grades.csv#T38",
+   "TASK06.2 buildings.csv#T38",
+   "building_inventory.csv#T38",
+   "M01",
+   "A01",
+   "A04",
+   "M06",
+   "VR A06 · 泉山校区3",
+   "VR S03_1 · 泉山校区3",
+   "VR S03_2 · 泉山校区3",
+   "VR S03_3 · 泉山校区3",
+   "VR S03_5 · 泉山校区3",
+   "参考影像 W01.jpg",
+   "参考影像 T38.png"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -948.32138,
+   31.78,
+   258.52833
+  ],
+  "cameraEye": [
+   -940.0944712188498,
+   109.3536064966128,
+   342.54483734366806
+  ],
+  "walkSpawn": {
+   "position": [
+    -959.0427427999999,
+    26.393277701915675,
+    305.94043
+   ],
+   "yaw": -0.22239102876204733,
+   "pitch": 0.07672183986585128
+  },
+  "images": [
+   {
+    "url": "views/places/T38.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T37",
+   "T39",
+   "F06"
+  ],
+  "pinyin": [
+   "jiaoxue38haolou",
+   "jx38hl",
+   "jiao38haolou",
+   "j38hl",
+   "jiao38",
+   "j38",
+   "jiao38lou",
+   "j38l",
+   "38haojiaoxuelou",
+   "38hjxl",
+   "38haolou",
+   "38hl",
+   "jiaoxuelou38",
+   "jxl38",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T39",
+  "name": "教学39号楼",
+  "aliases": [
+   "教39号楼",
+   "教39",
+   "教39楼",
+   "39号教学楼",
+   "39号楼",
+   "教学楼39"
+  ],
+  "category": "教学楼",
+  "zone": "F06",
+  "description": "楼号为教39，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -964.40002,
+   32.1576,
+   234.89999
+  ],
+  "confidence": "B",
+  "note": "M01、M06 按排次划翼，W01 见南端。结构缝、地坪差、侧窗与背墙仍待核，连廊分属为建模约定。",
+  "sources": [
+   "TASK06.2 grades.csv#T39",
+   "TASK06.2 buildings.csv#T39",
+   "building_inventory.csv#T39",
+   "M01",
+   "A01",
+   "M06",
+   "VR A06 · 泉山校区3",
+   "VR S03_1 · 泉山校区3",
+   "VR S03_2 · 泉山校区3",
+   "VR S03_3 · 泉山校区3",
+   "VR S03_5 · 泉山校区3",
+   "参考影像 W01.jpg",
+   "参考影像 T39.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -962.283205,
+   32.519999999999996,
+   233.143205
+  ],
+  "cameraEye": [
+   -884.8805058585823,
+   103.90958426682845,
+   226.4835600332765
+  ],
+  "walkSpawn": {
+   "position": [
+    -898.71088,
+    23.272211521558756,
+    248.30831209999997
+   ],
+   "yaw": 1.3366238823730785,
+   "pitch": 0.11573266145321047
+  },
+  "images": [
+   {
+    "url": "views/places/T39.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T38",
+   "F06",
+   "T31"
+  ],
+  "pinyin": [
+   "jiaoxue39haolou",
+   "jx39hl",
+   "jiao39haolou",
+   "j39hl",
+   "jiao39",
+   "j39",
+   "jiao39lou",
+   "j39l",
+   "39haojiaoxuelou",
+   "39hjxl",
+   "39haolou",
+   "39hl",
+   "jiaoxuelou39",
+   "jxl39",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "T40",
+  "name": "教学40号楼",
+  "aliases": [
+   "文学院",
+   "教40号楼（文学院）",
+   "教40",
+   "教40楼",
+   "教40号楼",
+   "40号教学楼",
+   "40号楼",
+   "教学楼40"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F08",
+  "description": "校图将这栋楼标注为“文学院”。楼号为教40，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -1046.5,
+   29.47418,
+   462.39999
+  ],
+  "confidence": "B",
+  "note": "原主体和高区保留，使用原入口方向，朝向、进深、高差与级数估算。铜牌、临时横幅与屏幕文字不补写。",
+  "sources": [
+   "TASK06.2 grades.csv#T40",
+   "TASK06.2 buildings.csv#T40",
+   "building_inventory.csv#T40",
+   "A05",
+   "M01",
+   "M05",
+   "M06",
+   "参考影像 W03.png",
+   "参考影像 W05.jpg",
+   "参考影像 W06.jpg",
+   "参考影像 W11.jpg",
+   "参考影像 T40.png"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1046.40045,
+   38.982794999999996,
+   462.500625
+  ],
+  "cameraEye": [
+   -1097.6948414673811,
+   88.63895600695895,
+   479.4990428797145
+  ],
+  "walkSpawn": {
+   "position": [
+    -1083.55981,
+    27.396946257944354,
+    462.500625
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": 0.2612727458191553
+  },
+  "images": [
+   {
+    "url": "views/places/T40.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "C07",
+   "T41"
+  ],
+  "pinyin": [
+   "jiaoxue40haolou",
+   "jx40hl",
+   "wenxueyuan",
+   "wxy",
+   "jiao40haolouwenxueyuan",
+   "j40hlwxy",
+   "jiao40",
+   "j40",
+   "jiao40lou",
+   "j40l",
+   "jiao40haolou",
+   "j40hl",
+   "40haojiaoxuelou",
+   "40hjxl",
+   "40haolou",
+   "40hl",
+   "jiaoxuelou40",
+   "jxl40",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T41",
+  "name": "教学41号楼",
+  "aliases": [
+   "文科实验楼",
+   "教41号楼（文科实验楼）",
+   "教41",
+   "教41楼",
+   "教41号楼",
+   "41号教学楼",
+   "41号楼",
+   "教学楼41"
+  ],
+  "category": "学院及实验楼",
+  "zone": "F08",
+  "description": "校图将这栋楼标注为“文科实验楼”。楼号为教41，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -1181.69995,
+   30.64169,
+   490.70001
+  ],
+  "confidence": "B",
+  "note": "翼端、背墙、遮阳深度和坡道坡比暂估。",
+  "sources": [
+   "TASK06.2 grades.csv#T41",
+   "TASK06.2 buildings.csv#T41",
+   "building_inventory.csv#T41",
+   "A05",
+   "A15",
+   "M01",
+   "M05",
+   "M06",
+   "参考影像 T41.jpg",
+   "VR A20 · 中俄学院",
+   "VR S19_1 · 中俄学院"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1182.407045,
+   38.00669,
+   489.9929
+  ],
+  "cameraEye": [
+   -1146.7542042043444,
+   142.1565712084906,
+   597.5788403879585
+  ],
+  "walkSpawn": {
+   "position": [
+    -1182.407045,
+    23.699340638514244,
+    550.12585
+   ],
+   "yaw": 0,
+   "pitch": 0.20746088977237026
+  },
+  "images": [
+   {
+    "url": "views/places/T41.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "C07",
+   "T40",
+   "T42"
+  ],
+  "pinyin": [
+   "jiaoxue41haolou",
+   "jx41hl",
+   "wenkeshiyanlou",
+   "wksyl",
+   "jiao41haolouwenkeshiyanlou",
+   "j41hlwksyl",
+   "jiao41",
+   "j41",
+   "jiao41lou",
+   "j41l",
+   "jiao41haolou",
+   "j41hl",
+   "41haojiaoxuelou",
+   "41hjxl",
+   "41haolou",
+   "41hl",
+   "jiaoxuelou41",
+   "jxl41",
+   "xueyuanjishiyanlou",
+   "xyjsyl"
+  ]
+ },
+ {
+  "id": "T42",
+  "name": "教学42号楼",
+  "aliases": [
+   "教42号楼",
+   "教42",
+   "教42楼",
+   "42号教学楼",
+   "42号楼",
+   "教学楼42"
+  ],
+  "category": "教学楼",
+  "zone": "F08",
+  "description": "楼号为教42，原建筑清单将其归入教学科研类。",
+  "status": "placed",
+  "position": [
+   -1341.19995,
+   27.99054,
+   538.59998
+  ],
+  "confidence": "B",
+  "note": "鸟瞰透视与折角比例仍有偏差，北区、东端及背墙只按屋顶围合。",
+  "sources": [
+   "TASK06.2 grades.csv#T42",
+   "TASK06.2 buildings.csv#T42",
+   "building_inventory.csv#T42",
+   "M01",
+   "A01",
+   "A05",
+   "M06",
+   "参考影像 T42.jpg"
+  ],
+  "landmark": false,
+  "zoneName": "牛山教学与生活",
+  "cameraTarget": [
+   -1336.8890999999999,
+   38.64054,
+   541.9065850000001
+  ],
+  "cameraEye": [
+   -1286.8570512304373,
+   184.7952872705829,
+   692.8831943327834
+  ],
+  "walkSpawn": {
+   "position": [
+    -1336.8890999999999,
+    19.867660568408784,
+    603.03186
+   ],
+   "yaw": 0,
+   "pitch": 0.27312706578822726
+  },
+  "images": [
+   {
+    "url": "views/places/T42.webp",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H39",
+   "H37",
+   "H38"
+  ],
+  "pinyin": [
+   "jiaoxue42haolou",
+   "jx42hl",
+   "jiao42haolou",
+   "j42hl",
+   "jiao42",
+   "j42",
+   "jiao42lou",
+   "j42l",
+   "42haojiaoxuelou",
+   "42hjxl",
+   "42haolou",
+   "42hl",
+   "jiaoxuelou42",
+   "jxl42",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "F18",
+  "name": "东门",
+  "aliases": [
+   "校园东门",
+   "上海路东门",
+   "东大门",
+   "1号门"
+  ],
+  "category": "校园地标",
+  "zone": "F01",
+  "description": "校园东侧的上海路入口。沿校内道路向西可望见钟楼。",
+  "status": "placed",
+  "position": [
+   66.2,
+   -4.27482,
+   -2.5
+  ],
+  "confidence": "B",
+  "note": "门房、柱脚及校训石保留，修正前区铺装。门外街区未补。",
+  "sources": [
+   "TASK06.2 grades.csv#F18",
+   "TASK06.2 buildings.csv#F18",
+   "VR A09 · 久久广场",
+   "VR S04_3 · 久久广场",
+   "VR S01_5 · 泉山校区1",
+   "参考影像 P06_泉山校区东大门.jpg"
+  ],
+  "landmark": true,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   59,
+   0.3,
+   -2
+  ],
+  "cameraEye": [
+   117,
+   10,
+   3
+  ],
+  "walkSpawn": {
+   "position": [
+    32,
+    0.062389013642513536,
+    -2
+   ],
+   "yaw": -1.5707963267948966,
+   "pitch": -0.17500000000000002
+  },
+  "images": [
+   {
+    "url": "views/F18.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T02",
+   "L01",
+   "T19"
+  ],
+  "pinyin": [
+   "dongmen",
+   "dm",
+   "xiaoyuandongmen",
+   "xydm",
+   "shanghailudongmen",
+   "shldm",
+   "dongdamen",
+   "ddm",
+   "1haomen",
+   "1hm",
+   "xiaoyuandibiao",
+   "xydb"
+  ]
+ },
+ {
+  "id": "F26",
+  "name": "启雕塑",
+  "aliases": [
+   "启",
+   "雕塑启"
+  ],
+  "category": "校园景观",
+  "zone": "F01",
+  "description": "校园雕塑《启》采用展开的书页造型。模型中的位置和朝向仍待核实。",
+  "status": "placed",
+  "position": [
+   -202.02322,
+   -2.7486,
+   -26.37326
+  ],
+  "confidence": "U",
+  "note": "卷页形体可辨，位置及转角不能独立确认。",
+  "sources": [
+   "TASK06.2 grades.csv#F26",
+   "TASK06.2 buildings.csv#F26",
+   "VR A10 · 静远楼",
+   "VR A12 · 静远楼",
+   "VR S05_1 · 静远楼",
+   "参考影像 P21_雕塑-启.jpg"
+  ],
+  "landmark": true,
+  "zoneName": "东门与教学办公",
+  "cameraTarget": [
+   -202,
+   4,
+   -28
+  ],
+  "cameraEye": [
+   -182,
+   9,
+   -12
+  ],
+  "walkSpawn": {
+   "position": [
+    -185,
+    -3.0147476196289062,
+    -24
+   ],
+   "yaw": 1.3397056595989996,
+   "pitch": 0.37
+  },
+  "images": [
+   {
+    "url": "views/F26.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T09",
+   "T08",
+   "T07"
+  ],
+  "pinyin": [
+   "qidiaosu",
+   "qds",
+   "qi",
+   "q",
+   "diaosuqi",
+   "dsq",
+   "xiaoyuanjingguan",
+   "xyjg"
+  ]
+ },
+ {
+  "id": "F17",
+  "name": "玉泉河",
+  "aliases": [
+   "行远路跨河桥",
+   "行远路桥"
+  ],
+  "category": "校园景观",
+  "zone": "F04",
+  "description": "穿过校园的河道。此处以行远路跨河桥作为观察点。",
+  "status": "viewpoint",
+  "position": [
+   -336,
+   -1,
+   54
+  ],
+  "confidence": null,
+  "note": "组团或景观观察点，无单栋真实性评级。",
+  "sources": [
+   "navigation_sources.json#F17,F24",
+   "WEB02 places.js#F17"
+  ],
+  "landmark": false,
+  "zoneName": "体育与滨水",
+  "cameraTarget": [
+   -336,
+   -1,
+   54
+  ],
+  "cameraEye": [
+   -283,
+   44,
+   146
+  ],
+  "walkSpawn": {
+   "position": [
+    -337,
+    0.09326171875,
+    56
+   ],
+   "yaw": 2.9282240114379854,
+   "pitch": 0.01
+  },
+  "images": [
+   {
+    "url": "views/F17.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H05",
+   "H04",
+   "H03"
+  ],
+  "pinyin": [
+   "yuquanhe",
+   "yqh",
+   "xingyuanlukuaheqiao",
+   "xylkhq",
+   "xingyuanluqiao",
+   "xylq",
+   "xiaoyuanjingguan",
+   "xyjg"
+  ]
+ },
+ {
+  "id": "F06",
+  "name": "西教",
+  "aliases": [
+   "西部教学区",
+   "西部教学组团"
+  ],
+  "category": "教学楼",
+  "zone": "F06",
+  "description": "西部教学组团的全景观察点。步行入口位于组团附近的连接线上。",
+  "status": "viewpoint",
+  "position": [
+   -900,
+   27,
+   232
+  ],
+  "confidence": null,
+  "note": "组团或景观观察点，无单栋真实性评级。",
+  "sources": [
+   "zones.json#F06",
+   "WEB02 places.js#F06"
+  ],
+  "landmark": false,
+  "zoneName": "西部教学与医疗",
+  "cameraTarget": [
+   -900,
+   27,
+   232
+  ],
+  "cameraEye": [
+   -727,
+   131,
+   351
+  ],
+  "walkSpawn": {
+   "position": [
+    -908,
+    24.050302783176516,
+    241
+   ],
+   "yaw": -0.058755822715722696,
+   "pitch": 0.13
+  },
+  "images": [
+   {
+    "url": "views/F06.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "T31",
+   "T38",
+   "T37"
+  ],
+  "pinyin": [
+   "xijiao",
+   "xj",
+   "xibujiaoxuequ",
+   "xbjxq",
+   "xibujiaoxuezutuan",
+   "xbjxzt",
+   "jiaoxuelou",
+   "jxl"
+  ]
+ },
+ {
+  "id": "dorm",
+  "name": "河西宿舍区",
+  "aliases": [
+   "宿舍区",
+   "河西学生宿舍组团"
+  ],
+  "category": "学生宿舍",
+  "zone": "F03",
+  "description": "河西学生宿舍组团的观察点。可按具体宿舍楼号检索单栋建筑。",
+  "status": "viewpoint",
+  "position": [
+   -397,
+   9,
+   -63
+  ],
+  "confidence": null,
+  "note": "组团或景观观察点，无单栋真实性评级。",
+  "sources": [
+   "zones.json#F03",
+   "WEB02 places.js#dorm"
+  ],
+  "landmark": false,
+  "zoneName": "河西住宿餐饮",
+  "cameraTarget": [
+   -397,
+   9,
+   -63
+  ],
+  "cameraEye": [
+   -265,
+   72,
+   25
+  ],
+  "walkSpawn": {
+   "position": [
+    -397,
+    3.7999203359114873,
+    -62
+   ],
+   "yaw": -0.8076167287241673,
+   "pitch": 0.13
+  },
+  "images": [
+   {
+    "url": "views/dorm.jpg",
+    "kind": "model",
+    "label": "三维模型截图"
+   }
+  ],
+  "nearbyPlaces": [
+   "H03",
+   "H02",
+   "H04"
+  ],
+  "pinyin": [
+   "hexisushequ",
+   "hxssq",
+   "sushequ",
+   "ssq",
+   "hexixueshengsushezutuan",
+   "hxxssszt",
+   "xueshengsushe",
+   "xsss"
+  ]
+ }
+]

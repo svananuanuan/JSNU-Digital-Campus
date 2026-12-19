@@ -1,0 +1,279 @@
+:root{
+ --safeT:env(safe-area-inset-top,0px);--safeB:env(safe-area-inset-bottom,0px);
+ --safeL:env(safe-area-inset-left,0px);--safeR:env(safe-area-inset-right,0px);
+ --top:calc(var(--safeT) + var(--gap));--bottom:calc(var(--safeB) + var(--gap));
+ --left:calc(var(--safeL) + var(--gap));--right:calc(var(--safeR) + var(--gap));--keyboard:0px;
+}
+html,body{overscroll-behavior:none;height:100%;width:100%;-webkit-text-size-adjust:100%}
+section,#campus,#bigMap,#movie{height:100dvh}
+button,summary,select{touch-action:manipulation}
+#campus,#mapCanvas,#stick,#sprint,button{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#campus,#mapCanvas,#stick,#sprint{touch-action:none}
+#effectiveQuality{color:#47698e;font-size:12px;line-height:1.65;margin:4px 2px 10px}
+#contextNotice{position:fixed;inset:0;display:grid;place-items:center;z-index:50;background:#f2f7fb;color:var(--blue)}
+#error:not([hidden]){z-index:51;pointer-events:auto;max-width:94vw;overflow-wrap:anywhere}
+#contextNotice:has(~ #error:not([hidden])){visibility:hidden}
+#moreTools,.sheetToggle,#foldMap{display:none}
+#mapPanel.folded #foldMap{display:flex}
+#mapPanel.folded>:not(.navLine){display:none}
+#mapPanel.folded .navLine{margin:0}
+#mapPanel.folded #foldMap{transform:rotate(180deg)}
+#mapPanel{overscroll-behavior:contain}
+#loading progress{max-width:78vw}
+#movie>div{padding:var(--top) var(--right) 12px var(--left)}
+#restore{right:var(--right);bottom:var(--bottom)}
+@media(pointer:coarse),(max-width:720px){
+ #explore button,#bigMap button,.view-switch button,.row button,.actions button{min-height:44px;min-width:44px}
+ #explore .panel-head,#mapPanel>.navLine{flex-shrink:0}
+ #explore .panel-head{touch-action:none}
+ #explore .sheetToggle{display:inline-flex;margin-left:auto}
+ #explore .collapsed>:not(.panel-head){display:none}
+ #explore .collapsed{height:auto;max-height:none;overflow:hidden;padding-bottom:var(--safeB)}
+ #explore .collapsed .panel-head{margin:0}
+ #explore .query{padding-right:3px;height:46px;gap:4px}
+ #explore input[type=search],#explore #query,#bigMap input,#bigMap select,#filters select{font-size:16px}
+ .glass{backdrop-filter:blur(12px) saturate(1.12)}
+ #explore #closeInfo{right:9px;top:8px}
+ .brand{left:var(--left);top:var(--top)}
+ #scenic{right:var(--right);top:var(--top)}
+ #scenic span{display:none}
+ #explore #scenic button{min-width:44px;min-height:44px;padding:0 10px}
+ #explore .tools{right:var(--right);padding:4px;max-height:calc(100dvh - var(--top) - var(--bottom) - 156px);overflow:auto;scrollbar-width:none}
+ #explore #mini{width:188px;padding:5px 5px 2px}
+ #explore #mini>div{gap:0}
+ #explore #lookup .query button,#explore #mini>div button,#bigMap #mapPanel .options button{min-width:44px;min-height:44px}
+ #explore #expandMap{height:112px}
+ #explore #mini,#explore #unfold{left:var(--left);bottom:calc(var(--bottom) + 60px)}
+ #explore #mini svg{width:18px;height:18px}
+ #explore #compass{right:var(--right);bottom:var(--bottom)}
+ #explore #location{left:var(--left);bottom:var(--bottom)}
+ #explore #modes{bottom:var(--bottom)}
+ #help{display:none}
+ #explore #guide{display:none}
+ #explore #stick{left:calc(var(--left) + 6px);bottom:calc(var(--bottom) + 72px)}
+ #explore #sprint{right:calc(var(--right) + 13px);bottom:calc(var(--bottom) + 92px)}
+ #explore #recover{left:var(--left);top:calc(var(--top) + 64px);bottom:auto}
+ body[data-walk=walk] #explore :is(#mini,#unfold){bottom:calc(var(--bottom) + 201px)}
+ body[data-walk=walk] #explore #location{left:auto;right:var(--right);bottom:auto;top:var(--top);transform:none;max-width:44vw}
+ body[data-walk=walk] #explore #compass{bottom:calc(var(--bottom) + 175px)}
+ #explore #navHud{width:min(360px,100vw - var(--left) - var(--right));top:var(--top);padding:9px 13px 5px;min-width:0}
+ #explore #navHud .navBar{margin-top:6px}
+ #remaining{line-height:1.4}
+ #turn{flex-shrink:0}
+ #explore #tourBar{max-width:calc(100vw - var(--left) - var(--right));width:min(464px,94vw);bottom:var(--bottom)}
+ body.touring #explore #mini{top:var(--top);left:auto;right:var(--right);bottom:auto;width:148px}
+ body.touring #explore #expandMap{height:88px}
+ #explore .transport select,#explore .cycleRow select{min-height:44px}
+ #explore #cycle{min-height:44px}
+ .scenicPanel{max-height:calc(100dvh - var(--top) - var(--bottom) - 68px)}
+ #bigMap #foldMap{display:flex;padding:0}
+ #mapTools{right:var(--right)}
+ #back3D{right:var(--right);top:var(--top)}
+ #bigMap #mapPanel{padding:12px 14px;max-height:calc(100dvh - var(--top) - var(--bottom) - var(--keyboard))}
+ #mapPanel .navLine{gap:5px}
+ #mapPanel .navLine h2{font-size:17px}
+ #mapPanel .mapRow{gap:6px}
+ #mapPanel input,#mapPanel select{min-height:44px}
+ #mapPanel #mapSearch{font-size:16px}
+ #mapPanel #mapCategory{width:105px;font-size:14px}
+ #mapResults{flex-shrink:0}
+ #bigMap #estimate{margin:5px 0 10px;font-size:15px}
+ #bigMap #mapPanel small{margin-top:7px}
+ #mapNotice{z-index:2;top:calc(var(--top) + 55px);max-width:92vw;font-size:13px}
+ #explore .spot button[data-spawn]{bottom:1px}
+ #explore .spot button[data-place]{padding-bottom:43px}
+ #explore .settings-body{padding:0 18px 16px}
+ #settings label,#explore .effects{min-height:46px}
+ #explore .segmented{flex-shrink:0}
+ #explore #infoActions{flex-shrink:0}
+ #explore .placeRow{gap:8px}
+ .settings-body input[type=range]{height:44px}
+ #explore #hour{height:40px;background-size:100% 7px;background-position:center;background-repeat:no-repeat;margin:0 0 4px}
+ body.typing #suggestions{max-height:calc(100dvh - var(--keyboard) - var(--top) - 135px)}
+}
+@media(max-width:720px) and (orientation:portrait){
+ #loading .load-brand{max-width:90vw}
+ #loading p{bottom:max(9dvh,var(--bottom))}
+ #home header,#home footer{left:var(--left);right:var(--right)}
+ #home header{top:calc(var(--top) + 5px)}
+ #home footer{bottom:calc(var(--bottom) + 6px)}
+ #home main{top:calc(var(--safeT) + clamp(78px,15dvh,166px));left:var(--safeL);right:var(--safeR);transform:none}
+ #home h1{font-size:min(18vw,10.7dvh)}
+ #home main p{font-size:clamp(12px,3.5vw,15px)}
+ .actions{margin-top:3.2dvh;gap:9px}
+ .actions button{padding:0 clamp(13px,4vw,22px);font-size:14px}
+ .brand{gap:3px;padding:3px 10px 3px 3px}
+ .brand .word{padding-left:8px;gap:5px;font-size:20px}
+ .brand .word img{width:26px}
+ .brand .word small{font-size:7px}
+ #scenic{padding:3px}
+ #explore #lookup,body.walk-paused #explore #lookup{top:calc(var(--top) + 61px);left:var(--left);right:var(--right);max-width:none;width:auto;transform:none}
+ #explore .rail{top:calc(var(--top) + 117px);left:var(--left);padding:3px;gap:1px;flex-direction:row}
+ #explore .rail button{flex-direction:row;gap:5px;width:auto;height:44px;min-width:0;padding:0 11px;font-size:13px}
+ #explore .rail svg{width:18px;height:18px}
+ #explore #returnView{left:auto;right:calc(var(--right) + 108px);top:calc(var(--top) + 4px);padding:0;font-size:0;gap:0}
+ #explore #returnView svg{width:19px}
+ #explore .tools{top:calc(var(--top) + 180px);transform:none;max-height:calc(100dvh - var(--bottom) - var(--top) - 258px);border-radius:23px;gap:1px}
+ #explore #moreTools{display:inline-flex}
+ #explore .tools:not(.expanded)>:not([data-action=plus],[data-action=minus],[data-action=settings],#moreTools){display:none}
+ #explore .tools.expanded{display:grid;grid-template-columns:repeat(2,44px);gap:3px;border-radius:18px}
+ #explore .tools.expanded hr{display:none}
+ #explore .tools.expanded #moreTools{background:var(--blue);color:white}
+ #explore #modes button{padding:0 15px}
+ #explore #location{bottom:calc(var(--bottom) + 68px);padding:9px 13px}
+ #explore #compass{bottom:calc(var(--bottom) + 68px)}
+ #explore :is(#mini,#unfold){bottom:calc(var(--bottom) + 119px)}
+ #explore #mini{bottom:calc(var(--bottom) + 119px)}
+ body[data-walk=walk] #explore .tools{top:calc(var(--top) + 126px);max-height:calc(100dvh - var(--top) - var(--bottom) - 370px)}
+ body[data-walk=walk] #explore #navHud{top:calc(var(--top) + 61px)}
+ body.navigating #explore .tools{top:calc(var(--top) + 208px)}
+ body.navigating #explore #recover{top:var(--top);left:auto;right:var(--right)}
+ body.walk-paused.navigating #explore #navHud{top:calc(var(--top) + 116px)}
+ body.navigating.walk-paused #explore .tools{top:calc(var(--top) + 247px)}
+ body.walk-paused.navigating #scenic{right:calc(var(--right) + 126px)}
+ body.walk-paused #explore #onFoot :is(#stick,#sprint){visibility:hidden}
+ body.walk-paused #explore #mini{bottom:calc(var(--bottom) + 75px)}
+ body.walk-paused #explore #compass{bottom:calc(var(--bottom) + 76px)}
+ body.touring #explore #mini{width:130px}
+ #explore #tourBar{padding:12px 15px}
+ #tourBar .transport{gap:4px}
+ #explore :is(#directory,#info,#drawer,#settings,.scenicPanel){
+  position:fixed;inset:auto 0 0;transform:none;width:auto;max-height:calc(87dvh - var(--safeT));border-radius:24px 24px 0 0;
+  z-index:15;padding-bottom:var(--safeB);border-bottom:0
+ }
+ #explore #info{height:60dvh;max-height:calc(89dvh - var(--safeT))}
+ #explore #closeInfo{top:28px}
+ #explore #grip{min-height:26px}
+ #explore .scenicPanel{padding-bottom:calc(12px + var(--safeB))}
+ #explore :is(#settings,#directory,#drawer) .panel-head{flex-shrink:0;padding:10px 13px 7px 20px}
+ #explore .scenicPanel .panel-head{margin-bottom:5px}
+ #explore .scenicPanel>div{flex-shrink:0}
+ body[data-panel]:not([data-panel=""]) #explore :is(.tools,.rail,#lookup,#location,#mini,#unfold,#onFoot,#modes,#help,#compass,#navHud,#returnView),
+ body[data-info]:not([data-info=""]) #explore :is(.tools,.rail,#location,#mini,#unfold,#modes,#help,#compass,#navHud){visibility:hidden}
+ body:is([data-info=list],[data-info=detail]) #explore #lookup{visibility:hidden}
+ body[data-info=search] #explore #returnView{display:none}
+ #bigMap #mapPanel{left:var(--left);right:var(--right);bottom:calc(var(--bottom) + var(--keyboard));top:auto;width:auto;max-height:min(58dvh,calc(100dvh - var(--keyboard) - var(--top) - var(--bottom) - 58px));border-radius:20px}
+ #bigMap #mapPanel>.navLine,#bigMap #mapPanel>div{flex-shrink:0}
+ #bigMap #mapPanel.folded{padding:6px 12px}
+ #bigMap #mapTools{top:calc(var(--top) + 56px);transform:none;display:grid;grid-template-columns:44px}
+ #bigMap #mapTools button{min-width:44px}
+ #bigMap #mapNotice{top:var(--top);left:var(--left);transform:none;max-width:48vw;white-space:normal}
+ body.typing #bigMap #mapPanel{max-height:calc(100dvh - var(--keyboard) - var(--top) - var(--bottom) - 52px)}
+ body.typing #bigMap #mapTools{display:none}
+}
+@media(max-width:380px) and (orientation:portrait){
+ #explore .rail button{padding:0 9px}
+ #explore .brand .word img{display:none}
+ .university{font-size:19px}
+ .view-switch{gap:3px}
+ #explore #infoActions button{font-size:12px;gap:4px}
+}
+@media(max-height:640px) and (orientation:portrait){
+ #explore #expandMap{height:82px}
+ #explore .rail{top:calc(var(--top) + 115px)}
+ #explore .tools{top:calc(var(--top) + 177px)}
+ #explore #tourBar #stationInfo{max-height:40px;overflow:auto}
+}
+
+@media(min-width:721px) and (max-width:1100px){
+ #explore #lookup{width:clamp(275px,38vw,389px);left:54%;right:auto;transform:translateX(-50%)}
+ #scenic{top:var(--top);right:var(--right);padding:4px}
+ #scenic span{display:none}
+ #scenic button{padding:0 9px}
+ #explore .brand{padding:5px 11px 5px 4px}
+ #explore .brand .word{font-size:22px}
+ #explore #returnView{top:calc(var(--top) + 70px);left:calc(var(--left) + 80px)}
+ #explore #info{max-height:calc(100dvh - var(--top) - var(--bottom) - 82px)}
+ #explore .scenicPanel{top:calc(var(--top) + 66px)}
+ body.walk-paused #explore #navHud{top:calc(var(--top) + 133px)}
+ body.navigating #explore #recover{top:var(--top);left:auto;right:var(--right)}
+ body.navigating.walk-paused #scenic{right:calc(var(--right) + 125px)}
+}
+@media(orientation:landscape) and (max-height:600px){
+ :root{--gap:10px}
+ #home header,#home footer{left:var(--left);right:var(--right)}
+ #home header{top:var(--top)}
+ #home footer{bottom:var(--bottom)}
+ #home .university{font-size:21px}
+ #home .university img{width:36px}
+ #home .university small{font-size:7px}
+ #home main{left:calc(var(--left) + 4vw);top:50%;transform:translateY(-50%);text-align:left}
+ #home h1{font-size:clamp(30px,12dvh,64px)}
+ #home .actions{justify-content:start;margin-top:3dvh}
+ #home .actions button{font-size:14px;min-height:44px;height:44px;padding:0 19px}
+ #home .eyebrow{display:none}
+ #home main p{font-size:12px}
+ #home h2{font-size:15px}
+ #explore .brand{left:var(--left);top:var(--top);padding:2px 10px 2px 2px;gap:3px}
+ #explore .brand .word{font-size:19px;padding-left:6px}
+ #explore .brand .word img{width:23px}
+ #explore .brand .word small{font-size:7px}
+ #explore #scenic{top:var(--top);right:var(--right);padding:2px}
+ #explore #scenic span{display:none}
+ #explore #scenic button{padding:0 8px}
+ #explore #lookup,body.walk-paused #explore #lookup{left:calc(50% + 24px);right:auto;top:var(--top);transform:translateX(-50%);width:min(38vw,346px);max-width:calc(100vw - var(--left) - var(--right) - 315px)}
+ #explore #returnView{left:calc(var(--left) + 185px);top:var(--top);font-size:0;padding:0;gap:0}
+ #explore .rail{left:var(--left);top:calc(var(--top) + 60px);gap:0;padding:2px;display:grid;grid-template-columns:repeat(2,74px)}
+ #explore .rail button{height:44px;width:74px;flex-direction:row;font-size:12px;gap:4px}
+ #explore .rail svg{width:18px}
+ #explore .tools{right:var(--right);top:calc(var(--top) + 61px);max-height:calc(100dvh - var(--top) - var(--bottom) - 125px);transform:none;gap:0;padding:3px}
+ #explore #moreTools{display:flex}
+ #explore .tools:not(.expanded)>:not([data-action=plus],[data-action=minus],[data-action=settings],#moreTools){display:none}
+ #explore .tools.expanded{display:grid;grid-template-columns:repeat(2,44px)}
+ #explore .tools.expanded hr{display:none}
+ #explore #compass{width:52px;height:52px;bottom:var(--bottom);right:var(--right)}
+ #explore #mini,#explore #unfold{left:var(--left);bottom:var(--bottom)}
+ #explore #mini{width:188px}
+ #explore #expandMap{height:clamp(62px,21dvh,102px)}
+ #explore #modes{bottom:var(--bottom);padding:3px}
+ #explore #help,#explore #location{display:none}
+ #explore #modes button{padding:0 12px}
+ body[data-walk=walk] #explore .rail{display:none}
+ body[data-walk=walk] #explore #mini,body[data-walk=walk] #explore #unfold{bottom:calc(var(--bottom) + 114px)}
+ body[data-walk=walk] #explore #stick{width:100px;height:100px;bottom:var(--bottom);left:calc(var(--left) + 11px)}
+ body[data-walk=walk] #explore #sprint{bottom:calc(var(--bottom) + 14px);right:calc(var(--right) + 59px)}
+ body[data-walk=walk] #explore #compass{bottom:var(--bottom)}
+ body[data-walk=walk] #explore #recover{left:auto;right:var(--right);top:var(--top);bottom:auto}
+ body.walk-paused #explore #recover{display:none}
+ body.walk-paused #explore #lookup{display:block}
+ body.navigating #explore #navHud{top:var(--top);left:52%;width:300px;min-width:0;padding:7px 12px 4px}
+ body.navigating.walk-paused #explore #navHud{top:calc(var(--top) + 57px)}
+ body.walk-paused #explore :is(#stick,#sprint){display:none}
+ body.walk-paused #explore #resume{top:auto;bottom:calc(var(--bottom) + 68px);transform:translateX(-50%)}
+ body[data-info]:not([data-info=""]) #explore :is(.rail,.tools,#compass,#mini,#unfold,#modes,#navHud,#returnView),
+ body[data-panel]:not([data-panel=""]) #explore :is(.rail,.tools,#compass,#mini,#unfold,#modes,#navHud,#returnView,#lookup,#onFoot,#scenic){visibility:hidden}
+ body:is([data-info=list],[data-info=detail]) #explore #lookup{visibility:hidden}
+ #explore :is(#info,#drawer,#directory,#settings,.scenicPanel){
+  inset:auto var(--right) var(--bottom) auto;max-height:calc(100dvh - var(--top) - var(--bottom));height:auto;width:min(370px,58vw);transform:none;border-radius:18px;z-index:15
+ }
+ #explore :is(#info,#drawer,#directory,#settings,.scenicPanel)>.panel-head{padding:6px 10px 5px 15px}
+ #explore #info #grip{display:none}
+ #explore #info .cover{height:90px}
+ #explore #closeInfo{top:6px}
+ #explore .scenicPanel{padding:6px 14px 14px}
+ #explore .scenicPanel>*{flex-shrink:0}
+ #explore .scenicPanel .panel-head{margin:0;padding:0}
+ #explore #infoActions{padding:7px 10px}
+ #explore #suggestions{max-height:calc(100dvh - var(--top) - var(--bottom) - var(--keyboard) - 55px)}
+ #explore #tourBar{left:auto;right:var(--right);bottom:var(--bottom);width:330px;padding:10px 14px;transform:none}
+ #explore #tourBar .transport{gap:4px}
+ #explore #stationInfo{font-size:12px;min-height:0}
+ #explore #station{font-size:17px}
+ #explore #tourTrack{margin:7px 0}
+ #bigMap #mapPanel{inset:auto auto calc(var(--bottom) + var(--keyboard)) var(--left);width:min(352px,48vw);max-height:calc(100dvh - var(--top) - var(--bottom) - var(--keyboard));padding:7px 11px}
+ #bigMap #mapPanel>*{flex-shrink:0}
+ #bigMap #mapPanel .navLine{margin:0 0 5px}
+ #bigMap #mapPanel h2{font-size:15px}
+ #bigMap #mapTools{top:calc(var(--top) + 55px);transform:none}
+ #bigMap #mapNotice{left:auto;right:var(--right);top:auto;bottom:var(--bottom);transform:none;font-size:12px}
+ #bigMap #mapPanel button{padding:0 7px}
+ #bigMap #mapPanel small{font-size:10px}
+}
+@media(orientation:landscape) and (max-height:360px){
+ #home main p,.view-label{display:none}
+ #explore #expandMap{height:51px}
+ #explore .brand .word img{display:none}
+ #explore .rail{top:calc(var(--top) + 54px)}
+ #explore .tools{top:calc(var(--top) + 51px)}
+}
+

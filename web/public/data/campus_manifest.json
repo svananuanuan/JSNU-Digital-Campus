@@ -1,0 +1,1734 @@
+{
+  "version": "WEB01",
+  "title": "云游师大 Cloud JSNU",
+  "coord": {
+    "source": "QS_LOCAL_01",
+    "units": "m",
+    "sourceAxes": [
+      "east",
+      "north",
+      "up"
+    ],
+    "webAxes": [
+      "east",
+      "up",
+      "south"
+    ],
+    "matrixRowMajor": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "notes": "World-space vertices. Position metadata is a pivot, do not apply twice."
+  },
+  "zones": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08"
+  ],
+  "levels": [
+    "near",
+    "medium",
+    "far"
+  ],
+  "files": [
+    {
+      "kind": "collision",
+      "zone": "campus",
+      "lod": null,
+      "path": "models/collision/campus.glb",
+      "bytes": 62884,
+      "triangles": 12668,
+      "drawn": 12668,
+      "meshes": 1,
+      "ids": [
+        "ground"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "terrain",
+      "zone": "campus",
+      "lod": 0,
+      "path": "models/terrain/campus_L0.glb",
+      "bytes": 2080072,
+      "triangles": 357400,
+      "drawn": 357400,
+      "meshes": 1,
+      "ids": [
+        "ground"
+      ],
+      "textures": [
+        "terrain_EMIT",
+        "terrain_ORM"
+      ]
+    },
+    {
+      "kind": "terrain",
+      "zone": "campus",
+      "lod": 1,
+      "path": "models/terrain/campus_L1.glb",
+      "bytes": 919340,
+      "triangles": 148211,
+      "drawn": 148211,
+      "meshes": 1,
+      "ids": [
+        "ground"
+      ],
+      "textures": [
+        "terrain_EMIT",
+        "terrain_ORM"
+      ]
+    },
+    {
+      "kind": "terrain",
+      "zone": "campus",
+      "lod": 2,
+      "path": "models/terrain/campus_L2.glb",
+      "bytes": 235200,
+      "triangles": 33856,
+      "drawn": 33856,
+      "meshes": 1,
+      "ids": [
+        "ground"
+      ],
+      "textures": [
+        "terrain_EMIT",
+        "terrain_ORM"
+      ]
+    },
+    {
+      "kind": "collision",
+      "zone": "F01",
+      "lod": null,
+      "path": "models/collision/F01.glb",
+      "bytes": 10868,
+      "triangles": 120,
+      "drawn": 120,
+      "meshes": 10,
+      "ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T02",
+        "T09",
+        "F18",
+        "F26"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "buildings",
+      "zone": "F01",
+      "lod": 0,
+      "path": "models/buildings/F01_L0.glb",
+      "bytes": 2498304,
+      "triangles": 163688,
+      "drawn": 195020,
+      "meshes": 53,
+      "ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "textures": [
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F01",
+      "lod": 0,
+      "path": "models/landmarks/F01_L0.glb",
+      "bytes": 2700616,
+      "triangles": 358726,
+      "drawn": 388906,
+      "meshes": 29,
+      "ids": [
+        "T02",
+        "T09",
+        "F18",
+        "F26"
+      ],
+      "textures": [
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F01",
+      "lod": 1,
+      "path": "models/buildings/F01_L1.glb",
+      "bytes": 1333968,
+      "triangles": 76550,
+      "drawn": 89930,
+      "meshes": 47,
+      "ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "textures": [
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F01",
+      "lod": 1,
+      "path": "models/landmarks/F01_L1.glb",
+      "bytes": 1858228,
+      "triangles": 176260,
+      "drawn": 205300,
+      "meshes": 27,
+      "ids": [
+        "T02",
+        "T09",
+        "F18",
+        "F26"
+      ],
+      "textures": [
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F01",
+      "lod": 2,
+      "path": "models/buildings/F01_L2.glb",
+      "bytes": 594632,
+      "triangles": 41302,
+      "drawn": 41302,
+      "meshes": 12,
+      "ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F01",
+      "lod": 2,
+      "path": "models/landmarks/F01_L2.glb",
+      "bytes": 1105260,
+      "triangles": 112388,
+      "drawn": 112388,
+      "meshes": 7,
+      "ids": [
+        "T02",
+        "T09",
+        "F18",
+        "F26"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "landscape",
+      "zone": "F01",
+      "lod": null,
+      "path": "models/landscape/F01.glb",
+      "bytes": 1660304,
+      "triangles": 107229,
+      "drawn": 107229,
+      "meshes": 5,
+      "ids": [
+        "landscape_F01"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "roads",
+      "zone": "F01",
+      "lod": null,
+      "path": "models/roads/F01.glb",
+      "bytes": 430464,
+      "triangles": 26251,
+      "drawn": 26251,
+      "meshes": 3,
+      "ids": [
+        "roads_F01"
+      ],
+      "textures": [
+        "road_EMIT",
+        "road_ORM",
+        "road_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "water",
+      "zone": "F01",
+      "lod": null,
+      "path": "models/water/F01.glb",
+      "bytes": 3156,
+      "triangles": 1,
+      "drawn": 1,
+      "meshes": 1,
+      "ids": [
+        "water_F01"
+      ],
+      "textures": [
+        "water_EMIT",
+        "water_ORM",
+        "water_NORMAL"
+      ]
+    },
+    {
+      "kind": "collision",
+      "zone": "F02",
+      "lod": null,
+      "path": "models/collision/F02.glb",
+      "bytes": 7728,
+      "triangles": 84,
+      "drawn": 84,
+      "meshes": 7,
+      "ids": [
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "L01"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "buildings",
+      "zone": "F02",
+      "lod": 0,
+      "path": "models/buildings/F02_L0.glb",
+      "bytes": 1330176,
+      "triangles": 79855,
+      "drawn": 110275,
+      "meshes": 42,
+      "ids": [
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F02",
+      "lod": 0,
+      "path": "models/landmarks/F02_L0.glb",
+      "bytes": 1078892,
+      "triangles": 117252,
+      "drawn": 131304,
+      "meshes": 10,
+      "ids": [
+        "L01"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F02",
+      "lod": 1,
+      "path": "models/buildings/F02_L1.glb",
+      "bytes": 1022004,
+      "triangles": 59280,
+      "drawn": 89700,
+      "meshes": 42,
+      "ids": [
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F02",
+      "lod": 1,
+      "path": "models/landmarks/F02_L1.glb",
+      "bytes": 1018168,
+      "triangles": 106756,
+      "drawn": 120808,
+      "meshes": 10,
+      "ids": [
+        "L01"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F02",
+      "lod": 2,
+      "path": "models/buildings/F02_L2.glb",
+      "bytes": 410068,
+      "triangles": 23760,
+      "drawn": 23760,
+      "meshes": 13,
+      "ids": [
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F02",
+      "lod": 2,
+      "path": "models/landmarks/F02_L2.glb",
+      "bytes": 599016,
+      "triangles": 65054,
+      "drawn": 65054,
+      "meshes": 2,
+      "ids": [
+        "L01"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "landscape",
+      "zone": "F02",
+      "lod": null,
+      "path": "models/landscape/F02.glb",
+      "bytes": 510708,
+      "triangles": 27170,
+      "drawn": 27170,
+      "meshes": 3,
+      "ids": [
+        "landscape_F02"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "roads",
+      "zone": "F02",
+      "lod": null,
+      "path": "models/roads/F02.glb",
+      "bytes": 307816,
+      "triangles": 17505,
+      "drawn": 17505,
+      "meshes": 2,
+      "ids": [
+        "roads_F02"
+      ],
+      "textures": [
+        "road_EMIT",
+        "road_ORM",
+        "road_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "water",
+      "zone": "F02",
+      "lod": null,
+      "path": "models/water/F02.glb",
+      "bytes": 3396,
+      "triangles": 26,
+      "drawn": 26,
+      "meshes": 1,
+      "ids": [
+        "water_F02"
+      ],
+      "textures": [
+        "water_EMIT",
+        "water_ORM",
+        "water_NORMAL"
+      ]
+    },
+    {
+      "kind": "collision",
+      "zone": "F03",
+      "lod": null,
+      "path": "models/collision/F03.glb",
+      "bytes": 21452,
+      "triangles": 240,
+      "drawn": 240,
+      "meshes": 20,
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "H00",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H34A",
+        "H34B",
+        "H34C"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "buildings",
+      "zone": "F03",
+      "lod": 0,
+      "path": "models/buildings/F03_L0.glb",
+      "bytes": 5262504,
+      "triangles": 330822,
+      "drawn": 472206,
+      "meshes": 148,
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "H00",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H34A",
+        "H34B",
+        "H34C"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F03",
+      "lod": 1,
+      "path": "models/buildings/F03_L1.glb",
+      "bytes": 2765792,
+      "triangles": 157140,
+      "drawn": 231060,
+      "meshes": 134,
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "H00",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H34A",
+        "H34B",
+        "H34C"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F03",
+      "lod": 2,
+      "path": "models/buildings/F03_L2.glb",
+      "bytes": 1455476,
+      "triangles": 91968,
+      "drawn": 91968,
+      "meshes": 40,
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "H00",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H34A",
+        "H34B",
+        "H34C"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "landscape",
+      "zone": "F03",
+      "lod": null,
+      "path": "models/landscape/F03.glb",
+      "bytes": 825332,
+      "triangles": 47320,
+      "drawn": 47320,
+      "meshes": 5,
+      "ids": [
+        "landscape_F03"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "roads",
+      "zone": "F03",
+      "lod": null,
+      "path": "models/roads/F03.glb",
+      "bytes": 799356,
+      "triangles": 41114,
+      "drawn": 41114,
+      "meshes": 3,
+      "ids": [
+        "roads_F03"
+      ],
+      "textures": [
+        "road_EMIT",
+        "road_ORM",
+        "road_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "water",
+      "zone": "F03",
+      "lod": null,
+      "path": "models/water/F03.glb",
+      "bytes": 3208,
+      "triangles": 4,
+      "drawn": 4,
+      "meshes": 1,
+      "ids": [
+        "water_F03"
+      ],
+      "textures": [
+        "water_EMIT",
+        "water_ORM",
+        "water_NORMAL"
+      ]
+    },
+    {
+      "kind": "collision",
+      "zone": "F04",
+      "lod": null,
+      "path": "models/collision/F04.glb",
+      "bytes": 2480,
+      "triangles": 24,
+      "drawn": 24,
+      "meshes": 2,
+      "ids": [
+        "L03",
+        "L04"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F04",
+      "lod": 0,
+      "path": "models/landmarks/F04_L0.glb",
+      "bytes": 3034092,
+      "triangles": 201084,
+      "drawn": 206568,
+      "meshes": 13,
+      "ids": [
+        "L03",
+        "L04"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F04",
+      "lod": 1,
+      "path": "models/landmarks/F04_L1.glb",
+      "bytes": 2793348,
+      "triangles": 183816,
+      "drawn": 189300,
+      "meshes": 13,
+      "ids": [
+        "L03",
+        "L04"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "landmarks",
+      "zone": "F04",
+      "lod": 2,
+      "path": "models/landmarks/F04_L2.glb",
+      "bytes": 1486744,
+      "triangles": 106228,
+      "drawn": 106228,
+      "meshes": 4,
+      "ids": [
+        "L03",
+        "L04"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "landscape",
+      "zone": "F04",
+      "lod": null,
+      "path": "models/landscape/F04.glb",
+      "bytes": 912056,
+      "triangles": 64906,
+      "drawn": 64906,
+      "meshes": 5,
+      "ids": [
+        "landscape_F04"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "roads",
+      "zone": "F04",
+      "lod": null,
+      "path": "models/roads/F04.glb",
+      "bytes": 899860,
+      "triangles": 46214,
+      "drawn": 46214,
+      "meshes": 3,
+      "ids": [
+        "roads_F04"
+      ],
+      "textures": [
+        "road_EMIT",
+        "road_ORM",
+        "road_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "water",
+      "zone": "F04",
+      "lod": null,
+      "path": "models/water/F04.glb",
+      "bytes": 3468,
+      "triangles": 32,
+      "drawn": 32,
+      "meshes": 1,
+      "ids": [
+        "water_F04"
+      ],
+      "textures": [
+        "water_EMIT",
+        "water_ORM",
+        "water_NORMAL"
+      ]
+    },
+    {
+      "kind": "collision",
+      "zone": "F05",
+      "lod": null,
+      "path": "models/collision/F05.glb",
+      "bytes": 6652,
+      "triangles": 72,
+      "drawn": 72,
+      "meshes": 6,
+      "ids": [
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "buildings",
+      "zone": "F05",
+      "lod": 0,
+      "path": "models/buildings/F05_L0.glb",
+      "bytes": 4583224,
+      "triangles": 274128,
+      "drawn": 319452,
+      "meshes": 52,
+      "ids": [
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F05",
+      "lod": 1,
+      "path": "models/buildings/F05_L1.glb",
+      "bytes": 2432764,
+      "triangles": 142192,
+      "drawn": 174052,
+      "meshes": 51,
+      "ids": [
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F05",
+      "lod": 2,
+      "path": "models/buildings/F05_L2.glb",
+      "bytes": 1039780,
+      "triangles": 68952,
+      "drawn": 68952,
+      "meshes": 13,
+      "ids": [
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "landscape",
+      "zone": "F05",
+      "lod": null,
+      "path": "models/landscape/F05.glb",
+      "bytes": 214252,
+      "triangles": 16094,
+      "drawn": 16094,
+      "meshes": 3,
+      "ids": [
+        "landscape_F05"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "roads",
+      "zone": "F05",
+      "lod": null,
+      "path": "models/roads/F05.glb",
+      "bytes": 244672,
+      "triangles": 18482,
+      "drawn": 18482,
+      "meshes": 2,
+      "ids": [
+        "roads_F05"
+      ],
+      "textures": [
+        "road_EMIT",
+        "road_ORM",
+        "road_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "collision",
+      "zone": "F06",
+      "lod": null,
+      "path": "models/collision/F06.glb",
+      "bytes": 10760,
+      "triangles": 120,
+      "drawn": 120,
+      "meshes": 10,
+      "ids": [
+        "L06",
+        "L07",
+        "T31",
+        "T33",
+        "T34",
+        "T35",
+        "T36",
+        "T37",
+        "T38",
+        "T39"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "buildings",
+      "zone": "F06",
+      "lod": 0,
+      "path": "models/buildings/F06_L0.glb",
+      "bytes": 1731560,
+      "triangles": 129298,
+      "drawn": 158278,
+      "meshes": 61,
+      "ids": [
+        "L06",
+        "L07",
+        "T31",
+        "T33",
+        "T34",
+        "T35",
+        "T36",
+        "T37",
+        "T38",
+        "T39"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F06",
+      "lod": 1,
+      "path": "models/buildings/F06_L1.glb",
+      "bytes": 1147396,
+      "triangles": 64112,
+      "drawn": 83672,
+      "meshes": 58,
+      "ids": [
+        "L06",
+        "L07",
+        "T31",
+        "T33",
+        "T34",
+        "T35",
+        "T36",
+        "T37",
+        "T38",
+        "T39"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F06",
+      "lod": 2,
+      "path": "models/buildings/F06_L2.glb",
+      "bytes": 523680,
+      "triangles": 35314,
+      "drawn": 35314,
+      "meshes": 19,
+      "ids": [
+        "L06",
+        "L07",
+        "T31",
+        "T33",
+        "T34",
+        "T35",
+        "T36",
+        "T37",
+        "T38",
+        "T39"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "landscape",
+      "zone": "F06",
+      "lod": null,
+      "path": "models/landscape/F06.glb",
+      "bytes": 1102240,
+      "triangles": 90455,
+      "drawn": 90455,
+      "meshes": 4,
+      "ids": [
+        "landscape_F06"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "roads",
+      "zone": "F06",
+      "lod": null,
+      "path": "models/roads/F06.glb",
+      "bytes": 112768,
+      "triangles": 9475,
+      "drawn": 9475,
+      "meshes": 2,
+      "ids": [
+        "roads_F06"
+      ],
+      "textures": [
+        "road_EMIT",
+        "road_ORM",
+        "road_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "collision",
+      "zone": "F07",
+      "lod": null,
+      "path": "models/collision/F07.glb",
+      "bytes": 23536,
+      "triangles": 264,
+      "drawn": 264,
+      "meshes": 22,
+      "ids": [
+        "C05",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "H26",
+        "H27",
+        "H28",
+        "H29",
+        "H30",
+        "H31",
+        "H32",
+        "H35",
+        "H36"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "buildings",
+      "zone": "F07",
+      "lod": 0,
+      "path": "models/buildings/F07_L0.glb",
+      "bytes": 7239592,
+      "triangles": 425939,
+      "drawn": 672191,
+      "meshes": 162,
+      "ids": [
+        "C05",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "H26",
+        "H27",
+        "H28",
+        "H29",
+        "H30",
+        "H31",
+        "H32",
+        "H35",
+        "H36"
+      ],
+      "textures": [
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F07",
+      "lod": 1,
+      "path": "models/buildings/F07_L1.glb",
+      "bytes": 3480668,
+      "triangles": 181796,
+      "drawn": 282668,
+      "meshes": 152,
+      "ids": [
+        "C05",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "H26",
+        "H27",
+        "H28",
+        "H29",
+        "H30",
+        "H31",
+        "H32",
+        "H35",
+        "H36"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL",
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL",
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F07",
+      "lod": 2,
+      "path": "models/buildings/F07_L2.glb",
+      "bytes": 2248388,
+      "triangles": 142748,
+      "drawn": 142748,
+      "meshes": 45,
+      "ids": [
+        "C05",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "H26",
+        "H27",
+        "H28",
+        "H29",
+        "H30",
+        "H31",
+        "H32",
+        "H35",
+        "H36"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "landscape",
+      "zone": "F07",
+      "lod": null,
+      "path": "models/landscape/F07.glb",
+      "bytes": 8668,
+      "triangles": 216,
+      "drawn": 216,
+      "meshes": 1,
+      "ids": [
+        "landscape_F07"
+      ],
+      "textures": [
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "roads",
+      "zone": "F07",
+      "lod": null,
+      "path": "models/roads/F07.glb",
+      "bytes": 132700,
+      "triangles": 9606,
+      "drawn": 9606,
+      "meshes": 2,
+      "ids": [
+        "roads_F07"
+      ],
+      "textures": [
+        "road_EMIT",
+        "road_ORM",
+        "road_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "collision",
+      "zone": "F08",
+      "lod": null,
+      "path": "models/collision/F08.glb",
+      "bytes": 15196,
+      "triangles": 168,
+      "drawn": 168,
+      "meshes": 14,
+      "ids": [
+        "C07",
+        "H37",
+        "H38",
+        "H39",
+        "H40",
+        "H41",
+        "H42",
+        "H43",
+        "H45",
+        "H46",
+        "H47",
+        "T40",
+        "T41",
+        "T42"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "buildings",
+      "zone": "F08",
+      "lod": 0,
+      "path": "models/buildings/F08_L0.glb",
+      "bytes": 3584604,
+      "triangles": 205899,
+      "drawn": 280491,
+      "meshes": 120,
+      "ids": [
+        "C07",
+        "H37",
+        "H38",
+        "H39",
+        "H40",
+        "H41",
+        "H42",
+        "H43",
+        "H45",
+        "H46",
+        "H47",
+        "T40",
+        "T41",
+        "T42"
+      ],
+      "textures": [
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F08",
+      "lod": 1,
+      "path": "models/buildings/F08_L1.glb",
+      "bytes": 2538984,
+      "triangles": 136630,
+      "drawn": 176806,
+      "meshes": 118,
+      "ids": [
+        "C07",
+        "H37",
+        "H38",
+        "H39",
+        "H40",
+        "H41",
+        "H42",
+        "H43",
+        "H45",
+        "H46",
+        "H47",
+        "T40",
+        "T41",
+        "T42"
+      ],
+      "textures": [
+        "brick_EMIT",
+        "brick_ORM",
+        "brick_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "buildings",
+      "zone": "F08",
+      "lod": 2,
+      "path": "models/buildings/F08_L2.glb",
+      "bytes": 1140000,
+      "triangles": 69742,
+      "drawn": 69742,
+      "meshes": 28,
+      "ids": [
+        "C07",
+        "H37",
+        "H38",
+        "H39",
+        "H40",
+        "H41",
+        "H42",
+        "H43",
+        "H45",
+        "H46",
+        "H47",
+        "T40",
+        "T41",
+        "T42"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "landscape",
+      "zone": "F08",
+      "lod": null,
+      "path": "models/landscape/F08.glb",
+      "bytes": 447620,
+      "triangles": 45224,
+      "drawn": 45224,
+      "meshes": 2,
+      "ids": [
+        "landscape_F08"
+      ],
+      "textures": [
+        "grass_EMIT",
+        "grass_ORM",
+        "grass_NORMAL"
+      ]
+    },
+    {
+      "kind": "roads",
+      "zone": "F08",
+      "lod": null,
+      "path": "models/roads/F08.glb",
+      "bytes": 215500,
+      "triangles": 15915,
+      "drawn": 15915,
+      "meshes": 2,
+      "ids": [
+        "roads_F08"
+      ],
+      "textures": [
+        "road_EMIT",
+        "road_ORM",
+        "road_NORMAL",
+        "stone_EMIT",
+        "stone_ORM",
+        "stone_NORMAL"
+      ]
+    },
+    {
+      "kind": "vegetation",
+      "zone": "shared",
+      "lod": 0,
+      "path": "models/vegetation/shared_L0.glb",
+      "bytes": 1792320,
+      "triangles": 116896,
+      "drawn": 116896,
+      "meshes": 50,
+      "ids": [
+        "veg_431",
+        "veg_432",
+        "veg_433",
+        "veg_434",
+        "veg_435",
+        "veg_436",
+        "veg_437",
+        "veg_438",
+        "veg_439",
+        "veg_440",
+        "veg_441",
+        "veg_442",
+        "veg_443",
+        "veg_444",
+        "veg_445",
+        "veg_446",
+        "veg_447",
+        "veg_448",
+        "veg_449",
+        "veg_450",
+        "veg_451",
+        "veg_452",
+        "veg_453",
+        "veg_454",
+        "veg_455",
+        "veg_456",
+        "veg_457",
+        "veg_458",
+        "veg_459",
+        "veg_460",
+        "veg_461",
+        "veg_548",
+        "veg_549",
+        "veg_550",
+        "veg_551",
+        "veg_552",
+        "veg_553",
+        "veg_554",
+        "veg_555",
+        "veg_556",
+        "veg_557",
+        "veg_558",
+        "veg_559",
+        "veg_560",
+        "veg_561",
+        "veg_562",
+        "veg_563",
+        "veg_652",
+        "veg_653",
+        "veg_654"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "vegetation",
+      "zone": "shared",
+      "lod": 1,
+      "path": "models/vegetation/shared_L1.glb",
+      "bytes": 315688,
+      "triangles": 13286,
+      "drawn": 13286,
+      "meshes": 50,
+      "ids": [
+        "veg_431",
+        "veg_432",
+        "veg_433",
+        "veg_434",
+        "veg_435",
+        "veg_436",
+        "veg_437",
+        "veg_438",
+        "veg_439",
+        "veg_440",
+        "veg_441",
+        "veg_442",
+        "veg_443",
+        "veg_444",
+        "veg_445",
+        "veg_446",
+        "veg_447",
+        "veg_448",
+        "veg_449",
+        "veg_450",
+        "veg_451",
+        "veg_452",
+        "veg_453",
+        "veg_454",
+        "veg_455",
+        "veg_456",
+        "veg_457",
+        "veg_458",
+        "veg_459",
+        "veg_460",
+        "veg_461",
+        "veg_548",
+        "veg_549",
+        "veg_550",
+        "veg_551",
+        "veg_552",
+        "veg_553",
+        "veg_554",
+        "veg_555",
+        "veg_556",
+        "veg_557",
+        "veg_558",
+        "veg_559",
+        "veg_560",
+        "veg_561",
+        "veg_562",
+        "veg_563",
+        "veg_652",
+        "veg_653",
+        "veg_654"
+      ],
+      "textures": []
+    },
+    {
+      "kind": "vegetation",
+      "zone": "shared",
+      "lod": 2,
+      "path": "models/vegetation/shared_L2.glb",
+      "bytes": 168264,
+      "triangles": 4684,
+      "drawn": 4684,
+      "meshes": 50,
+      "ids": [
+        "veg_431",
+        "veg_432",
+        "veg_433",
+        "veg_434",
+        "veg_435",
+        "veg_436",
+        "veg_437",
+        "veg_438",
+        "veg_439",
+        "veg_440",
+        "veg_441",
+        "veg_442",
+        "veg_443",
+        "veg_444",
+        "veg_445",
+        "veg_446",
+        "veg_447",
+        "veg_448",
+        "veg_449",
+        "veg_450",
+        "veg_451",
+        "veg_452",
+        "veg_453",
+        "veg_454",
+        "veg_455",
+        "veg_456",
+        "veg_457",
+        "veg_458",
+        "veg_459",
+        "veg_460",
+        "veg_461",
+        "veg_548",
+        "veg_549",
+        "veg_550",
+        "veg_551",
+        "veg_552",
+        "veg_553",
+        "veg_554",
+        "veg_555",
+        "veg_556",
+        "veg_557",
+        "veg_558",
+        "veg_559",
+        "veg_560",
+        "veg_561",
+        "veg_562",
+        "veg_563",
+        "veg_652",
+        "veg_653",
+        "veg_654"
+      ],
+      "textures": []
+    }
+  ]
+}

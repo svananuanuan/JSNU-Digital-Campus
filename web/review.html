@@ -1,0 +1,7 @@
+<!doctype html><style>*{margin:0}</style><canvas></canvas><script type="module">
+import {campus} from './src/campus.js'
+import {scenes,homeViews} from './src/places.js'
+window.spots=scenes
+const app=campus(document.querySelector("canvas"),{quality:'high',aa:true,ratio:1,shadows:true,speed:1},{ready(){},progress(){},frame(){},error:console.error,select(){}})
+app.init().catch(console.error)
+</script>
