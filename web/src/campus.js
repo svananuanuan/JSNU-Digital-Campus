@@ -93,7 +93,7 @@ const data=path=>retry(path,async()=>{
 })
 const assets=new Map(),display=new Map(),records=new Map(),vegetation=new Map()
 let files,collisionFiles,veg,zones,loaded=0,total=0
-const initial=new Set()
+const initial=new Set(),failedAssets=new Set()
 const original=new WeakMap(),highlighted=new WeakMap(),tinted=new WeakMap()
 const shells=new T.Group(),pickGroups=new WeakMap(),bounds=new Map()
 let filtered=new Set(),hovered
@@ -152,13 +152,15 @@ function load(file){
    if(mat.name==='road'){mat.polygonOffset=true;mat.polygonOffsetFactor=-1;mat.polygonOffsetUnits=-2}
    light.surface(obj,file.kind)
   })
-  if(initial.has(file.path)){
+  if(!state.ready&&initial.has(file.path)){
    loaded+=file.bytes;ui.progress(loaded/total,file.kind)
   }
   return group
  })().catch(error=>{
-  // Camera changes can schedule another update immediately on failure.
-  setTimeout(()=>assets.delete(file.path),15000)
+  // Keep the rejected promise until the next recovery pass. Camera changes
+  // must not start a new burst of requests for a missing file.
+  failedAssets.add(file.path)
+  deferRecovery()
   throw error
  }))
  return assets.get(file.path)
@@ -188,12 +190,28 @@ function replace(key,group){
 // Nearby trees on both banks need the same detail, even across a zone boundary.
 const batches=new Map(),cullPlants=foliage(camera,batches,state)
 const partitionOrigin=new V(Infinity,0,0)
-let plantLevel=-1
-async function forest(bins){
+let plantLevel=-1,plantData,plantsFailed=false
+function loadPlants(){
+ if(!plantData)plantData=(async()=>{
+  veg??=await data('data/vegetation_instances.json')
+  const results=await Promise.allSettled(zones.map(async ({id})=>{
+   if(!vegetation.has(id))vegetation.set(id,await data(veg.zones[id].path))
+  }))
+  const failed=results.find(r=>r.status==='rejected')
+  if(failed)throw failed.reason
+ })().catch(error=>{
+  plantsFailed=true
+  deferRecovery()
+  throw error
+ })
+ return plantData
+}
+async function forest(){
+ await loadPlants()
  const q=quality()
- if(!bins&&q===plantLevel&&camera.position.distanceToSquared(partitionOrigin)<144)return
+ if(q===plantLevel&&camera.position.distanceToSquared(partitionOrigin)<144)return
  const origin=camera.position.clone()
- bins??=partition()
+ const bins=partition()
  const prototypes=await Promise.all(bins.map((bin,l)=>bin.size?load(files.find(f=>f.kind==='vegetation'&&f.lod===l)):null))
  partitionOrigin.copy(origin);plantLevel=q
  let count=0
@@ -223,13 +241,16 @@ async function forest(bins){
 }
 async function zoneLevel(z,l){
  const list=files.filter(f=>f.zone===z&&f.lod===l)
- const all=await Promise.all(list.map(load))
- list.forEach((f,i)=>replace(z+f.kind,all[i]))
+ const results=await Promise.allSettled(list.map(async f=>replace(z+f.kind,await load(f))))
+ const failed=results.find(r=>r.status==='rejected')
+ // A mixed zone no longer matches its previous level, even when only one
+ // of its buildings or landmarks changed.
+ if(failed){delete state.levels[z];throw failed.reason}
  state.levels[z]=l
 }
-function partition(initialView=false){
+function partition(){
  const bins=[new Map(),new Map(),new Map()]
- const q=initialView?Math.min(quality(),1):quality(),p=camera.position
+ const q=quality(),p=camera.position
  for(const items of vegetation.values())for(const [id,rows] of Object.entries(items)){
   for(const row of rows){
    const d=(row[12]-p.x)**2+(row[13]-p.y)**2+(row[14]-p.z)**2
@@ -285,14 +306,46 @@ function desired(){
  const groundLevel=walk.active?0:lod
  return {lod,zone,terrain:files.find(f=>f.kind==='terrain'&&f.lod===groundLevel)}
 }
-let scheduled,dirty=false,nextDetailNotice=0
+let recoveryTimer,recoveryDelay=8000
+function deferRecovery(){
+ if(recoveryTimer)return
+ recoveryTimer=setTimeout(recover,recoveryDelay)
+}
+function recover(){
+ clearTimeout(recoveryTimer);recoveryTimer=undefined
+ if(!state.ready||document.hidden||!navigator.onLine)return
+ if(!failedAssets.size&&!plantsFailed)return
+ for(const path of failedAssets)assets.delete(path)
+ failedAssets.clear()
+ if(plantsFailed){plantData=undefined;plantsFailed=false}
+ recoveryDelay=Math.min(recoveryDelay*2,60000)
+ void update()
+}
+addEventListener('online',()=>{recoveryDelay=8000;recover()})
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)recover()})
+
+// Limit simultaneous transfers and install each mesh independently. A late
+// low-detail response must never overwrite a closer view.
+async function fillMissing(queue){
+ async function worker(){
+  while(queue.length){
+   const file=queue.shift(),key=file.zone+file.kind
+   if(display.has(key))continue
+   let group
+   try{group=await load(file)}catch{continue}
+   if(!display.has(key))replace(key,group)
+  }
+ }
+ await Promise.all([worker(),worker(),worker()])
+}
+let scheduled,dirty=false,detailNoticeShown=false
 async function update(){
  if(!state.ready)return
  if(state.busy){dirty=true;return}
  state.busy=true
  try{
   const {lod,zone,terrain}=desired()
-  const jobs=[]
+  const jobs=[fillMissing(files.filter(f=>f.lod===null))]
   for(const {id} of zones){
    const wanted=id===zone.id?lod:2
    if(state.levels[id]!==wanted)jobs.push(zoneLevel(id,wanted))
@@ -302,9 +355,13 @@ async function update(){
    if(!heights||terrain.lod===0)buildFloor(g)
   }))
   const results=await Promise.allSettled([...jobs,forest()])
-  if(results.some(r=>r.status==='rejected')&&performance.now()>=nextDetailNotice){
-   nextDetailNotice=performance.now()+15000
-   ui.toast('部分细节暂时无法加载，已保留原有画面，可继续浏览')
+  if(failedAssets.size||plantsFailed||results.some(r=>r.status==='rejected')){
+   if(!detailNoticeShown){
+    detailNoticeShown=true
+    ui.toast('部分场景暂未加载，可继续浏览，正在后台重试')
+   }
+  }else{
+   detailNoticeShown=false;recoveryDelay=8000
   }
   light.shadows(controls.target,quality())
  }catch(e){ui.error(e)}
@@ -379,8 +436,8 @@ function prepare(){
  if(!prepared){
   const sources=[...files.filter(f=>f.kind==='terrain'&&f.lod===0),
    ...files.filter(f=>f.lod===null||f.lod===2&&['buildings','landmarks'].includes(f.kind)),...collisionFiles]
-  prepared=Promise.all(sources.map(async f=>({kind:f.kind,root:await load(f)})))
-   .then(groups=>new Ground(zones).build(groups,vegetation,veg.prototypes))
+  prepared=Promise.all([loadPlants(),Promise.all(sources.map(async f=>({kind:f.kind,root:await load(f)})))])
+   .then(([,groups])=>new Ground(zones).build(groups,vegetation,veg.prototypes))
    .catch(err=>{prepared=null;throw err})
  }
  return prepared
@@ -585,33 +642,31 @@ canvas.addEventListener('pointerup',e=>{
 })
 async function init(){
  settings();setPose(heroPose(0))
- const [manifest,buildings,landmarks,areas,plants,places]=await Promise.all(['campus_manifest','buildings','landmarks','zones','vegetation_instances','places'].map(n=>data('data/'+n+'.json')))
+ const [manifest,buildings,landmarks,areas,places]=await Promise.all(['campus_manifest','buildings','landmarks','zones','places'].map(n=>data('data/'+n+'.json')))
  collisionFiles=manifest.files.filter(f=>f.kind==='collision'&&f.zone!=='campus')
  files=manifest.files.filter(f=>f.kind!=='collision')
- veg=plants;zones=areas
+ zones=areas
  for(const b of [...buildings,...landmarks])if(b.status==='placed'){
   records.set(b.id,b);bounds.set(b.id,new T.Box3(new V().fromArray(b.bbox[0]),new V().fromArray(b.bbox[1])))
  }
- await Promise.all(zones.map(async z=>vegetation.set(z.id,await data(veg.zones[z.id].path))))
- const bins=partition(true)
- const {lod,zone}=desired()
- const terrain=files.find(f=>f.kind==='terrain'&&f.lod===Math.max(1,lod))
- const wanted=z=>z===zone.id?lod:2
- for(const f of files){
-  if(f.kind==='terrain'?f===terrain:f.kind==='vegetation'?bins[f.lod].size:f.lod===null||f.lod===wanted(f.zone)){
-   initial.add(f.path);total+=f.bytes
-  }
+ const {zone}=desired()
+ const baseModels=files.filter(f=>f.lod===2&&['buildings','landmarks'].includes(f.kind))
+  .sort((a,b)=>Number(b.zone===zone.id)-Number(a.zone===zone.id))
+ let terrain=files.find(f=>f.kind==='terrain'&&f.lod===2)
+ for(const f of [terrain,...baseModels]){initial.add(f.path);total+=f.bytes}
+ const ground=load(terrain)
+ const baseReady=fillMissing(baseModels)
+ let surface
+ try{surface=await ground}
+ catch{
+  terrain=files.find(f=>f.kind==='terrain'&&f.lod===1)
+  surface=await load(terrain)
  }
- const queue=[zone.id,...manifest.zones.filter(z=>z!==zone.id)]
- async function worker(){
-  while(queue.length){
-   const z=queue.shift()
-   await Promise.all([zoneLevel(z,wanted(z)),...files.filter(f=>f.zone===z&&f.lod===null).map(async f=>replace(z+f.kind,await load(f)))])
-  }
- }
- await Promise.all([load(terrain).then(g=>{replace('terrain',g);buildFloor(g)}),forest(bins),worker(),worker(),worker()])
+ replace('terrain',surface);buildFloor(surface)
  state.terrain=terrain.lod
- if(quality()===2)plantLevel=1
+ // Give nearby buildings a head start, without waiting indefinitely on a slow zone.
+ await Promise.race([baseReady,new Promise(resolve=>setTimeout(resolve,4000))])
+ initial.clear()
  light.shadows(controls.target,quality())
  light.render(0,controls.getDistance(),quality())
  ui.progress(1,'ready')
@@ -619,8 +674,8 @@ async function init(){
  state.readyMs=performance.now()
  pause(false)
  ui.ready(zones,places)
- // Only request close-up terrain and vegetation if still at the original view.
- if(lod===0)setTimeout(()=>{if(state.mode==='home'&&!document.hidden&&!state.paused)void update()},2500)
+ if(failedAssets.size)deferRecovery()
+ void update()
 }
 function screenshot(){
  light.render(clock,controls.getDistance(),quality())
