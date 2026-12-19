@@ -59,3 +59,9 @@
 从独立目录禁用 Git 凭据助手进行 HTTPS Clone。检出 d24f809 后，git fsck、npm ci、typecheck、build 和 verify 均成功。Git 内 231 项模型资源通过逐文件校验。按压缩包摘要校验本地附件并解压到独立克隆后，249 项全部通过。GitHub 返回的 5 个 Release 附件摘要和大小也逐一匹配，共 1,468,994,671 字节。未再次从公网整包回下载。两个 1536 像素二维码均已用 jsQR 独立解码并核对网址。
 
 本次未购买服务或开启付费项目。使用 GitHub Pages、标准公共仓库 Actions 和 Release，LFS 新增用量为 0。首次访问受网络吞吐影响，影片和大包会产生额外流量。注意 Pages 月流量软限。
+
+## 正式发布
+
+[v1.0.0](https://github.com/svananuanuan/JSNU-Digital-Campus/releases/tag/v1.0.0) 于 2026-12-19 发布，标签指向 65271e9。发布后的匿名浏览器访问仓库主页、两个工程目录、Actions 运行页与 Release 均返回 200。主页和 Release 截图在发布后以文档提交补入 main。
+
+[公开仓库截图](../images/github-home.png) · [Release 截图](../images/github-release.png) · [站点二维码](../images/website-qr.png) · [仓库二维码](../images/github-qr.png)
