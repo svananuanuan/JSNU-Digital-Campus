@@ -1,4 +1,4 @@
-"""Simulate one manifest failure and exercise the visible retry button."""
+"""Exhaust automatic manifest retries and exercise the visible retry button."""
 from playwright.sync_api import sync_playwright
 import json
 from pathlib import Path
@@ -6,7 +6,7 @@ with sync_playwright() as pw:
  b=pw.chromium.launch(channel='chrome',args=['--enable-gpu','--use-angle=d3d11'])
  p=b.new_page(is_mobile=True,has_touch=True,viewport={'width':360,'height':800},device_scale_factor=2,reduced_motion='reduce')
  p.set_default_timeout(20000)
- p.route('**/data/campus_manifest.json',lambda route:route.fulfill(status=503,body='retry'),times=1)
+ p.route('**/data/campus_manifest.json',lambda route:route.fulfill(status=503,body='retry'),times=3)
  p.goto('http://127.0.0.1:5187/campus/?qa')
  p.wait_for_selector('#error')
  r={'message':p.inner_text('#error'),'errors':[]}

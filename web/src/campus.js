@@ -63,15 +63,34 @@ const manager=new T.LoadingManager()
 // Different model folders use different relative paths to the same shared KTX2.
 // Resolve before FileLoader keys both its pending requests and its transcode cache.
 manager.setURLModifier(url=>url.endsWith('.ktx2')?new URL(url,document.baseURI).href:url)
-manager.onError=url=>ui.error(new Error('资源无法读取 · '+url))
-const ktx=new KTX2Loader(manager).setTranscoderPath(base+'basis/').setWorkerLimit(2).detectSupport(renderer)
+// Let the caller decide whether a failed request prevents startup.
+async function retry(path,request){
+ for(let attempt=0;;attempt++){
+  try{return await request()}
+  catch(error){
+   const status=error.response?.status??error.status
+   if(attempt>=2||(status>=400&&status<500&&status!==408&&status!==429)){
+    console.warn('校园资源读取失败',path,error)
+    throw error
+   }
+   await new Promise(resolve=>setTimeout(resolve,400*2**attempt))
+  }
+ }
+}
+class CampusTextures extends KTX2Loader{
+ load(url,onLoad,onProgress,onError){
+  retry(url,()=>new Promise((resolve,reject)=>super.load(url,resolve,onProgress,reject)))
+   .then(onLoad,onError)
+ }
+}
+const ktx=new CampusTextures(manager).setTranscoderPath(base+'basis/').setWorkerLimit(2).detectSupport(renderer)
 const loader=new GLTFLoader(manager).setMeshoptDecoder(MeshoptDecoder).setKTX2Loader(ktx)
 T.Cache.enabled=true
-const data=async path=>{
+const data=path=>retry(path,async()=>{
  const res=await fetch(base+path)
- if(!res.ok)throw Error(path+' HTTP '+res.status)
+ if(!res.ok)throw Object.assign(Error(path+' HTTP '+res.status),{status:res.status})
  return res.json()
-}
+})
 const assets=new Map(),display=new Map(),records=new Map(),vegetation=new Map()
 let files,collisionFiles,veg,zones,loaded=0,total=0
 const initial=new Set()
@@ -120,7 +139,7 @@ function filter(ids){
 }
 function load(file){
  if(!assets.has(file.path))assets.set(file.path,(async()=>{
-  const {scene:group}=await loader.loadAsync(base+file.path)
+  const {scene:group}=await retry(file.path,()=>loader.loadAsync(base+file.path))
   // Parsed groups are retained by assets. Do not retain a second raw GLB copy.
   T.Cache.remove('file:'+base+file.path)
   group.traverse(obj=>{
@@ -137,7 +156,11 @@ function load(file){
    loaded+=file.bytes;ui.progress(loaded/total,file.kind)
   }
   return group
- })().catch(error=>{assets.delete(file.path);throw error}))
+ })().catch(error=>{
+  // Camera changes can schedule another update immediately on failure.
+  setTimeout(()=>assets.delete(file.path),15000)
+  throw error
+ }))
  return assets.get(file.path)
 }
 function replace(key,group){
@@ -169,9 +192,10 @@ let plantLevel=-1
 async function forest(bins){
  const q=quality()
  if(!bins&&q===plantLevel&&camera.position.distanceToSquared(partitionOrigin)<144)return
- partitionOrigin.copy(camera.position);plantLevel=q
+ const origin=camera.position.clone()
  bins??=partition()
  const prototypes=await Promise.all(bins.map((bin,l)=>bin.size?load(files.find(f=>f.kind==='vegetation'&&f.lod===l)):null))
+ partitionOrigin.copy(origin);plantLevel=q
  let count=0
  for(const mesh of batches.values()){mesh.visible=false;mesh.userData.rows=null}
  prototypes.forEach((prototype,l)=>prototype?.traverse(obj=>{
@@ -261,7 +285,7 @@ function desired(){
  const groundLevel=walk.active?0:lod
  return {lod,zone,terrain:files.find(f=>f.kind==='terrain'&&f.lod===groundLevel)}
 }
-let scheduled,dirty=false
+let scheduled,dirty=false,nextDetailNotice=0
 async function update(){
  if(!state.ready)return
  if(state.busy){dirty=true;return}
@@ -277,7 +301,11 @@ async function update(){
    replace('terrain',g);state.terrain=terrain.lod
    if(!heights||terrain.lod===0)buildFloor(g)
   }))
-  await Promise.all([...jobs,forest()])
+  const results=await Promise.allSettled([...jobs,forest()])
+  if(results.some(r=>r.status==='rejected')&&performance.now()>=nextDetailNotice){
+   nextDetailNotice=performance.now()+15000
+   ui.toast('部分细节暂时无法加载，已保留原有画面，可继续浏览')
+  }
   light.shadows(controls.target,quality())
  }catch(e){ui.error(e)}
  finally{
