@@ -47,3 +47,15 @@
 | 新触屏模拟上下文 | 3.465 s | 21.754 s | 11,385,406 B | 未测 |
 
 匿名 HTTPS 下载公开站点的全部 214 个 public 静态文件，共 277,920,120 字节。与源清单逐项比对 SHA-256，214 项完全匹配，没有 LFS 指针。89 个响应启用内容压缩。模型、纹理、WASM、播放列表及视频分片分别返回 model/gltf-binary、image/ktx2、application/wasm、application/vnd.apple.mpegurl 和 video/iso.segment。抽查 JSON 的缓存周期为 600 秒。
+
+### 上传结束后的独立复测
+
+重新启动无登录 Chrome，使用同一公网网址。首次 load 5.393 秒，可交互 27.279 秒，78 个请求，传输 12,261,693 字节。刷新 load 0.388 秒，可交互 3.588 秒，传输 300 字节。全景实测 164.97 FPS，未记录错误。冷启动耗时较长，是后续优化重点。
+
+## 分发与复现
+
+升级至 Pages Actions v5 后，[手动部署](https://github.com/svananuanuan/JSNU-Digital-Campus/actions/runs/50462009890)构建、发布成功。[部署页面截图](../images/deployment.png) · [模型目录](../images/github-model.png) · [网页目录](../images/github-web.png)。
+
+从独立目录禁用 Git 凭据助手进行 HTTPS Clone。检出 d24f809 后，git fsck、npm ci、typecheck、build 和 verify 均成功。Git 内 231 项模型资源通过逐文件校验。按压缩包摘要校验本地附件并解压到独立克隆后，249 项全部通过。GitHub 返回的 5 个 Release 附件摘要和大小也逐一匹配，共 1,468,994,671 字节。未再次从公网整包回下载。两个 1536 像素二维码均已用 jsQR 独立解码并核对网址。
+
+本次未购买服务或开启付费项目。使用 GitHub Pages、标准公共仓库 Actions 和 Release，LFS 新增用量为 0。首次访问受网络吞吐影响，影片和大包会产生额外流量。注意 Pages 月流量软限。
