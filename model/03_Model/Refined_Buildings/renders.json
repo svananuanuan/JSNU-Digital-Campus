@@ -1,0 +1,114 @@
+{
+ "1": {
+  "file": "01_钟楼正立面.png",
+  "time_s": 9.8,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "cbfc25d8db28e90086596ce3f4dbd523d1804152546f334b250b6c824627d7d4"
+ },
+ "2": {
+  "file": "02_久久广场.png",
+  "time_s": 8.1,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "ff8c8dc2460943859ccdb03ee0e6bc9c1631b478d91f8c5e3587eed042cc3ae3"
+ },
+ "3": {
+  "file": "03_东门校训石.png",
+  "time_s": 7.57,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "3300ecd479ac029be2c7e45c3fa91780057e6e56aaa679411e715df62edece1f"
+ },
+ "4": {
+  "file": "04_敬文图书馆.png",
+  "time_s": 11.19,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "17088bb66f7c75a6147b6471fcf2421ad064823fbfae468b7983af7d019f39b5"
+ },
+ "5": {
+  "file": "05_静远楼.png",
+  "time_s": 7.24,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "8ba7b5f3dcbdd6de0be85e730ad02adb5bc039b4377c7f7af6568fb1e98e1e0d"
+ },
+ "6": {
+  "file": "06_启与静远楼.png",
+  "time_s": 9.23,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "2e58c63220aac07d7eab01eb327ae9c576eb1e73d8f4aa601ba5c249cc1a4894"
+ },
+ "7": {
+  "file": "07_物电学院.png",
+  "time_s": 9.85,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "64cdff0a9f3e713343ef5194ec5f564d0eb7f9988229c305b90cecab46ab817a"
+ },
+ "8": {
+  "file": "08_分析测试中心.png",
+  "time_s": 10.21,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "bbd354d43ff8f7db782b5b7fb1df41b1b8e05c07bd0479cba39a376137343d19"
+ },
+ "9": {
+  "file": "09_化学化工学院.png",
+  "time_s": 8.71,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "780c1d8bc555dff906fc0920f953a2e2dc02175aed348457ba2e36aa42be7896"
+ },
+ "10": {
+  "file": "10_东门轴线航拍.png",
+  "time_s": 9.83,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "243d907c3c1f91017787560b966744b788516fb6db72c66ef5a899f81283c1b8"
+ },
+ "11": {
+  "file": "11_玉泉河与教学区.png",
+  "time_s": 8.98,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "efbcc12655830291ebdf885e1e19b0a2ab78cd739fdcb21be41ebd4a94886371"
+ },
+ "12": {
+  "file": "12_河西宿舍与桥梁.png",
+  "time_s": 9.03,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "3c533e11cfd47bc33e2ecf8ee3105af04575e9e0d7d35ae2d895e2d300fa4065"
+ },
+ "13": {
+  "file": "13_体育馆与河西生活区.png",
+  "time_s": 9.57,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "ab4838784853d018ad9823a39582f4d8a259c2a2913def1aa0026a2fa6ee4667"
+ },
+ "14": {
+  "file": "14_教学区屋顶.png",
+  "time_s": 8.24,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "77af5c294962c506380ffbc7631efe6bdd91b25ab0735db36457c1de5cf6a243"
+ },
+ "15": {
+  "file": "15_图书馆与北片区.png",
+  "time_s": 9.21,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "213a8178d4b9a4456f5147a9a93467dd541d62152f5b5f96dde3f1ee38a370bd"
+ },
+ "16": {
+  "file": "16_广场环形铺装.png",
+  "time_s": 8.4,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "OPTIX",
+  "hash": "0d4cb319378fb408e6b92ea9968319c8bdef70c0fe6bbb51bcd90df424c8b80b"
+ }
+}

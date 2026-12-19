@@ -1,0 +1,43 @@
+{
+ "version": "5.0.1",
+ "old": {
+  "meshes": 775,
+  "unique_faces": 3544120
+ },
+ "after": {
+  "meshes": 497,
+  "unique_faces": 3121359
+ },
+ "roots": 102,
+ "moves": {
+  "H35": {
+   "old": [
+    -784.95751953125,
+    -629.1710815429688,
+    15.05259895324707
+   ],
+   "new": [
+    -718.0,
+    -541.0,
+    7.332006454467773
+   ]
+  }
+ },
+ "master_bytes": 136160690,
+ "master_sha256": "c400f780b1e3e3041eee0c172497a563d9b7bac855a8ccd3ab6a5c0f8250494e",
+ "library_bytes": 15468827,
+ "library_sha256": "228293faf8966bc8c97f22df7829470d708a6e1968cc4a668621b1f95d172402",
+ "asset_collections": 59,
+ "camera_checks": 38,
+ "missing_images": [],
+ "missing_materials": [],
+ "scenes": [
+  "DAY",
+  "NIGHT",
+  "SUNSET"
+ ],
+ "hashes_checked": 264,
+ "source_changes": [],
+ "positive_base_clearance": [],
+ "near_zero_area": {}
+}

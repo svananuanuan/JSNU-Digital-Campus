@@ -1,0 +1,326 @@
+{
+  "blender": "5.0.1",
+  "main_scene": "00 | QS · TASK03 校园",
+  "building_id_count": 100,
+  "preserved_object_geometry": 366,
+  "masked_tree_indices": [
+    2403,
+    2439,
+    2533,
+    2535
+  ],
+  "landmarks": {
+    "F18": {
+      "xyz": [
+        66.19999694824219,
+        2.5,
+        -4.274821758270264
+      ],
+      "rot_z_deg": 90.0,
+      "mesh_count": 19,
+      "base_faces": 119723,
+      "evaluated_faces": 295451,
+      "evaluated_triangles": 574068,
+      "top_local": 8.220499992370605,
+      "tiny_faces": 0,
+      "anchor_error_m": 0.0,
+      "proxy_conflicts": [],
+      "tree_intersections": 0,
+      "ground_relative_origin_m": 0.0,
+      "entrance_ground_relative_m": [
+        0.09,
+        -0.011,
+        -0.036
+      ],
+      "front_glazing_rays": [
+        [
+          15.13,
+          2.74,
+          -2.219,
+          "QS3 · 反射玻璃 0"
+        ]
+      ]
+    },
+    "T02": {
+      "xyz": [
+        -75.30000305175781,
+        -0.800000011920929,
+        0.7661482691764832
+      ],
+      "rot_z_deg": 90.0,
+      "mesh_count": 4,
+      "base_faces": 19540,
+      "evaluated_faces": 172820,
+      "evaluated_triangles": 346440,
+      "top_local": 52.470001220703125,
+      "tiny_faces": 0,
+      "anchor_error_m": 0.0,
+      "proxy_conflicts": [],
+      "tree_intersections": 0,
+      "ground_relative_origin_m": -0.233,
+      "entrance_ground_relative_m": [
+        -0.191,
+        -0.18,
+        -0.177
+      ],
+      "front_glazing_rays": [
+        [
+          0.34,
+          2.66,
+          -6.863,
+          "QS3 · 反射玻璃 0"
+        ],
+        [
+          -1.9,
+          15.24,
+          -8.129,
+          "QS3 · 反射玻璃 0"
+        ]
+      ]
+    },
+    "L01": {
+      "xyz": [
+        -7.199999809265137,
+        136.60000610351562,
+        4.684258937835693
+      ],
+      "rot_z_deg": 0.0,
+      "mesh_count": 9,
+      "base_faces": 66620,
+      "evaluated_faces": 343004,
+      "evaluated_triangles": 679632,
+      "top_local": 26.989999771118164,
+      "tiny_faces": 0,
+      "anchor_error_m": 0.0,
+      "proxy_conflicts": [],
+      "tree_intersections": 0,
+      "ground_relative_origin_m": -0.332,
+      "entrance_ground_relative_m": [
+        -0.264,
+        -0.253,
+        -0.237
+      ],
+      "front_glazing_rays": [
+        [
+          -11.05,
+          6,
+          -21.123,
+          "QS3 · 反射玻璃 0"
+        ],
+        [
+          -46.21,
+          12.92,
+          -23.668,
+          "QS3 · 反射玻璃 2"
+        ],
+        [
+          1.06,
+          7.92,
+          -31.299,
+          "QS3 · 反射玻璃 0"
+        ]
+      ]
+    },
+    "L03": {
+      "xyz": [
+        -466.29998779296875,
+        -145.60000610351562,
+        3.504546880722046
+      ],
+      "rot_z_deg": 139.0,
+      "mesh_count": 4,
+      "base_faces": 29106,
+      "evaluated_faces": 232562,
+      "evaluated_triangles": 470812,
+      "top_local": 24.1200008392334,
+      "tiny_faces": 0,
+      "anchor_error_m": 0.0,
+      "proxy_conflicts": [],
+      "tree_intersections": 0,
+      "ground_relative_origin_m": -0.777,
+      "entrance_ground_relative_m": [
+        -0.785,
+        -0.753,
+        -0.703
+      ],
+      "front_glazing_rays": [
+        [
+          0.84,
+          5.66,
+          -43.945,
+          "QS3 · 反射玻璃 0"
+        ],
+        [
+          1.16,
+          12.33,
+          -43.938,
+          "QS3 · 淡蓝幕墙"
+        ]
+      ]
+    },
+    "F26": {
+      "xyz": [
+        -202.02322387695312,
+        26.373258590698242,
+        -2.74859619140625
+      ],
+      "rot_z_deg": 90.0,
+      "mesh_count": 10,
+      "base_faces": 46020,
+      "evaluated_faces": 54908,
+      "evaluated_triangles": 103208,
+      "top_local": 13.234606742858887,
+      "tiny_faces": 0,
+      "anchor_error_m": "UNKNOWN",
+      "proxy_conflicts": [],
+      "tree_intersections": 0,
+      "ground_relative_origin_m": -0.019,
+      "entrance_ground_relative_m": [
+        -0.014,
+        -0.054,
+        -0.298
+      ],
+      "front_glazing_rays": []
+    },
+    "T09": {
+      "xyz": [
+        -226.0,
+        72.5,
+        -4.359620571136475
+      ],
+      "rot_z_deg": -3.0,
+      "mesh_count": 3,
+      "base_faces": 30780,
+      "evaluated_faces": 35148,
+      "evaluated_triangles": 70512,
+      "top_local": 70.37000274658203,
+      "tiny_faces": 0,
+      "anchor_error_m": 0.0,
+      "proxy_conflicts": [],
+      "tree_intersections": 0,
+      "ground_relative_origin_m": -0.763,
+      "entrance_ground_relative_m": [
+        -0.755,
+        -0.761,
+        -0.763
+      ],
+      "front_glazing_rays": [
+        [
+          2.17,
+          2.08,
+          -19.783,
+          "QS3 · 反射玻璃 0"
+        ],
+        [
+          -1.97,
+          11.13,
+          -22.515,
+          "QS3 · 反射玻璃 1"
+        ]
+      ]
+    },
+    "L04": {
+      "xyz": [
+        -468.20001220703125,
+        -281.79998779296875,
+        -0.08362206071615219
+      ],
+      "rot_z_deg": 0.0,
+      "mesh_count": 2,
+      "base_faces": 22950,
+      "evaluated_faces": 154598,
+      "evaluated_triangles": 334468,
+      "top_local": 21.65999984741211,
+      "tiny_faces": 0,
+      "anchor_error_m": 0.0,
+      "proxy_conflicts": [],
+      "tree_intersections": 0,
+      "ground_relative_origin_m": -1.239,
+      "entrance_ground_relative_m": [
+        -1.18,
+        -1.194,
+        -1.203
+      ],
+      "front_glazing_rays": [
+        [
+          0.33,
+          2.13,
+          -36.233,
+          "QS3 · 反射玻璃 0"
+        ],
+        [
+          -3.77,
+          9.3,
+          -35.813,
+          "QS3 · 反射玻璃 0"
+        ]
+      ]
+    }
+  },
+  "renders": {
+    "F18": {
+      "name": "01_东门.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "c5bc81be54b525f513f6364758b9cb6171cd7c9322604805ba73ba896a853e9d"
+    },
+    "T02": {
+      "name": "02_钟楼.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "3d972e8e631c1a439516fa03d76a9cc5d2dbd011333a9a18251a85d2c3dee40c"
+    },
+    "L01": {
+      "name": "03_敬文图书馆.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "361df23da5b0b214980366ef878c7746621c0850399fd7ac95765c46ca616d42"
+    },
+    "L03": {
+      "name": "04_体育馆.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "b76258622758ede44b9069e75ace1b85a47d562878835137b13385a79ceaa824"
+    },
+    "F26": {
+      "name": "05_启雕塑.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "064f88230be551082837ab8a7811a522039cece91732e19dc49533a0518264b3"
+    },
+    "AXIS": {
+      "name": "06_标志性建筑组合.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "491c186b3fb27067dc2244e1b5c73afda30edbf655baffb1e7ce81cff41805ef"
+    },
+    "T09": {
+      "name": "07_静远楼.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "8c3d11bdfad63ed5cfcaed4cd5ff4ef7e677838cece66b8f88a7eade39ce1684"
+    },
+    "L04": {
+      "name": "08_游泳馆.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "906170e6e4a31aaf6507007d4314d10a28addce068ae11d09ad75ec112f59381"
+    }
+  }
+}

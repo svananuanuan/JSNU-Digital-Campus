@@ -1,12 +1,12 @@
 # Run from PowerShell 7. Files under public/ are regenerated.
-param([string]$Blender = '../JSNU_DIGITAL_CAMPUS/09_Animations/TASK07_2/work/blender-5.0.1-windows-x64/blender.exe')
+param([string]$Blender = 'blender')
 $ErrorActionPreference = 'Stop'
 $env:PYTHONUTF8 = '1'
 Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
-$source = '../JSNU_DIGITAL_CAMPUS/03_Model/JSNU_Campus_TASK06_2.blend'
+$source = '../model/03_Model/JSNU_Campus_TASK06_2.blend'
 $hash = (Get-FileHash -LiteralPath $source -Algorithm SHA256).Hash
 function Invoke-CampusStage {
-    param([string]$Program, [string[]]$Params)
+    param([string]$Blender = 'blender')
     & $Program @Params
     if ($LASTEXITCODE -ne 0) { throw "Failed $Program $Params" }
 }
@@ -26,7 +26,7 @@ Invoke-CampusStage python @('scripts/convert.py','site')
 Invoke-CampusStage python @('scripts/convert.py','architecture')
 Invoke-CampusStage python @('scripts/plants.py')
 Invoke-CampusStage node @('scripts/pack.mjs')
-Invoke-CampusStage npm.cmd @('run','verify')
+Invoke-CampusStage node @('scripts/manifest.mjs')
 Invoke-CampusStage npm.cmd @('run','build')
+Invoke-CampusStage npm.cmd @('run','verify')
 if ((Get-FileHash -LiteralPath $source -Algorithm SHA256).Hash -ne $hash) { throw 'Source checksum mismatch' }
-

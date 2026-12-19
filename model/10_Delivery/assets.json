@@ -1,0 +1,1496 @@
+[
+  {
+    "path": "model/00_Reference/sources.csv",
+    "bytes": 22077,
+    "sha256": "6aee02d5264cd800c51abe25710c09ad617ade844e7bbc3095576d44518dfd12",
+    "source": "git"
+  },
+  {
+    "path": "model/00_Reference/TASK06_2/buildings.csv",
+    "bytes": 31483,
+    "sha256": "83a59d3cd6235b1ea312852409bb5b5c16eef1a1795352824399b8909a0795ff",
+    "source": "git"
+  },
+  {
+    "path": "model/00_Reference/TASK06_2/Web/web.csv",
+    "bytes": 23438,
+    "sha256": "049bd798bdd4d36f2ebdbad5361116619ef37640160d47a9ec8d0382fd73916b",
+    "source": "git"
+  },
+  {
+    "path": "model/01_Site/site_analysis.md",
+    "bytes": 6425,
+    "sha256": "1feb0fe485c2f324235a6df91092808991a6ab7555c864d8c9d0e2a919dca79a",
+    "source": "git"
+  },
+  {
+    "path": "model/01_Site/site_plan.json",
+    "bytes": 65194,
+    "sha256": "f296d2d9187bb6d4fe77d91b3ad355518004c5d1ff4ba1aa85f58080fa310302",
+    "source": "git"
+  },
+  {
+    "path": "model/01_Site/validation.json",
+    "bytes": 1589,
+    "sha256": "956f962cb34af88d2aea3609ea0d18b9a5b8f53154a5850ecc3f4719daefd22c",
+    "source": "git"
+  },
+  {
+    "path": "model/01_Site/zones.md",
+    "bytes": 1366,
+    "sha256": "df4994d7112c36a3e8ae3da2fc376a63a30096d815e4f024c32e8eb17aeb1550",
+    "source": "git"
+  },
+  {
+    "path": "model/02_Buildings/building_inventory.csv",
+    "bytes": 36173,
+    "sha256": "2e677527d9beea5cddfd88ab55443bfac28343adaef46b601fb930f8d5920486",
+    "source": "git"
+  },
+  {
+    "path": "model/02_Buildings/building_inventory.json",
+    "bytes": 102852,
+    "sha256": "ae1f0961c4a607f418e57a7c8472a293e42373d661ebd5569fba098b26f620d9",
+    "source": "git"
+  },
+  {
+    "path": "model/02_Buildings/classification.md",
+    "bytes": 8117,
+    "sha256": "bd6092dc8679f21e65ae66d1f62d064e6f411521923ce86703b0c1353d5c5b56",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dining/C01.blend",
+    "bytes": 197371,
+    "sha256": "17ae9a198a41b2c6ae65d0b54263d466386588533f70f178ba00a2f3448609ca",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dining/C02.blend",
+    "bytes": 200921,
+    "sha256": "ac102c3fa3e1e462cb64b632a142c00cc3e88f2eb6920cefdd96be7634162eae",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dining/C03.blend",
+    "bytes": 223156,
+    "sha256": "7deba52b8468e4e86d9cd4ec218ab707ac83839438664be35791cbb12e5063a5",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dining/C05.blend",
+    "bytes": 210740,
+    "sha256": "6b8b65e5f1d6ffadc82eca101db77a0abaa060350c5c99dc7eb0950a71bb5333",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dining/C06.blend",
+    "bytes": 167132,
+    "sha256": "a329a9b03cd4fb5a3419f3019f36194eeceb73f72a925f7b66bbc45272e7883a",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dining/C07.blend",
+    "bytes": 278513,
+    "sha256": "03a1eeb0f200019f55a977ea2ea4f15ade931be3188a1422991b444d20a01743",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H00.blend",
+    "bytes": 427671,
+    "sha256": "dc6b1e0eefd53d597f5c5df6c42f171dff2e71052bc5fafd64d655b8705117a9",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H01.blend",
+    "bytes": 335838,
+    "sha256": "7614d8c0741a7994e08888690b37d5656f8c858eb06c4e92348a7cb2c43977c3",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H02.blend",
+    "bytes": 348731,
+    "sha256": "092c4db6d74196562f1a679bd3d34b94ac31d605e8fb2f856362fe45f62dd634",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H03.blend",
+    "bytes": 330967,
+    "sha256": "8881e3254ee677d9cfdf9b194ecea3a707137713012b88e07286d3d0d2ffd5c6",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H04.blend",
+    "bytes": 294391,
+    "sha256": "0e127add263a9decb33cc9f08433b294d49dc0f87521b219717c898137b8050d",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H05.blend",
+    "bytes": 261248,
+    "sha256": "57bda189c3a0e22098f548e059328e48a08799672bf6d73f67f694c4f28c4942",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H06.blend",
+    "bytes": 431462,
+    "sha256": "36626c5d7f1423dafbb2cb5df79a33c18245976720bbb42bb243ccd29fb5c03f",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H07.blend",
+    "bytes": 405198,
+    "sha256": "43b4fc33e54ac9e8e79b0e2f045a4a585f32c710fdedb01932e27297f649c693",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H08.blend",
+    "bytes": 413342,
+    "sha256": "f9c9d35dae1118181b9e232e04fc80e66e92d88b8c7b1cfb56130178daa2a790",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H09.blend",
+    "bytes": 389157,
+    "sha256": "669902cb870cc3753ccfd3cf735fc90fd9c9541b53c26ee89d39f3e75633daee",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H10.blend",
+    "bytes": 698421,
+    "sha256": "50249079d5a36ab2d1a936505afaddcaf5a939eced6b14571619aeeee8d4d302",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H11.blend",
+    "bytes": 574644,
+    "sha256": "72263840a7377648e0d22327f4cd8a0fcd9a3ab363fdaf57f68f25c68fc85605",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H12.blend",
+    "bytes": 480806,
+    "sha256": "a82ed056c2711597e8654a0f1ce3adbf8d1ada96a73ee035cd6b6b19a5671765",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H13.blend",
+    "bytes": 482471,
+    "sha256": "50ca503800703107d9b1cff10f0fa5b179d931aa611b0283ed8d29b0b33af9ef",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H14.blend",
+    "bytes": 644869,
+    "sha256": "5e6130560e55d63ddf65566a5eab10fe4608e927e13bc1ed0e95a8b2ec7e71b4",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H15.blend",
+    "bytes": 660487,
+    "sha256": "d64267bc1d8190ec9223c478e95554e30e8a38bea7b703dba4527dffb0b030ef",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H16.blend",
+    "bytes": 713994,
+    "sha256": "9d55595dc3040cf83efd113a9771173efbcaddb0df7f3754c01c5bbd544a0d67",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H17.blend",
+    "bytes": 392057,
+    "sha256": "0d2d7f0a998150c83ce6a8c38124cdb2adb19215ead95214b0497e5cb94dd1bf",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H18.blend",
+    "bytes": 409387,
+    "sha256": "ebb036df6c2cd57eb0d1edc5ebbd01299917848027496006fdebc680331f3894",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H19.blend",
+    "bytes": 474219,
+    "sha256": "3751817d830bb16879b9cbd88501e8b610d987c8ff12fa27b5b1916c90dae79c",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H20.blend",
+    "bytes": 703490,
+    "sha256": "040d20d83af45784fd6ed9280a7a4d5eff97534e9cc09a89adfffb71af2013d3",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H21.blend",
+    "bytes": 486568,
+    "sha256": "78685de8560ee29bce4afb26c02f4c5bd55ec9a0f7e466b936c9a69a636b2705",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H22.blend",
+    "bytes": 475379,
+    "sha256": "4ff2b88abe38c9573974a96fa663d520a501b680753adea86d211381f4b8dd74",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H23.blend",
+    "bytes": 553112,
+    "sha256": "2e04511e7f255f3c1e95de78787a8e0f0becf97fbe74d0da6b5aa52abf24be8f",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H24.blend",
+    "bytes": 592995,
+    "sha256": "437c24b7ac449bc51ff86517d15475e8b5edbab912fb198653de9a4462f8b3c1",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H25.blend",
+    "bytes": 695895,
+    "sha256": "ea13b4fd3473030a51fbfe87145a163619d07ad0d7dbc40751a0daf7afb1e5f4",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H26.blend",
+    "bytes": 551333,
+    "sha256": "5a6090badc5ee9b99f3731f9cfc4e689f8fd07508558296715276a03c70e458d",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H27.blend",
+    "bytes": 654345,
+    "sha256": "a8c7da8cd08249226a3fa949767ef83310bf1543db198c1d29a742833c100a2b",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H28.blend",
+    "bytes": 699731,
+    "sha256": "d26c0171cd24ddb0b358e338e33cd3732fc031d4761f881a82014ad1db76e0cb",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H29.blend",
+    "bytes": 698260,
+    "sha256": "f81dcc20f2f49a8de5bda69bfe15d1c55edfe386e47b057e41f2d8fc9ff129f4",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H30.blend",
+    "bytes": 708168,
+    "sha256": "6f9dd14820fab9d4143fccb4f0ce3006bcf1077abb571b314658f887e8e1196d",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H31.blend",
+    "bytes": 714609,
+    "sha256": "48bf264f85bf97c4fe83e48cbad2004549713b9da80b9d5b93e416474f90a173",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H32.blend",
+    "bytes": 861896,
+    "sha256": "515211cb6f445800b239c462a747c62d8c212f5f362ab3e7360595efe0be1dd6",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H34A.blend",
+    "bytes": 844360,
+    "sha256": "e8ce401db089cab0ad29cbd7ce6b72f318a5ba3e34d556b13d8979e1c11fbbc1",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H34B.blend",
+    "bytes": 828858,
+    "sha256": "a8c8067eec10c16277df69f57da85f31b292a28d7cd9b263896faee09b701f09",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H34C.blend",
+    "bytes": 840566,
+    "sha256": "e5aeb8c941da23d2f76cb2f0b23457bb64e3f5c0dab69b8cdb9edc538147ef45",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H35.blend",
+    "bytes": 766459,
+    "sha256": "5893f3553aaae8d10cdca5c79c05d6b0ebcdca5cf5b4b8cea2dab5231b8ff07a",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H36.blend",
+    "bytes": 575508,
+    "sha256": "b8f53237115082bf7ee4362544c6e9fa49b6b86d2c9533a00a5e84e8a8d70222",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H37.blend",
+    "bytes": 352950,
+    "sha256": "9e36600106ff290d6ee6843557bf5d9de0f853c3b46b09143e14432e2efbfd58",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H38.blend",
+    "bytes": 309550,
+    "sha256": "a96d521b377844dcbd72671132e69a0a9a4a22e50d78c5c24fd4b1151ab0dabd",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H39.blend",
+    "bytes": 369640,
+    "sha256": "97ae929465972cc725184f6662de8c5c814dfd9f91bc9d85f81994d88fa786d2",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H40.blend",
+    "bytes": 353471,
+    "sha256": "96a5e89205a6d761bce4ae9c5b7cea04f8c37a377625e9d666b23e4a4d0983c5",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H41.blend",
+    "bytes": 366876,
+    "sha256": "b39cdcdc2c13d2e607b8e5943ab7935b677fe092294c70199e7c03713dd4d5a3",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H42.blend",
+    "bytes": 373774,
+    "sha256": "b5b48417268c91eb6fa73f1b1125219ec186b5637c0b5b7d2b3cb9e1da3b7a92",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H43.blend",
+    "bytes": 363227,
+    "sha256": "a2b8f66c041c937d1a9595fd18724b7cfe636800f916b826481445bfdf94c4e2",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H45.blend",
+    "bytes": 309744,
+    "sha256": "11ae53a6579de628e4844243f03943229e0cb312438328037bd0614d9a413526",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H46.blend",
+    "bytes": 372662,
+    "sha256": "949bde54184e5905f9e23e7d9fd892f5110e0176817c573816bf51676ed4e490",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/H47.blend",
+    "bytes": 380809,
+    "sha256": "68ead72f5717aae87e19a2dd7d1ef6e29565898d333d636ab4ac27da51c5f249",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Dormitory/L07.blend",
+    "bytes": 410551,
+    "sha256": "730c17c3fbf996a943e08fb1b24f785701d7873560561ddb1d099824d36d6c20",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/JSNU_Campus_Master.blend",
+    "bytes": 53194503,
+    "sha256": "39b2a88ed2aa3290b383ba75c15ff1096eb3203d485963c8d5032d69d14ab2bb",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/Buildings/Laboratory/T20.blend",
+    "bytes": 395871,
+    "sha256": "9032151f957d9f198289c2f33e1af504fed44116071a71d25235a4c0e65c3e27",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Laboratory/T21.blend",
+    "bytes": 513224,
+    "sha256": "4f60c6e46ced9b980200a9e1118bc9fdecf64526a73e36863c028e367baac0d9",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Public/T36.blend",
+    "bytes": 212502,
+    "sha256": "c2c9cec3f68020564ee54efd99f2c6966463024df7632390b26dc169885c6729",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/TASK04_inventory.csv",
+    "bytes": 41873,
+    "sha256": "91dc30c58a3513aa1fe418c54d19b469da2b0f0e9cf9122cd2918ec3943d0c25",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/TASK04_unlocated.csv",
+    "bytes": 2116,
+    "sha256": "c9068cebc8bc50dbfe89a1769f118a9b99169c8a3b09a72e6ff8721273230a21",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/TASK04_validation.json",
+    "bytes": 57725,
+    "sha256": "6924971f783e27d1b7404dfbdc9be90b664e268a244339c33993d11e0487cdd7",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/L06.blend",
+    "bytes": 136142,
+    "sha256": "720ee360c51ae77a7ba92d0b46cd683f434fff820e112cec53789503cfd1d7a1",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T01.blend",
+    "bytes": 269040,
+    "sha256": "263744b80eead8a4600c074a4d7816248c8a51f7e338c0aa0612628a103156d6",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T04.blend",
+    "bytes": 300208,
+    "sha256": "203c87a0fee182f9c380a00bac2b709078ddb78342ece320f43f079ff41a8c5d",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T05.blend",
+    "bytes": 287631,
+    "sha256": "f547e8039ab1ca085adbb25b2b184076898d203b902ee227226e67c066cea540",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T06.blend",
+    "bytes": 262143,
+    "sha256": "5737728f6007af3c9aee4480a2c007dfb46f5e0ad6214c88c332c5d0b764a022",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T07.blend",
+    "bytes": 569201,
+    "sha256": "f28f52a40fce15879cd47729a89ca417edf38c731162f69be2c3e29cc206eadc",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T08.blend",
+    "bytes": 739792,
+    "sha256": "04921e33f2f4f8ce99ac79d9bdddca45d85f46c3081f8cdb3d9ce0522c5ba9ec",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T12.blend",
+    "bytes": 503415,
+    "sha256": "11bf575cec1abcb97c1e155d8ed51847853e5d4aaf8a147f13b074e7c27388ea",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T13.blend",
+    "bytes": 291867,
+    "sha256": "7bc03e2716776ea1320121dc5635bd00120b0c84ea67f5c66993c60b3088db19",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T14.blend",
+    "bytes": 259258,
+    "sha256": "2d78302edd1a740967aeb9d85d13d2e8879075229193b739351d1b8171bd0fd5",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T15.blend",
+    "bytes": 362918,
+    "sha256": "f6eabb00c980d07ac42698d910967d26fbc02c196c617e1bdfc0bd8ba19defc0",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T16.blend",
+    "bytes": 337575,
+    "sha256": "282878f04a80823400115326cd33ab91eab60d494082c4986b26e91bf7eaf74a",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T17.blend",
+    "bytes": 625131,
+    "sha256": "4d36e6ef21e6a83a08e0edfdb9d27929b53db4ce92d16ec1476509fc0fb3d2a5",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T19.blend",
+    "bytes": 253891,
+    "sha256": "14104ff1fa8855130ccf7e324a64077b4976b50f6a77e5a50a0126a34c8b40bc",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T22.blend",
+    "bytes": 773669,
+    "sha256": "f8888500fd0d2b89f3a9431a4c9996bdae188462ad5a994cbf9677eea783efd7",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T23.blend",
+    "bytes": 358472,
+    "sha256": "6ce6cdbaa2e683dfe73556f4acc12bac0ff878fd93c613bc63cce7e829dedc4d",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T24.blend",
+    "bytes": 378957,
+    "sha256": "1cecdc52f9cb33ba96a477aebf080000860acfd07df2bee45bdac0489019d30d",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T31.blend",
+    "bytes": 353847,
+    "sha256": "b63a5ac0e8816be1e3720c7a887f5c7f16b892d9612f43ced797fbf1d786f47b",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T33.blend",
+    "bytes": 224188,
+    "sha256": "576cdac8d6b56184afe85a06d7df681a51e8692706b82563b31e296b3765b59b",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T34.blend",
+    "bytes": 261641,
+    "sha256": "ae26a5173a7d7163a9c45d3808b0459897bac7fc233daabba9788f1b5bd9a0c3",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T35.blend",
+    "bytes": 279639,
+    "sha256": "3151318a716c7cdbeb420ffd9ed8ac82eadfc0f2b8a369798570f21b3120352a",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T37.blend",
+    "bytes": 239646,
+    "sha256": "6e5111ba44a5b5512c883e20c41b64b7f1cf1567cd5200ca42604c8eecc51654",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T38.blend",
+    "bytes": 278299,
+    "sha256": "a949e14ff619b2d58e2c701b245d06ff83f833a38a219aa2807951fb957e4a63",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T39.blend",
+    "bytes": 267324,
+    "sha256": "0c8ed7d8323d8cdd282746932a0c953c0d43579e68cdf76230dc0cc937a1d788",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T40.blend",
+    "bytes": 237850,
+    "sha256": "4209a9c5b1887ab654bd1420974068126fd25352e9b83a242c7d3c9ad6ede3ec",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T41.blend",
+    "bytes": 414927,
+    "sha256": "ef40f07627bd5098609773d133f2e80e2cd43256cb36823f580aaca9c998b477",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Buildings/Teaching/T42.blend",
+    "bytes": 1121576,
+    "sha256": "cdabe86ea84ef29b1bfeec631d4992a10ea0e1eae34f00a364820883eeefff7c",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_Buildings.blend",
+    "bytes": 335330,
+    "sha256": "239d045de7fc3e3b3536e9eae7a6287c35458fe9d82b40198a370522e182f9d2",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_Master.blend",
+    "bytes": 19207649,
+    "sha256": "f534514ea47c0475a8b7c4a5c2d1926f07db9c99942e77bb190b4d1354a74514",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_Site.blend",
+    "bytes": 18986586,
+    "sha256": "7f147f9e5bf4bf9b25e49e9312fcd7dbd2d4a2e7ead2fc69b709060f9fe61cbe",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_TASK03.blend",
+    "bytes": 28895727,
+    "sha256": "d838bf78acadb53e164f77daa8a21bce94a77ebeeb3580f9d85632b69fde2eb1",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_TASK04.blend",
+    "bytes": 53012489,
+    "sha256": "f5c12223c9873b56b92e5c2d29961daf8834d6418b7f545b4870b6fc7e9d7e6d",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_TASK05.blend",
+    "bytes": 71465109,
+    "sha256": "0f3313e8a884a194011483bc26a7c84b241bf2a274be4fd80a9c4cc8fe3e663c",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_TASK06.blend",
+    "bytes": 115786282,
+    "sha256": "3be1efda79b7e6a711b151032155b33486a83414a949670e14c845f9c7568cdf",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_TASK06_1.blend",
+    "bytes": 127209557,
+    "sha256": "1f0ccd69a6b15086fb64dd09fbb29bac1c8567db5a538b66e2b607c11452457d",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_TASK06_2.blend",
+    "bytes": 124952854,
+    "sha256": "5dcce2e93b583f76cb553da76283914f08dd6d3b3cdf956877dc0cc93946c0be",
+    "source": "Scenes"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_TASK07.blend",
+    "bytes": 125140515,
+    "sha256": "e4159cdf3a6592b9d253a112d7339ce2fa7197da473ce975d63bbc9a7c92143d",
+    "source": "Scenes"
+  },
+  {
+    "path": "model/03_Model/JSNU_Campus_TASK07_2.blend",
+    "bytes": 125485501,
+    "sha256": "a5d57e0055f75d8baa321b8ceccfe7fd4085f06151401880c8935f209040e55c",
+    "source": "Scenes"
+  },
+  {
+    "path": "model/03_Model/Landmarks/Bell_Tower/T02_Bell_Tower.blend",
+    "bytes": 2626303,
+    "sha256": "6e02910961d64304c6fcbaee73390935c4658e35ec4a4c88780020995932e3f1",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landmarks/East_Gate/F18_East_Gate.blend",
+    "bytes": 4620115,
+    "sha256": "c50a0713ce27209f49b94a599a4a1e08b8ed1e179cc0e0c8e38a0e3c00e3948b",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landmarks/Gymnasium/L03_Gymnasium.blend",
+    "bytes": 2396374,
+    "sha256": "9e62d09138c6793303abf0ac4b61fc912c3e18fc3f68452b6b574e6a9eacd56b",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landmarks/Jingyuan/T09_Jingyuan.blend",
+    "bytes": 2295634,
+    "sha256": "addcc11c0ab5d3736dafb9ac34a9a331cd6307e59b2474671d4f4a0cf9eee6d2",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landmarks/Library/L01_Library.blend",
+    "bytes": 3261712,
+    "sha256": "0172766ea5deb9b4b67e9a2c9b06f7fce48c8059ba32947591cb13a6aa0e7eff",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landmarks/Natatorium/L04_Natatorium.blend",
+    "bytes": 2358439,
+    "sha256": "2ed6164f064645c75aeda985f6133f47d00b152533c29a7261694f242f105403",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landmarks/Qidiao_Sculpture/F26_Qidiao_Sculpture.blend",
+    "bytes": 2789653,
+    "sha256": "0aafdab3d134cb9ad4c8987e426f08ea020ae8de16ea8aa3ba8dc5171090c0aa",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landmarks/TASK03_validation.json",
+    "bytes": 7504,
+    "sha256": "6f819445517f6a87173da996af8c29ef96ae6c2226c3239c398db72e0370eb09",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landscape/JSNU_Campus_Master.blend",
+    "bytes": 71216087,
+    "sha256": "a1880dd0e9a6f74d37aaa6ecff69ef5bf721361df621a07031ddb23216551a84",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/Landscape/Landscape_Assets/QS05_Assets.blend",
+    "bytes": 10291879,
+    "sha256": "a2aaf4e2e9e5247af3c691f2ff7d409daa1bd2c92462e735dfd003169f08bb4f",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landscape/Plazas/TASK05_surfaces.csv",
+    "bytes": 460,
+    "sha256": "d68752d03825c7b07b7b088fc4dd4db41617d46029db76b278e68236ef203eec",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landscape/Street_Furniture/TASK05_placements.csv",
+    "bytes": 1336,
+    "sha256": "a9baa4091d3093593473a0747d3352f682310c0429a95f68621734b5e9debe4d",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landscape/TASK05_assets.csv",
+    "bytes": 1693,
+    "sha256": "fecb3ce6492b49cb897af3a21f78a696bb5028b4057c7adef7237d15b1699c31",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landscape/TASK05_validation.json",
+    "bytes": 6087,
+    "sha256": "4aabed59a77e049d62accf35bf2d07bf9cb332eb651284995ea4249ee060daf2",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landscape/Vegetation/TASK05_instances.csv",
+    "bytes": 1175232,
+    "sha256": "ce7de789c9831183d99eaee8703748048a343c90a61a585ebce333932346e7bf",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landscape/Vegetation/TASK05_zones.csv",
+    "bytes": 725,
+    "sha256": "6c156d0b65c0cc5695c292ddaf1821b20b21d1f71ae0c7b25cd8baf6d271852b",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Landscape/Water/TASK05_bridges.csv",
+    "bytes": 420,
+    "sha256": "71dd690d382cfebc3891af4e1d3b6590a2b70cf165a7d8c8073dd5d0c3112c1f",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/baseline.json",
+    "bytes": 29575,
+    "sha256": "b3ee95bdb596bacc3942fe9005e48e124d0954a3699f7608e5142e10f81085fb",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/cameras.csv",
+    "bytes": 1542,
+    "sha256": "bcb38fdc63e7daee46a58c0c847947d520798278dc3a136a2dd9d72368add686",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/differences.csv",
+    "bytes": 50864,
+    "sha256": "d0b51bf82f6fc79eac3caefa2a366fffedf4183601eff0de316123dde1f37a61",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/edits.json",
+    "bytes": 23644,
+    "sha256": "755b5879bbbb76b4762959d0a01a04fe987747e93b6a99e5f78b2a655e1b33af",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/model.json",
+    "bytes": 117677,
+    "sha256": "13a06f208ef678d3d92a1443a08f3149805b051fb1c6e98cf4cf504b66a2e9ed",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/QS61_Architecture.blend",
+    "bytes": 47455202,
+    "sha256": "dbf3ebc2a0333c395e076633d77d16e7e530d87332785f0885c28faf99876020",
+    "source": "History"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/renders.json",
+    "bytes": 3527,
+    "sha256": "2572d7215381c32d5d419d6550e0834b445f7a8c37d0737303f581e2e7543228",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/unresolved.csv",
+    "bytes": 25826,
+    "sha256": "fddd81600741ed4e955f11ff5c7e0b8ffe3ca5af2520721e2aef094d2b2a5826",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings/validation.json",
+    "bytes": 780,
+    "sha256": "7cf078ff395e86663305e37c6a7aec537d384e27e2e97fef4c0da1c29296cee6",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/before.json",
+    "bytes": 11126,
+    "sha256": "89156634a7ab58e3b5156c94440805517ffe0eeb6aef65cd828dd0881fb069ab",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/C05_check.json",
+    "bytes": 329,
+    "sha256": "2923aeb5b12402594c041e18483ea791f66ef28a8c42a42c1cb55f618ae0e1ed",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/C05_road.json",
+    "bytes": 824,
+    "sha256": "b9047dd0dffec9a5314c56987d894bbdaf50cc51ba3a43a57536fb30f8f15efc",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/counts.json",
+    "bytes": 1450,
+    "sha256": "d0925e53ff159ab351df4edc8a7aad448e74278292df23c63de3b527e7462ad2",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/courts.json",
+    "bytes": 2937,
+    "sha256": "16e7bd897eace19a7111a18a0ff927583b111739effd8cf378d73bcc28d73da8",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/delivery.json",
+    "bytes": 424,
+    "sha256": "da1473fd8410a4d940099a8f98ab0adb6277d89f72bb0ba02c6d51d77024b8ef",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/edits.json",
+    "bytes": 28248,
+    "sha256": "c1dce92cda444af5e385a9b02379317f5ed6c8a7a92930a7da4fdb1e3a37d74c",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/final.json",
+    "bytes": 11152,
+    "sha256": "1362813b5ad783922bff4deb46817142aae328501abe4bafa9344a5388516d74",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/geometry.csv",
+    "bytes": 14561,
+    "sha256": "11797d5072c33164d6a630696514e5b4935234eaeb2c51538cdbf6bc87c1c196",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/grades.csv",
+    "bytes": 24499,
+    "sha256": "30a2ac8e23600dd12d646a0a0cd6a3eee03f77424e7be042b5635b975068fe5f",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/manifest.csv",
+    "bytes": 71595,
+    "sha256": "387224fb6e3b39f74cd2a195c7e965282fe5b2449d3c2cfc02fb3b98dc9e7328",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/orthographic.json",
+    "bytes": 9620,
+    "sha256": "d5389f39734c6e02bd91b847ec919dfaf114e67afae8f655da71897c2030b35b",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/poses.json",
+    "bytes": 441,
+    "sha256": "0c07900d83885c1ca8ced204a4d0f023ffee5ec60cecd1fdc1560a0c227f1035",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/QS62_Architecture.blend",
+    "bytes": 15468827,
+    "sha256": "228293faf8966bc8c97f22df7829470d708a6e1968cc4a668621b1f95d172402",
+    "source": "Scenes"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/shots.json",
+    "bytes": 22662,
+    "sha256": "715c6a828dc7912e58b0df5e95b4cb99793490c4cbe42a0465b49fe2f11f3500",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/site.json",
+    "bytes": 4232,
+    "sha256": "3c831d21c606a60546aab85e5b52ac8d5843cf67c0d52895242d5964a872f9b4",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/Refined_Buildings_TASK06_2/validation.json",
+    "bytes": 852,
+    "sha256": "f844b490043b1d21d4a18597dc8822cafe36e992076878f0ad950ebe5931a461",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/TASK02_placements.csv",
+    "bytes": 12341,
+    "sha256": "16564d6f53819bc4943c3e546268e64eee6fafcffe1c3cb1814ba424ec4092f5",
+    "source": "git"
+  },
+  {
+    "path": "model/03_Model/TASK02_validation.json",
+    "bytes": 8069,
+    "sha256": "17f76cdc5311c2c10dd20a195c8a09b58799911b163911e1cc991074a5a9bf2d",
+    "source": "git"
+  },
+  {
+    "path": "model/05_Materials/TASK06/materials.csv",
+    "bytes": 5833,
+    "sha256": "84a43ad521ce3f2efd321c0da5220309909d33173f6cccd85856dec192df157b",
+    "source": "git"
+  },
+  {
+    "path": "model/05_Materials/TASK06/original_sha256.json",
+    "bytes": 27034,
+    "sha256": "55808a9202806efe3b1c62a537d58ed778dd464fe7ddb92b29d218e63f74f973",
+    "source": "git"
+  },
+  {
+    "path": "model/05_Materials/TASK06/QS06_Materials.blend",
+    "bytes": 430394,
+    "sha256": "772ed3051c7159910bb86f3a4f6e421b1556dfc3777dfbb6bf0a1fe78c1eb302",
+    "source": "git"
+  },
+  {
+    "path": "model/05_Materials/TASK06/render_metrics.json",
+    "bytes": 4143,
+    "sha256": "c28575aef94eaab5922b5effea7a4d0f041ee8096feb43c6b13e5fbd210efc22",
+    "source": "git"
+  },
+  {
+    "path": "model/05_Materials/TASK06/shots.csv",
+    "bytes": 429,
+    "sha256": "e23394937cb69884aebe0e5ee9beb17a4f215933072b98c5e5a4660535017ac5",
+    "source": "git"
+  },
+  {
+    "path": "model/05_Materials/TASK06/validation.json",
+    "bytes": 2949,
+    "sha256": "1089a43f014b5ae667bdd610c1a0586f7ed7bf029a5399831634515c8d0ef12c",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/build.py",
+    "bytes": 8819,
+    "sha256": "4556259c6474b1e0f4395725f3b5320c4022c2eaf3ffe2de12aa919bfb59d4ae",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/inventory.py",
+    "bytes": 11027,
+    "sha256": "f9168ca7035315108d73ab13e637773ce2c94121a9900bdcf192d94b3680cdf5",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/resume_render.bat",
+    "bytes": 66,
+    "sha256": "5158bbe58647a376e1173a27ad8db83a86399585c69319eb3b2fbf595e6e125f",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/siteplan.py",
+    "bytes": 7787,
+    "sha256": "92eb6d9bd935a9099c085ef3187122a114171262afc8f3e815ab98a44aefa912",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/start_render.bat",
+    "bytes": 174,
+    "sha256": "17c69c623d3babdc438a0127c5cd302ed76af736811290ae19ee59f36f36f233",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task02_build.py",
+    "bytes": 36393,
+    "sha256": "77b51fe7f137f4cbebb4dd82b4d68af99680caa48efadd048e98f6fe14fef768",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task02_validate.py",
+    "bytes": 11542,
+    "sha256": "74fb76202fe4680fc1e3700a9c132e09782dd645f1d0dffb3bfa69df6c16a910",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task03_build.py",
+    "bytes": 40957,
+    "sha256": "43d5f14561f2950223488d168067dd25c3394cae5edcdbe99dfc9a070c4cc6cb",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task03_validate.py",
+    "bytes": 8359,
+    "sha256": "bfa158dfb01b097e3f0ce31c869b1e0b2ba9a326a2da9a8eba66b66f565bc8b8",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task04_build.py",
+    "bytes": 30451,
+    "sha256": "9c10f3cae94a805be4a4590cf1e18b40c74f74823b3cca3de60a7cd899e67385",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task04_validate.py",
+    "bytes": 10133,
+    "sha256": "b148519b877602fb3d1c74c6fce47a4d908d9e4aa1f50e459f2eae829bbb8dd3",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task05_build.py",
+    "bytes": 35276,
+    "sha256": "2875f811d08c0de91b6983dda3a70baab227bcd3493e901f666aa451ea866b48",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task05_site.py",
+    "bytes": 4690,
+    "sha256": "2012e967555de38fabdb9dbe5869c26c9c96fe2f173c1a30a3e42ae094b670ab",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task05_validate.py",
+    "bytes": 11061,
+    "sha256": "b6dc75866a1ff0d6cbe6f3970d40c62e200fd026f6592a90eecbaaa288645818",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task061_boards.cjs",
+    "bytes": 3433,
+    "sha256": "62b612a2fd3063a8936a692ec30b20545c60a21d5b00c6b8c9161959385931d4",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task061_build.py",
+    "bytes": 34869,
+    "sha256": "d9701c747cc266d399488d4372f6e6e36eee9a21d36b607ad4ceeab08f57e44d",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task061_evidence.py",
+    "bytes": 18950,
+    "sha256": "d1593fe8793b0f6db9b19710362c5c04d0d8b773cc65f37d702a301907f5b8c1",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task061_render.py",
+    "bytes": 3546,
+    "sha256": "edd589f11c5a725afa61baa3ad68cfc934c3a663662af27fb72837bdbc864c60",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task061_validate.py",
+    "bytes": 5802,
+    "sha256": "dfe5fba654a79b5ddb37133e761e83ce2f0c62ab6e029482e0663b1542170a9a",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/align62.py",
+    "bytes": 802,
+    "sha256": "32d24159da11fb3f66cea9ab129e7abca653f38d8e5e67725f038f996b58c079",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/build62.py",
+    "bytes": 3929,
+    "sha256": "2c27fdf40ed1f6472db0e1af8df6d29fe3a1cffce2fa4fed237cfb38cd2172cc",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/c05_check.py",
+    "bytes": 1637,
+    "sha256": "24fc89cc0346f04f560e149e68d2968c8b7080d273e218324229e03509352186",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/c05_street.py",
+    "bytes": 2775,
+    "sha256": "ebf0676abd51bc76c56e751df98d45ba553d48236969cf6c006c3d368025377f",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/compare62.py",
+    "bytes": 10430,
+    "sha256": "ff0c1ef991f58a3c07fcf48e6b5f153487637535df2046ed35366d7a44650347",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/contact.py",
+    "bytes": 1056,
+    "sha256": "3df6c5f9e550197fe730e65235021fd1e4b19894acbb268377c5ec1d90b7021f",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/core62.py",
+    "bytes": 9197,
+    "sha256": "8ea7df2f77b7ef971b91e9868ce2f70a2c73df4f2c318c95cb43e4e0bda6bf14",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/correct_c05.py",
+    "bytes": 3113,
+    "sha256": "9cfd0116ec87fed36880d64e0e7deaf67c6e3069114db1db5a78c79affa9ef7f",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/court62.py",
+    "bytes": 3703,
+    "sha256": "5b5c88fcb65a57e4939a074bd558e25a237f23b4d12324eab5eff417a64e92ee",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/deliver62.py",
+    "bytes": 3570,
+    "sha256": "c5782c21e87eb310bb1ec3f6e1b828cc852874a167dcf306a42637de751e4654",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/dining62.py",
+    "bytes": 7355,
+    "sha256": "fc7dbd9900c9d2307e199a17c024cc3ef9f7c4bc4eb883a5f682887e37139ac1",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/dorm62.py",
+    "bytes": 7055,
+    "sha256": "c472808e23c12374290dd6be25a6729940d6bcc4dc96121f98000a445291d566",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/east62.py",
+    "bytes": 7442,
+    "sha256": "d2b95cebd8f6562b313536fd3ffe47a802d51df0944dca315127e3f35ae7213c",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/hill62.py",
+    "bytes": 3282,
+    "sha256": "a62b68145f7d25de908936e0ff08ff6b5fa0433b11f092c9fc69be1e4c4731c6",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/housing62.py",
+    "bytes": 10117,
+    "sha256": "8228f66480fc95cfc91b3aa8bf73501398c30a5bcca2070b12a68418c5dec196",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/inspect62.py",
+    "bytes": 1140,
+    "sha256": "85b65bab4c917b4eb971e4e903b455076576b78bc1b479c0f80ff92c1d33c004",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/isolate62.py",
+    "bytes": 3158,
+    "sha256": "7c65aa11903cca274d2e2eec6246b74a2e6576bc1b3458cb8e9571fa3889af2f",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/ledger62.py",
+    "bytes": 9302,
+    "sha256": "2dc37b6f2f76df4207277700d60336c6e7eb49da881b4b2caa2fc3fb6d094b0b",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/north62.py",
+    "bytes": 9365,
+    "sha256": "65040de6aa2d73a10cfbeb712f479c5d94160aa25737c86654d622e05da457f1",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/render62.py",
+    "bytes": 2378,
+    "sha256": "8aaaf42c916b6ef8db1b41a43cf4b11583f2e96f49bf8020ffeaa5b46a9b564d",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/reprojection62.py",
+    "bytes": 2806,
+    "sha256": "f6bb29e1b71ebf3e99afa03ff80e8315fedda98b32bc1b071c5ac373a5199281",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/site62.py",
+    "bytes": 19469,
+    "sha256": "f81c4f662f6e315df910d66c6fdc9e7a450b19499b2bd76a0c69887d0b684a7d",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/solve62.py",
+    "bytes": 1756,
+    "sha256": "2268e351e1792f27f28ed36a726a1ad82b0317108b8c31ea6c2f3e60290930c0",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/south62.py",
+    "bytes": 6158,
+    "sha256": "2d8c8f48128d02b9989b82483b02e4c2ce67f7f04bcb0a324fa17d872bb0b88a",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/survey.py",
+    "bytes": 1336,
+    "sha256": "13417d8088e3087b39cf1f742a49f1d8a54568a87e075eb5582c5f59628447a4",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/testview62.py",
+    "bytes": 1371,
+    "sha256": "78b510912cb12e10b5699e736269c90622cbeb79ada0d950b1c0a62ae666a051",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/verify62.py",
+    "bytes": 4436,
+    "sha256": "c1b07b22d3d6116def361a6524cd6c5665b18082d0e92a9848a115d165b41a94",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task062/west62.py",
+    "bytes": 26130,
+    "sha256": "4f5b59d288ae45a4e42b073c6d23baa08b8f9174c0367d1901e382913b90c975",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task06_build.py",
+    "bytes": 26290,
+    "sha256": "9959af409dfc0d1ffcc9b8dbbb8115ed867753a9d02fb7a628d6d8263bccff1e",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task06_validate.py",
+    "bytes": 12084,
+    "sha256": "5a5719ed4f2d6296ca7b99ed0a670fba50a906b8bcfc507cd6086feb16e230af",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_build.py",
+    "bytes": 8354,
+    "sha256": "ac79115008647cd30107ae7365a7100d9ad0d4730174c2cf614ae31892a1744a",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_edit.py",
+    "bytes": 4918,
+    "sha256": "ed37e710ecc5c6137c11252ce3f3152ff76fe3f8d821abc1158e0a85d0b1cac4",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_leaves.py",
+    "bytes": 4235,
+    "sha256": "8469c8e825c8fe8d9e7603f7b454e5d832b9d5cf765006841dfd7da305c47683",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_render.py",
+    "bytes": 3188,
+    "sha256": "39ee04fb4e97393ddb21ae26d05e354001db52b93b83e4c3e22391dafb986052",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_score.py",
+    "bytes": 5137,
+    "sha256": "cbe83be7e1f58387f8c25811c0028a6f64ae4d2b7ef1794fa336fd481ffd78c2",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_shots.py",
+    "bytes": 5290,
+    "sha256": "454c4648fcbfb50db6d56b56d47084a8182eee32458df38a1acf2fcbd4f1cc80",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_timeline.py",
+    "bytes": 2719,
+    "sha256": "1cb37b801e97952409c893f65f6a9d70bf88eb9b86e8d66b997828a9479889ef",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_validate.py",
+    "bytes": 6150,
+    "sha256": "391f298184b746a5eaa9eb2acf4a17b7935ee787ecce3224b388a83827e12411",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_2_worker.py",
+    "bytes": 3368,
+    "sha256": "2513da98c90286643b055fad74c02e1da3c5f6db4e14aadd4ac6c9f303813541",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_build.py",
+    "bytes": 10460,
+    "sha256": "026144c74a58e3fb6f0fd20e0e5583bf6ab2f85d1664825b6fdff3a5606e5cc4",
+    "source": "git"
+  },
+  {
+    "path": "model/06_Scripts/task07_render.py",
+    "bytes": 22470,
+    "sha256": "1626097c6c3234e91d5e786d4b5a9c119f9646e703e3c61aa4bcfc802785c002",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/01_东门轴线.png",
+    "bytes": 3561108,
+    "sha256": "971f0897d956163d86d2d6abcd6bb7d8c939c2fb20410e94891383f89caa5945",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/02_钟楼.png",
+    "bytes": 2639019,
+    "sha256": "9ab0c7c41ae8f1a26452fc58dcacfc38c55d954affc3446705c04b9997495fe0",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/03_玉泉河与教学区.png",
+    "bytes": 3254685,
+    "sha256": "116c78cffb8a4dc21df6fac1360b08f5497b944cf63de13003a06b54b18357a9",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/04_河西双馆与桥梁.png",
+    "bytes": 3346302,
+    "sha256": "d350dec74bc2b3dc7feb0ba5e69a84f26e3648a2a14f27d965405be10188a5c0",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/05_教学12号楼.png",
+    "bytes": 2444303,
+    "sha256": "765a06c095309af992341d14aeca27358d05d6f210a7301edb5bdc4e8981aafe",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/06_美术学院内院.png",
+    "bytes": 2486215,
+    "sha256": "725116219b05743e83261b0e9d366439093abacb915f83472b9bced15b64eaac",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/07_泉南宿舍组团.png",
+    "bytes": 3461938,
+    "sha256": "bb9a12d18a69204a5b0f25a83180929d6024317a5280d6c8910d87abcc769d5c",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/08_久久广场.png",
+    "bytes": 2774889,
+    "sha256": "de7025a7ad8a8211a23582c4096c7499257a883c63f71b7747c430574071364a",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/09_东门.png",
+    "bytes": 4539072,
+    "sha256": "4845d345a362e90cbd80a3db21f08c23d9b16e51ec9afd08765a1f99a9719a9b",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/10_敬文图书馆.png",
+    "bytes": 4252537,
+    "sha256": "e7f3c54ec75581a4956b6523b5d9cdda489ca66febc58d4c91fe4b6e53e5201b",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/11_玉泉河.png",
+    "bytes": 4768930,
+    "sha256": "999e2dbf6ab48c8e52fb093a2869e511f644f7d5c93c6a6499f8ba19d1da13eb",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/12_黄昏钟楼.png",
+    "bytes": 4143496,
+    "sha256": "9d262b55919d3841264a1bb13728ccde689294ef752e883931503930a0856c86",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/13_校园夜景.png",
+    "bytes": 3869300,
+    "sha256": "4e250b48d53cd98adfac6d3ced2eabed87a9e32f8c404223a1f504f5a3f3d5dc",
+    "source": "git"
+  },
+  {
+    "path": "model/08_Renders/14_启与静远楼.png",
+    "bytes": 3267187,
+    "sha256": "2e58c63220aac07d7eab01eb327ae9c576eb1e73d8f4aa601ba5c249cc1a4894",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07/Assets/intro.png",
+    "bytes": 213541,
+    "sha256": "50c2332cc1caed18a0f730d7464d36f934a74ee81b59bef9ea56908ff2332b98",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07/Assets/outro.png",
+    "bytes": 181474,
+    "sha256": "33680bc2fa16a7d1913b244ac9d9713d6f954e19ddfb50f84ab8152c71e9fb3e",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07/Assets/score.wav",
+    "bytes": 11520044,
+    "sha256": "27c78679020fa6aee0b2d56f54d5612bf4b26fa9b01f3f5ece6461e50858e451",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07/光影泉山_1080P.mp4",
+    "bytes": 170094086,
+    "sha256": "7b203c158ee7dd5ba9ca5505578f5d15e6e223cec91fbc6432409a5c6c2c3921",
+    "source": "Films"
+  },
+  {
+    "path": "model/09_Animations/TASK07_2/Audio/LICENSE.txt",
+    "bytes": 2317,
+    "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07_2/Audio/向晴.mid",
+    "bytes": 6759,
+    "sha256": "8e694e1badb51dda8a18aa8bc6dc8a27d6e58e1a42a99494b4caf85e9bd5fb12",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07_2/Audio/向晴.wav",
+    "bytes": 11520044,
+    "sha256": "c064549b059146da6760e6f464f22b5e6f383fc87ab4c5aa45bcc47fcff35e13",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07_2/Shot_List.csv",
+    "bytes": 3575,
+    "sha256": "0b85115b589fb0351605da3cb2ea94d6f984287392df616908b23c665ad18214",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07_2/Storyboard/title20.png",
+    "bytes": 141434,
+    "sha256": "25b61d9a34985d47f74037f4270b7334be275bbd50f8be95214b046eb8b1ec2f",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07_2/Storyboard/title4.png",
+    "bytes": 141856,
+    "sha256": "9650fe2ef7330e04d5c494717dd724b05fd9f7bc6452a71caaf833ec9f72ad5b",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07_2/光影泉山_电影重制版.mp4",
+    "bytes": 110448000,
+    "sha256": "405dde8f4efd0a351eea4c05bce35c6af552e5a57c9703139c1eebea1fbc8354",
+    "source": "Films"
+  },
+  {
+    "path": "model/09_Animations/TASK07_3/光影师大_电影级终剪版.mp4",
+    "bytes": 190525954,
+    "sha256": "947f3ec1483ab1d688863e23cd6a466c4b8a3a161ba615ba904a4d733927f743",
+    "source": "Films"
+  },
+  {
+    "path": "model/09_Animations/TASK07_3/剪辑时间轴.csv",
+    "bytes": 5180,
+    "sha256": "25f75b8d4e20349f51dd202ba267347d5a497128f65cc54852bf97cc7ebce01f",
+    "source": "git"
+  },
+  {
+    "path": "model/09_Animations/TASK07_3/剪辑脚本.py",
+    "bytes": 21455,
+    "sha256": "a8a4d4c3a0281b02f97631e60c6911ed4d826568d6b64fde43bc45e22ebccb23",
+    "source": "git"
+  }
+]

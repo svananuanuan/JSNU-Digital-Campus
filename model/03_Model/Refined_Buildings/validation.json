@@ -1,0 +1,31 @@
+{
+ "version": "5.0.1",
+ "source_files_checked": 263,
+ "source_blends": 103,
+ "modified_originals": [],
+ "old_roots": 9512,
+ "changed_transform": [],
+ "master_bytes": 138427622,
+ "master_sha256": "921764e57a62b906549979b05704790d04b23de8b5f6f3387939fa23c417be21",
+ "library_bytes": 47455202,
+ "library_collections": 91,
+ "before": {
+  "distinct_meshes": 557,
+  "unique_polygons": 3034235,
+  "instance_polygons": 135203694,
+  "mesh_objects": 9946
+ },
+ "after": {
+  "distinct_meshes": 775,
+  "unique_polygons": 3544120,
+  "instance_polygons": 136880079,
+  "mesh_objects": 11126
+ },
+ "objects_added": 1191,
+ "refined_records": 91,
+ "building_changes": 89,
+ "plant_instances": 9407,
+ "cameras_verified": 16,
+ "shared_scenes": 3,
+ "unavailable_images": 0
+}

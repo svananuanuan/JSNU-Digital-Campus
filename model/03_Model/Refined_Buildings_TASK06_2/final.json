@@ -1,0 +1,458 @@
+{
+ "S03_3": {
+  "file": "S03_3.png",
+  "time_s": 8.03,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "14a62ffe661255d6ca52821103464743ff458dc61ed67492a403d93d7095c678",
+  "camera": [
+   -806.010009765625,
+   -98.91000366210938,
+   157.0
+  ],
+  "lens": 14.27941608428955
+ },
+ "T31": {
+  "file": "T31.png",
+  "time_s": 9.1,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "e42549043465389528cffb25f5e313e64486978303a60922194b7634c8f2fe15",
+  "camera": [
+   -845.5045166015625,
+   -206.48880004882812,
+   26.399999618530273
+  ],
+  "lens": 28.25434112548828
+ },
+ "S03_2": {
+  "file": "S03_2.png",
+  "time_s": 9.17,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "1f8758f2dcd2d6b64c7848912dc22cb3fe647598883c6c59ce6a841ac2a84f40",
+  "camera": [
+   -806.010009765625,
+   -98.91000366210938,
+   157.0
+  ],
+  "lens": 14.27941608428955
+ },
+ "S20_1": {
+  "file": "S20_1.png",
+  "time_s": 8.54,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "6a307463b604de5809a61d99fb8f2d633d9b0e9592ec9d4b9fb07172a6abe45c",
+  "camera": [
+   -763.5,
+   -153.1300048828125,
+   20.520000457763672
+  ],
+  "lens": 14.576112747192383
+ },
+ "W05": {
+  "file": "W05.png",
+  "time_s": 13.81,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "c530c6eb6b197ed16cefdcce1900f817595bb2ccb4aa90e082f6514d6cab7e82",
+  "camera": [
+   -1029.9537353515625,
+   -478.9462890625,
+   33.099998474121094
+  ],
+  "lens": 25.7066650390625
+ },
+ "C01": {
+  "file": "C01.png",
+  "time_s": 13.83,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "abef0f85d6b22c23854b60989b6576221d0dba21c98ae50d79516123aff5db9c",
+  "camera": [
+   -442.70941162109375,
+   -52.13563919067383,
+   7.961892127990723
+  ],
+  "lens": 24.325603485107422
+ },
+ "C02": {
+  "file": "C02.png",
+  "time_s": 13.78,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "a2b2ee2350e3386d0bd9bb7ce52f59b3de06703251fa9ea2c5f1aee5566f8060",
+  "camera": [
+   -337.7408447265625,
+   212.3177490234375,
+   6.254294395446777
+  ],
+  "lens": 21.075292587280273
+ },
+ "C03": {
+  "file": "C03.png",
+  "time_s": 12.47,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "bec2c8e145b905f352a5a8826a01d4103d71f4ca6676bf175badf2a0b8319fad",
+  "camera": [
+   -438.7456359863281,
+   156.8341064453125,
+   8.436939239501953
+  ],
+  "lens": 22.629100799560547
+ },
+ "C05": {
+  "file": "C05.png",
+  "time_s": 10.3,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "7ef432bc96546ba5e5dba4d25178b76243f213d04ce2c06cb5a9e68a581ff1de",
+  "camera": [
+   -568.3594970703125,
+   -460.2264099121094,
+   6.318606376647949
+  ],
+  "lens": 26.686098098754883
+ },
+ "S24_1": {
+  "file": "S24_1.png",
+  "time_s": 11.91,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "bb9a12d18a69204a5b0f25a83180929d6024317a5280d6c8910d87abcc769d5c",
+  "camera": [
+   -717.5,
+   -409.0,
+   52.0
+  ],
+  "lens": 15.31920051574707
+ },
+ "S24_2": {
+  "file": "S24_2.png",
+  "time_s": 8.87,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "51e8436dbdffab209d6f64231c58f6be7ee5323ab113e77d7129db20f9888587",
+  "camera": [
+   -717.5,
+   -409.0,
+   52.0
+  ],
+  "lens": 15.31920051574707
+ },
+ "S24_3": {
+  "file": "S24_3.png",
+  "time_s": 8.37,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "e93f7bef6bdb2c78e69fe8fb655577e4d17549a19f70f598457b71996bf8779b",
+  "camera": [
+   -717.5,
+   -409.0,
+   52.0
+  ],
+  "lens": 15.31920051574707
+ },
+ "S24_4": {
+  "file": "S24_4.png",
+  "time_s": 12.19,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "5c7a5f5129fe9adef7e960a4493080743901fbe000cde4c7c1b8f87ca31828ea",
+  "camera": [
+   -717.5,
+   -409.0,
+   52.0
+  ],
+  "lens": 15.31920051574707
+ },
+ "A17": {
+  "file": "A17.png",
+  "time_s": 11.61,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "765a06c095309af992341d14aeca27358d05d6f210a7301edb5bdc4e8981aafe",
+  "camera": [
+   -6.978592395782471,
+   236.56309509277344,
+   0.27438831329345703
+  ],
+  "lens": 19.302637100219727
+ },
+ "T13": {
+  "file": "T13.png",
+  "time_s": 15.2,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "42d6c65c0a942e08b6be8090a1757a833fd59c4930b15ce6ae56dac96cafbace",
+  "camera": [
+   -64.06075286865234,
+   219.9817352294922,
+   2.709322929382324
+  ],
+  "lens": 17.68855094909668
+ },
+ "T14": {
+  "file": "T14.png",
+  "time_s": 10.52,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "05d401991de1470e16f344c004f0464a0ac48b18237aa97c87b6ef7401d788dc",
+  "camera": [
+   3.279172420501709,
+   294.6884460449219,
+   0.8071891069412231
+  ],
+  "lens": 24.774873733520508
+ },
+ "T15": {
+  "file": "T15.png",
+  "time_s": 13.68,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "25c922f5e0ea1c11f7e4892dca5b5cbd077e41f041dcbfa7feb3e265c652078a",
+  "camera": [
+   -157.7849884033203,
+   249.26861572265625,
+   0.24067068099975586
+  ],
+  "lens": 25.7066650390625
+ },
+ "T16": {
+  "file": "T16.png",
+  "time_s": 15.05,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "e6ea3336e8d8bf63fca6fdf6638b87063f80947c0ca26e9e6397e8f22ef46880",
+  "camera": [
+   -167.305419921875,
+   206.59071350097656,
+   1.8168249130249023
+  ],
+  "lens": 22.2281494140625
+ },
+ "T17": {
+  "file": "T17.png",
+  "time_s": 14.19,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "d730e3d27c2e1b37349abe286de7edcae7b3e282fee4f6f241e67c0fe0816c8d",
+  "camera": [
+   -133.85072326660156,
+   267.57952880859375,
+   1.0714318752288818
+  ],
+  "lens": 28.25434112548828
+ },
+ "A20": {
+  "file": "A20.png",
+  "time_s": 9.88,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "d64da1e702383d50a41d212ea51275260aa2692271aa9a04a64cd2d969abf6fd",
+  "camera": [
+   -1148.748779296875,
+   -523.6511840820312,
+   32.3716926574707
+  ],
+  "lens": 17.68855094909668
+ },
+ "T42": {
+  "file": "T42.png",
+  "time_s": 8.65,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "12177cb90dcf3789b6a34e7f618ae71e9c4a0d9092dc437dee986e6d49feae7b",
+  "camera": [
+   -1308.1968994140625,
+   -623.504638671875,
+   63.99053955078125
+  ],
+  "lens": 24.774873733520508
+ },
+ "C07": {
+  "file": "C07.png",
+  "time_s": 10.36,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "e15ff880d8b6448d0533bbaea67a178082bae2724cc0111bdfc9fb82f28d6c42",
+  "camera": [
+   -1255.7218017578125,
+   -574.7000122070312,
+   85.36907196044922
+  ],
+  "lens": 27.71756935119629
+ },
+ "H32": {
+  "file": "H32.png",
+  "time_s": 12.26,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "d8f8bbf230a2615c06a7866c3ade4f73193abadbafbe8b75207e1e050928a0c0",
+  "camera": [
+   -603.84521484375,
+   -609.4762573242188,
+   6.580961227416992
+  ],
+  "lens": 16.78527069091797
+ },
+ "T19": {
+  "file": "T19.png",
+  "time_s": 13.34,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "a121095b1df4477b1ed26d63a2faa99c3cb97fca747e5a57a9d177f184687c74",
+  "camera": [
+   -41.86213302612305,
+   -96.7888412475586,
+   0.2092428207397461
+  ],
+  "lens": 21.075292587280273
+ },
+ "A03": {
+  "file": "A03.png",
+  "time_s": 9.28,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "116c78cffb8a4dc21df6fac1360b08f5497b944cf63de13003a06b54b18357a9",
+  "camera": [
+   -190.0,
+   -164.0,
+   104.0
+  ],
+  "lens": 31.17691421508789
+ },
+ "H00": {
+  "file": "H00.png",
+  "time_s": 11.49,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "977cb3aa73294c475b9a4e7e86f67233327209b4239c8105ba7a024a097a053a",
+  "camera": [
+   -498.3436279296875,
+   200.36660766601562,
+   11.479924201965332
+  ],
+  "lens": 22.2281494140625
+ },
+ "S18_3": {
+  "file": "S18_3.png",
+  "time_s": 11.62,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "725116219b05743e83261b0e9d366439093abacb915f83472b9bced15b64eaac",
+  "camera": [
+   -273.64617919921875,
+   -199.97633361816406,
+   1.3561325073242188
+  ],
+  "lens": 14.576112747192383
+ },
+ "H37": {
+  "file": "H37.png",
+  "time_s": 11.98,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "db4494490511ac190370c8a525b4aba57b816bc07348423ce54d933022f1db7b",
+  "camera": [
+   -1191.0,
+   -546.0,
+   101.0
+  ],
+  "lens": 28.25434112548828
+ },
+ "H10": {
+  "file": "H10.png",
+  "time_s": 10.71,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "3f302ed5741e369737ba74dba24c381529db83f1aeaf255f0307b057b0e59e0d",
+  "camera": [
+   -436.0,
+   -81.0,
+   65.0
+  ],
+  "lens": 28.25434112548828
+ },
+ "H35": {
+  "file": "H35.png",
+  "time_s": 14.01,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "faf20cfc1052dcd38c813740d1e36b8ef749fdab4edf53f021c65c8285d2690a",
+  "camera": [
+   -695.3043212890625,
+   -496.75177001953125,
+   9.302006721496582
+  ],
+  "lens": 30.55793571472168
+ },
+ "H36": {
+  "file": "H36.png",
+  "time_s": 11.05,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "05ee5520852acdbe71215df4801652720cada5a827ec554c386c8282576e11b2",
+  "camera": [
+   -758.2064208984375,
+   -535.8312377929688,
+   15.06386661529541
+  ],
+  "lens": 30.55793571472168
+ },
+ "H01": {
+  "file": "H01.png",
+  "time_s": 14.29,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "9ff6bb49cb9fe62d3160b05d05ee82af3021c780aa5ae7383af17bf65953af44",
+  "camera": [
+   -436.0,
+   -81.0,
+   64.0
+  ],
+  "lens": 26.686098098754883
+ },
+ "A07": {
+  "file": "A07.png",
+  "time_s": 8.18,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "9ab0c7c41ae8f1a26452fc58dcacfc38c55d954affc3446705c04b9997495fe0",
+  "camera": [
+   -5.0,
+   -2.0,
+   2.450000047683716
+  ],
+  "lens": 22.629100799560547
+ },
+ "S04_1": {
+  "file": "S04_1.png",
+  "time_s": 7.83,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "de7025a7ad8a8211a23582c4096c7499257a883c63f71b7747c430574071364a",
+  "camera": [
+   13.300000190734863,
+   -2.0,
+   2.0899999141693115
+  ],
+  "lens": 19.302637100219727
+ },
+ "A09": {
+  "file": "A09.png",
+  "time_s": 11.38,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "e21812472165d22e1d35c5864a1f89083e9d51c31efe16ba636c1fb6b803a073",
+  "camera": [
+   15.5,
+   2.0,
+   5.980000019073486
+  ],
+  "lens": 33.15187454223633
+ },
+ "A01": {
+  "file": "A01.png",
+  "time_s": 12.19,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "971f0897d956163d86d2d6abcd6bb7d8c939c2fb20410e94891383f89caa5945",
+  "camera": [
+   83.0,
+   1.0,
+   92.0
+  ],
+  "lens": 31.814891815185547
+ },
+ "A04": {
+  "file": "A04.png",
+  "time_s": 9.15,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "d350dec74bc2b3dc7feb0ba5e69a84f26e3648a2a14f27d965405be10188a5c0",
+  "camera": [
+   -187.0,
+   -161.0,
+   111.0
+  ],
+  "lens": 30.55793571472168
+ },
+ "A08": {
+  "file": "A08.png",
+  "time_s": 9.49,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "hash": "ace170447d96eacfe56697ead728fd3e6eee99f6b4c78390a306bc2f580c7c7d",
+  "camera": [
+   12.399999618530273,
+   -0.699999988079071,
+   2.2100000381469727
+  ],
+  "lens": 18.968042373657227
+ }
+}

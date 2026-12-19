@@ -1,0 +1,19 @@
+{
+ "prior": {
+  "sign_local_y": 12.9,
+  "street_local_y": -30.43
+ },
+ "road_mesh": [
+  "次路与步行连接"
+ ],
+ "street_axis": [
+  -567.8382568359375,
+  -459.8260498046875
+ ],
+ "distance_from_landing_m": 13.43,
+ "corrected": {
+  "sign_local_y": -16.9,
+  "street_local_y": -30.43
+ },
+ "library_match": true
+}

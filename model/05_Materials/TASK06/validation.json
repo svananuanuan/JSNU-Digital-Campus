@@ -1,0 +1,126 @@
+{
+  "version": "5.0.1",
+  "original_objects": 14025,
+  "source_scene_objects": 10212,
+  "retained": 10212,
+  "missing_or_changed": [],
+  "source_hash": "42280a8ec1dd53a9d2ac1eb573824d2cebeb0cd444173d21763a3da16880ec9e",
+  "blend_bytes": 125638104,
+  "blend_sha256": "11b3fbdddcc2ec304232993d22731c92fe36409c6676015292cebdf18421257d",
+  "mesh_and_curve_count": 10185,
+  "building_ids": 100,
+  "landmarks": 7,
+  "plant_count": 9407,
+  "shared_meshes": 34,
+  "canopy_meshes_enriched": 29,
+  "leaf_faces_added": 519100,
+  "library_materials": 76,
+  "campus_materials": 77,
+  "missing_images": [],
+  "image_nodes": 0,
+  "switch": {
+    "DAY": {
+      "lights": {
+        "SUN": 1
+      },
+      "cameras": 7,
+      "EV": 0.13
+    },
+    "SUNSET": {
+      "lights": {
+        "SUN": 1,
+        "POINT": 17,
+        "AREA": 8
+      },
+      "cameras": 2,
+      "EV": 0.61
+    },
+    "NIGHT": {
+      "lights": {
+        "SUN": 1,
+        "POINT": 17,
+        "AREA": 8
+      },
+      "cameras": 1,
+      "EV": 1.57
+    }
+  },
+  "same_view_linear_RGB_mean_delta": [
+    0.2499048113822937,
+    0.336830198764801,
+    2.7481331699164e-07
+  ],
+  "unchanged_files": 243,
+  "images": [
+    {
+      "image": "01_校园整体航拍.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.0,
+      "near_white": 0.0
+    },
+    {
+      "image": "02_东门.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.0010796440972222223,
+      "near_white": 0.0
+    },
+    {
+      "image": "03_钟楼及启雕塑.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 1.6004774305555557e-05,
+      "near_white": 0.0
+    },
+    {
+      "image": "04_敬文图书馆.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.0005536566840277778,
+      "near_white": 0.0
+    },
+    {
+      "image": "05_玉泉河.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.0003106011284722222,
+      "near_white": 0.0
+    },
+    {
+      "image": "06_教学楼与林荫道路.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.011287977430555556,
+      "near_white": 0.0
+    },
+    {
+      "image": "07_黄昏校园整体.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.0,
+      "near_white": 0.0
+    },
+    {
+      "image": "08_黄昏标志性建筑.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.001909450954861111,
+      "near_white": 2.604166666666667e-05
+    },
+    {
+      "image": "09_校园夜景.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.0,
+      "near_white": 0.00028591579861111114
+    },
+    {
+      "image": "10_启雕塑近景.png",
+      "width": 2560,
+      "height": 1440,
+      "near_black": 0.0048480902777777776,
+      "near_white": 0.0006939019097222223
+    }
+  ]
+}
