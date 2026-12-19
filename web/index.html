@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
- <meta name="description" content="云上师大 · CLOUD JSNU，在线探索江苏师范大学泉山校区三维校园，查找校园地点、体验模拟步行导航与四条自动巡游路线。">
+ <meta name="description" content="云上师大 · CLOUD JSNU，江苏师范大学泉山校区个人虚拟漫游作品。模型和地图依据 AI 在网上搜集的资料制作，未经实景拍摄建模，与实际校园有很多出入，请勿用于实地导航。">
  <meta name="theme-color" content="#245ba7"><title>云上师大 · CLOUD JSNU | 江苏师范大学泉山校区</title>
  <link rel="icon" href="./tower.svg">
  <script>
@@ -38,6 +38,7 @@
   <h1>云上师大</h1>
   <h2>江苏师范大学 <i>·</i> 泉山校区</h2>
   <p>个人数字校园作品 · 非学校官方网站</p>
+  <div id="sourceNotice">校园模型和地图依据 AI 在网上搜集的资料制作，未进行实景拍摄建模。<strong>与实际校园有很多出入，请勿用于实地导航。</strong></div>
   <div class="actions"><button id="enter" data-action="enter">进入校园<span data-icon="arrow"></span></button><button id="watch" data-action="watch"><span data-icon="play"></span>观看宣传片</button></div>
  </main>
  <footer>
@@ -148,7 +149,7 @@
   <h2 id="introTitle">从这里，走进泉山</h2>
   <ul>
    <li><span data-icon="mouse"></span><div><strong>环顾校园</strong><p class="fineHelp">左键拖动旋转，右键平移，滚轮缩放。</p><p class="touchHelp">单指拖动旋转，双指平移或捏合缩放。</p></div></li>
-   <li><span data-icon="pin"></span><div><strong>找到想去的地方</strong><p>搜索地点或点选建筑，查看详情并规划路线。点击小地图可展开校园地图。</p></div></li>
+   <li><span data-icon="pin"></span><div><strong>找到想去的地方</strong><p>搜索地点或点选建筑，点击小地图规划模拟路线。地图与实际校园有很多出入，请勿用于实地导航。</p></div></li>
    <li><span data-icon="walk"></span><div><strong>自由行走</strong><p class="fineHelp">按 F 进入或退出，WASD 移动，鼠标转向。按 Esc 暂停，按 M 查看地图。</p><p class="touchHelp">选择「自由行走」，用左侧摇杆移动，在屏幕右侧滑动转向。</p></div></li>
   </ul>
   <footer><button value="skip">跳过</button><button value="go" autofocus>开始探索<span data-icon="arrow"></span></button></footer>

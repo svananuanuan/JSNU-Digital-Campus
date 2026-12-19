@@ -4,6 +4,21 @@
 #home main p{font-weight:500;text-shadow:0 1px 6px #0a2649}
 #enter{box-shadow:0 6px 28px #081e3240;color:#124d98;background:#fff}
 #enter svg{stroke-width:2}
+#sourceNotice{width:min(34em,88vw);padding:.68em 1em;margin-top:1.6vh;border-radius:10px;background:#092440c4;color:white;font-size:clamp(14px,1vw,17px);line-height:1.65;text-wrap:pretty}
+#sourceNotice strong{display:block;color:#ffdfa4;font-weight:600}
+#home #sourceNotice+.actions{margin-top:3vh}
+@media(max-width:720px) and (orientation:portrait){
+ #sourceNotice{font-size:13px;margin-inline:auto;text-align:left}
+}
+@media(orientation:landscape) and (max-height:600px){
+ #sourceNotice{font-size:12px;line-height:1.45;padding:.45em .8em;margin-top:6px}
+ #home #sourceNotice+.actions{margin-top:8px}
+}
+@media(orientation:landscape) and (max-height:360px){
+ #home main p{display:block;margin-top:3px}
+ #home main h2{display:none}
+ #home main h1{margin:0}
+}
 #watch{background:#09244066;border-color:#ffffffba}
 #home .view-switch,#home .view-label{text-shadow:0 1px 6px #061931cc}
 @media(min-width:1101px) and (min-height:680px){

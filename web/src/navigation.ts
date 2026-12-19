@@ -43,7 +43,7 @@ function mount(){
    </div>
    <div id="mapResults" hidden></div>
    <small id="accessNote" hidden>虚线为室外接入段，按模型净空校验，现场入口及铺装待核。</small>
-   <small>基于三维校园模型的模拟导航，路线及距离仅供参考。</small>
+   <small>模型和地图依据 AI 在网上搜集的资料制作，未进行实景拍摄建模。与实际校园有很多出入，请勿用于实地导航。</small>
   </aside>
   <div id="mapNotice" hidden></div>
   <div id="mapTools" class="glass">${tool('mapPlus','放大','Plus')}${tool('mapMinus','缩小','Minus')}${tool('mapLocate','查看当前位置','LocateFixed')}${tool('mapFit','全图','Maximize')}</div>
